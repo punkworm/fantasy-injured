@@ -331,7 +331,7 @@
   "5214640": {
     "name": "Kasparas Jakucionis",
     "team": "MIL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
     "relevant": false
   },
@@ -510,6 +510,13 @@
     "short": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "3912848": {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
+    "relevant": false
+  },
   "3059318": {
     "name": "Joel Embiid",
     "team": "PHI",
@@ -523,13 +530,6 @@
     "status": "Out",
     "short": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.",
     "relevant": true
-  },
-  "3912848": {
-    "name": "Dean Wade",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-    "relevant": false
   },
   "3917376": {
     "name": "Jaylen Brown",
@@ -625,7 +625,7 @@
   "4684272": {
     "name": "Ja'Kobe Walter",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Walter won't return to Friday's game against Brooklyn due to a right quad contusion, Josh Lewenberg of TSN.ca reports.",
     "relevant": false
   },
