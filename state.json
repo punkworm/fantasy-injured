@@ -255,7 +255,14 @@
     "name": "Quenton Jackson",
     "team": "IND",
     "status": "Out",
-    "short": "Jackson amassed nine points (4-9 FG, 1-4 3Pt) and three rebounds across 20 minutes during Monday's 125-120 victory over the Thunder.",
+    "short": "Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons.",
+    "relevant": false
+  },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "Out",
+    "short": "McConnell (hamstring) is listed as questionable for Saturday's game against Chicago.",
     "relevant": false
   },
   "4396993": {
@@ -264,13 +271,6 @@
     "status": "Out",
     "short": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
     "relevant": true
-  },
-  "2530530": {
-    "name": "T.J. McConnell",
-    "team": "IND",
-    "status": "Out",
-    "short": "McConnell (hamstring) has been ruled out for Friday's game against the 76ers, Alex Golden of SI.com reports.",
-    "relevant": false
   },
   "4433076": {
     "name": "Ben Sheppard",
