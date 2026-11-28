@@ -342,12 +342,33 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4395725": {
+    "name": "Tyler Herro",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Herro (foot) has been ruled out for Saturday's game against the Thunder.",
+    "relevant": true
+  },
   "5214640": {
     "name": "Kasparas Jakucionis",
     "team": "MIL",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
     "relevant": false
+  },
+  "3134907": {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Kuzma has been ruled out for Saturday's game against the Thunder due to left foot soreness.",
+    "relevant": false
+  },
+  "4432848": {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Jaquez collected 19 points (8-14 FG, 2-5 3Pt, 1-2 FT), 11 rebounds, three assists, a steal and a block over 34 minutes during Friday's 113-98 loss to the Pistons.",
+    "relevant": true
   },
   "4432816": {
     "name": "LaMelo Ball",
