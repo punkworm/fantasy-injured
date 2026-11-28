@@ -174,19 +174,19 @@
     "short": "Biberovic (heel) is out for Friday's game against the Suns.",
     "relevant": false
   },
+  "4432166": {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "short": "Cunningham (knee) is out for Friday's game against the Bucks.",
+    "relevant": null
+  },
   "3157465": {
     "name": "Duncan Robinson",
     "team": "DET",
     "status": "Out",
     "short": "Robinson (quadriceps) is out for Friday's game against the Bucks.",
     "relevant": true
-  },
-  "4432166": {
-    "name": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "short": "Cunningham (knee) is out for Friday's game against the Bucks.",
-    "relevant": null
   },
   "4433621": {
     "name": "Jalen Duren",
@@ -212,7 +212,7 @@
   "4997536": {
     "name": "Gui Santos",
     "team": "GS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Santos exited Friday's game against the Trail Blazers with a knee injury in the second half and won't return.",
     "relevant": false
   },
@@ -296,7 +296,7 @@
   "4432810": {
     "name": "Isaiah Stewart",
     "team": "MEM",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Stewart (hip) is out for Friday's game against the Timberwolves, Jon Krawczynski of The Athletic reports.",
     "relevant": false
   },
@@ -660,7 +660,7 @@
   "4277919": {
     "name": "Mo Bamba",
     "team": "UTAH",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Bamba (illness) has been ruled out for Friday's game against the Nuggets.",
     "relevant": false
   },
