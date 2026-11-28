@@ -251,6 +251,13 @@
     "short": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
     "relevant": false
   },
+  "4592829": {
+    "name": "Quenton Jackson",
+    "team": "IND",
+    "status": "Out",
+    "short": "Jackson amassed nine points (4-9 FG, 1-4 3Pt) and three rebounds across 20 minutes during Monday's 125-120 victory over the Thunder.",
+    "relevant": false
+  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
@@ -510,19 +517,33 @@
     "short": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "3912848": {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
+    "relevant": false
+  },
+  "2581018": {
+    "name": "Kentavious Caldwell-Pope",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "Caldwell-Pope will come off the bench in Monday's matchup with the Trail Blazers, Ky Carlin of USA Today reports.",
+    "relevant": null
+  },
+  "4870562": {
+    "name": "Dominick Barlow",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers.",
+    "relevant": false
+  },
   "3059318": {
     "name": "Joel Embiid",
     "team": "PHI",
     "status": "Out",
     "short": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
     "relevant": true
-  },
-  "3912848": {
-    "name": "Dean Wade",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-    "relevant": false
   },
   "1966": {
     "name": "LeBron James",
