@@ -38,7 +38,7 @@
     "name": "Mitchell Robinson",
     "team": "BOS",
     "status": "Out",
-    "short": "Robinson has been ruled out Marc D'Amico of the Celtics' official sitefor Friday's game.",
+    "short": "Robinson (illness) is questionable for Sunday's game against the Spurs.",
     "relevant": false
   },
   "3150844": {
@@ -86,9 +86,9 @@
   "4871145": {
     "name": "Josh Giddey",
     "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Giddey (ankle) won't play in Saturday's game against the Pacers.",
+    "relevant": true
   },
   "2595516": {
     "name": "Norman Powell",
@@ -307,19 +307,19 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
+  "4432810": {
+    "name": "Isaiah Stewart",
+    "team": "MEM",
+    "status": "Day-To-Day",
+    "short": "Stewart (hip) is listed as questionable for Sunday's game against the Lakers.",
+    "relevant": false
+  },
   "4600663": {
     "name": "Zach Edey",
     "team": "MEM",
     "status": "Day-To-Day",
     "short": "Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.",
     "relevant": null
-  },
-  "4432810": {
-    "name": "Isaiah Stewart",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Stewart (hip) is out for Friday's game against the Timberwolves, Jon Krawczynski of The Athletic reports.",
-    "relevant": false
   },
   "4431785": {
     "name": "Scotty Pippen Jr.",
