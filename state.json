@@ -709,9 +709,9 @@
   "6583": {
     "name": "Anthony Davis",
     "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Davis (illness) is listed as questionable for Saturday's game against the Magic.",
-    "relevant": null
+    "status": "Out",
+    "short": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
+    "relevant": true
   },
   "4997537": {
     "name": "Tristan Vukcevic",
