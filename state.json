@@ -44,7 +44,7 @@
   "3150844": {
     "name": "Moritz Wagner",
     "team": "BKN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
     "relevant": false
   },
@@ -401,9 +401,9 @@
   "4395628": {
     "name": "Zion Williamson",
     "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management.",
-    "relevant": null
+    "status": "Out",
+    "short": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
+    "relevant": true
   },
   "4683634": {
     "name": "Bennedict Mathurin",
