@@ -363,6 +363,13 @@
     "short": "Turner (knee) did not return to Saturday's 119-111 win over the Thunder. He finished with eight points (3-5 FG, 1-3 3Pt, 1-1 FT), three rebounds, one assist and two blocks across 15 minutes.",
     "relevant": null
   },
+  "4432247": {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
+    "relevant": false
+  },
   "5157587": {
     "name": "Rocco Zikarsky",
     "team": "MIN",
@@ -389,13 +396,6 @@
     "team": "MIN",
     "status": "Out",
     "short": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
-    "relevant": false
-  },
-  "4432247": {
-    "name": "Jaylen Clark",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Clark (hamstring) has been ruled out for the next two weeks.",
     "relevant": false
   },
   "4594268": {
