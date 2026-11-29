@@ -160,19 +160,19 @@
     "short": "Biberovic (heel) is out for Friday's game against the Suns.",
     "relevant": false
   },
-  "4432166": {
-    "name": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "short": "Cunningham (knee) is out for Friday's game against the Bucks.",
-    "relevant": null
-  },
   "3157465": {
     "name": "Duncan Robinson",
     "team": "DET",
     "status": "Out",
-    "short": "Robinson (quadriceps) is out for Friday's game against the Bucks.",
+    "short": "Robinson (quadriceps) is listed as doubtful for Sunday's game against Orlando.",
     "relevant": true
+  },
+  "4432166": {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "status": "Out",
+    "short": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
+    "relevant": null
   },
   "4433621": {
     "name": "Jalen Duren",
@@ -545,13 +545,6 @@
     "short": "Wade (hamstring) has been ruled out for Saturday's game against Houston.",
     "relevant": false
   },
-  "2581018": {
-    "name": "Kentavious Caldwell-Pope",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Caldwell-Pope (hand) is listed as questionable for Saturday's game against the Rockets.",
-    "relevant": null
-  },
   "4870562": {
     "name": "Dominick Barlow",
     "team": "PHI",
@@ -675,7 +668,7 @@
     "name": "Ja'Kobe Walter",
     "team": "TOR",
     "status": "Day-To-Day",
-    "short": "Walter won't return to Friday's game against Brooklyn due to a right quad contusion, Josh Lewenberg of TSN.ca reports.",
+    "short": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
     "relevant": false
   },
   "6450": {
