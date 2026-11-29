@@ -45,7 +45,7 @@
     "name": "Moritz Wagner",
     "team": "BKN",
     "status": "Out",
-    "short": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
+    "short": "Wagner (knee) has been ruled out for Monday's game against the Thunder.",
     "relevant": false
   },
   "5279130": {
@@ -54,13 +54,6 @@
     "status": "Out",
     "short": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
     "relevant": false
-  },
-  "4433249": {
-    "name": "Moussa Diabate",
-    "team": "CHA",
-    "status": "Day-To-Day",
-    "short": "Diabate (illness) did not play in Saturday's 118-116 loss to Brooklyn.",
-    "relevant": null
   },
   "3032979": {
     "name": "Dennis Schroder",
@@ -444,8 +437,15 @@
     "name": "Jaylin Williams",
     "team": "OKC",
     "status": "Out",
-    "short": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
+    "short": "Williams (back) has been ruled out for Monday's game against the Nets.",
     "relevant": false
+  },
+  "5174983": {
+    "name": "Aday Mara",
+    "team": "OKC",
+    "status": "Out",
+    "short": "Mara (shin) has been ruled out for Monday's game against the Nets.",
+    "relevant": null
   },
   "5159925": {
     "name": "Nikola Topic",
@@ -453,13 +453,6 @@
     "status": "Out",
     "short": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
     "relevant": false
-  },
-  "5174983": {
-    "name": "Aday Mara",
-    "team": "OKC",
-    "status": "Out",
-    "short": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today.",
-    "relevant": null
   },
   "4593803": {
     "name": "Jalen Williams",
