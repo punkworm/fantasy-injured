@@ -237,13 +237,6 @@
     "short": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
     "relevant": false
   },
-  "4398207": {
-    "name": "Jalen Slawson",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Slawson (abdomen) is questionable to return to Saturday's game against Chicago.",
-    "relevant": null
-  },
   "5157066": {
     "name": "Johnny Furphy",
     "team": "IND",
@@ -341,6 +334,13 @@
     "status": "Out",
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
+  },
+  "3133628": {
+    "name": "Myles Turner",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "short": "Turner (leg) exited Saturday's game versus the Thunder, Steve McGehee of News 9 Oklahoma City reports.",
+    "relevant": null
   },
   "5214640": {
     "name": "Kasparas Jakucionis",
