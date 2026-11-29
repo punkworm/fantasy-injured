@@ -426,6 +426,13 @@
     "short": "Murray (ankle) is out for Friday's game against Memphis.",
     "relevant": true
   },
+  "3934719": {
+    "name": "OG Anunoby",
+    "team": "NY",
+    "status": "Out",
+    "short": "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks.",
+    "relevant": true
+  },
   "6585": {
     "name": "Andre Drummond",
     "team": "NY",
@@ -453,13 +460,6 @@
     "status": "Out",
     "short": "McBride (groin) is questionable for Sunday's game against the Hawks.",
     "relevant": false
-  },
-  "3934719": {
-    "name": "OG Anunoby",
-    "team": "NY",
-    "status": "Out",
-    "short": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain.",
-    "relevant": true
   },
   "4432823": {
     "name": "Jaylin Williams",
