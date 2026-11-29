@@ -160,6 +160,13 @@
     "short": "Biberovic (heel) is out for Friday's game against the Suns.",
     "relevant": false
   },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.",
+    "relevant": true
+  },
   "3157465": {
     "name": "Duncan Robinson",
     "team": "DET",
@@ -173,13 +180,6 @@
     "status": "Out",
     "short": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
     "relevant": null
-  },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Wednesday.",
-    "relevant": true
   },
   "5258459": {
     "name": "Ebuka Okorie",
