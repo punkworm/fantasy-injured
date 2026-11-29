@@ -510,11 +510,39 @@
     "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
   },
+  "5107251": {
+    "name": "Izaiyah Nelson",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
+    "relevant": false
+  },
+  "4065654": {
+    "name": "Jonathan Isaac",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
+    "relevant": false
+  },
+  "5214637": {
+    "name": "Noah Penda",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
+    "relevant": false
+  },
+  "4432573": {
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Banchero (ankle) has been ruled out for Sunday's game against Detroit.",
+    "relevant": true
+  },
   "4397140": {
     "name": "Kevin Porter Jr.",
     "team": "ORL",
     "status": "Out",
-    "short": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
+    "short": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
     "relevant": true
   },
   "4712849": {
@@ -522,34 +550,6 @@
     "team": "ORL",
     "status": "Day-To-Day",
     "short": "Black (back soreness) is questionable to play Sunday's game against the Pistons.",
-    "relevant": true
-  },
-  "4065654": {
-    "name": "Jonathan Isaac",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Isaac (knee) is out for Sunday's game against the Wizards.",
-    "relevant": false
-  },
-  "5107251": {
-    "name": "Izaiyah Nelson",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Head coach Sean Sweeney said Wednesday that Nelson (ankle) has been doing \"some on-court stuff,\" though Sweeney added that the work has been \"minimal,\" Jason Beede of the Orlando Sentinel reports.",
-    "relevant": false
-  },
-  "5214637": {
-    "name": "Noah Penda",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Penda (hamstring) is making progress but remains without a timetable to return to game action, Jason Beede of the Orlando Sentinel reports.",
-    "relevant": false
-  },
-  "4432573": {
-    "name": "Paolo Banchero",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
     "relevant": true
   },
   "3912848": {
