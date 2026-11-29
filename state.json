@@ -366,8 +366,8 @@
   "4432816": {
     "name": "LaMelo Ball",
     "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
+    "status": "Out",
+    "short": "Ball (ankle) is out for Sunday's game against the Kings.",
     "relevant": true
   },
   "3934673": {
@@ -587,11 +587,25 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "4279888": {
+    "name": "Ja Morant",
+    "team": "POR",
+    "status": "Out",
+    "short": "Morant (hamstring) is listed as questionable for Sunday's game against New Orleans.",
+    "relevant": true
+  },
+  "5217746": {
+    "name": "Yang Hansen",
+    "team": "POR",
+    "status": "Out",
+    "short": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
+    "relevant": false
+  },
   "6606": {
     "name": "Damian Lillard",
     "team": "POR",
-    "status": "Day-To-Day",
-    "short": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
+    "status": "Out",
+    "short": "Lillard (calf) is out for Sunday's game against the Pelicans.",
     "relevant": null
   },
   "4706557": {
@@ -607,13 +621,6 @@
     "status": "Out",
     "short": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
     "relevant": false
-  },
-  "4279888": {
-    "name": "Ja Morant",
-    "team": "POR",
-    "status": "Out",
-    "short": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports.",
-    "relevant": true
   },
   "4914336": {
     "name": "Shaedon Sharpe",
