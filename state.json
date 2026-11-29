@@ -220,7 +220,7 @@
     "name": "Steven Adams",
     "team": "HOU",
     "status": "Out",
-    "short": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
+    "short": "Adams (knee) won't play in Monday's game against the Lakers.",
     "relevant": false
   },
   "4592829": {
@@ -437,8 +437,15 @@
     "name": "Jaylin Williams",
     "team": "OKC",
     "status": "Out",
-    "short": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
+    "short": "Williams (back) has been ruled out for Monday's game against the Nets.",
     "relevant": false
+  },
+  "5174983": {
+    "name": "Aday Mara",
+    "team": "OKC",
+    "status": "Out",
+    "short": "Mara (shin) has been ruled out for Monday's game against the Nets.",
+    "relevant": null
   },
   "5159925": {
     "name": "Nikola Topic",
@@ -446,13 +453,6 @@
     "status": "Out",
     "short": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
     "relevant": false
-  },
-  "5174983": {
-    "name": "Aday Mara",
-    "team": "OKC",
-    "status": "Out",
-    "short": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today.",
-    "relevant": null
   },
   "4593803": {
     "name": "Jalen Williams",
@@ -677,6 +677,13 @@
     "status": "Out",
     "short": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
     "relevant": true
+  },
+  "5105841": {
+    "name": "Felix Okpara",
+    "team": "WSH",
+    "status": "Suspension",
+    "short": "Okpara (illness) is available for Friday's game against Toronto.",
+    "relevant": null
   },
   "4997537": {
     "name": "Tristan Vukcevic",
