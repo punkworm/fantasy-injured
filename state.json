@@ -555,37 +555,37 @@
   "3912848": {
     "name": "Dean Wade",
     "team": "PHI",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Wade (hamstring) has been ruled out for Saturday's game against Houston.",
     "relevant": false
-  },
-  "4870562": {
-    "name": "Dominick Barlow",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Barlow is out for Saturday's game against the Rockets due to lower-back injury management.",
-    "relevant": false
-  },
-  "3059318": {
-    "name": "Joel Embiid",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
-    "relevant": true
   },
   "1966": {
     "name": "LeBron James",
     "team": "PHI",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.",
+    "relevant": true
+  },
+  "3059318": {
+    "name": "Joel Embiid",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
     "relevant": true
   },
   "3917376": {
     "name": "Jaylen Brown",
     "team": "PHI",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the team for the road trip, so he will miss the team's next two games, Kris Rhim of ESPN reports.",
     "relevant": true
+  },
+  "4870562": {
+    "name": "Dominick Barlow",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "Barlow is out for Saturday's game against the Rockets due to lower-back injury management.",
+    "relevant": false
   },
   "4871141": {
     "name": "Ariel Hukporti",
