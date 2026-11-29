@@ -426,12 +426,12 @@
     "short": "Murray (ankle) is out for Friday's game against Memphis.",
     "relevant": true
   },
-  "4431823": {
-    "name": "Miles McBride",
+  "3062679": {
+    "name": "Josh Hart",
     "team": "NY",
     "status": "Out",
-    "short": "McBride (groin) has been upgraded to probable for Sunday's game against the Hawks.",
-    "relevant": false
+    "short": "Hart (calf) is questionable for Sunday's game against the Hawks.",
+    "relevant": true
   },
   "6585": {
     "name": "Andre Drummond",
@@ -439,13 +439,6 @@
     "status": "Out",
     "short": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks.",
     "relevant": false
-  },
-  "3062679": {
-    "name": "Josh Hart",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Hart (calf) is questionable for Sunday's game against the Hawks.",
-    "relevant": null
   },
   "4432823": {
     "name": "Jaylin Williams",
