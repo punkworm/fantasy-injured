@@ -321,13 +321,6 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "3032977": {
-    "name": "Giannis Antetokounmpo",
-    "team": "MIA",
-    "status": "Day-To-Day",
-    "short": "Antetokounmpo recorded 22 points (10-19 FG, 0-4 3Pt, 2-6 FT), 23 rebounds and three assists across 32 minutes in Friday's 108-105 win over the Knicks.",
-    "relevant": null
-  },
   "3134907": {
     "name": "Kyle Kuzma",
     "team": "MIL",
@@ -713,19 +706,12 @@
     "short": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
     "relevant": true
   },
-  "4277919": {
-    "name": "Mo Bamba",
-    "team": "UTAH",
-    "status": "Day-To-Day",
-    "short": "Bamba (illness) is listed as questionable for Sunday's game against Phoenix.",
-    "relevant": false
-  },
   "3133602": {
     "name": "Svi Mykhailiuk",
     "team": "UTAH",
-    "status": "Day-To-Day",
-    "short": "Mykhailiuk (calf) is questionable for Sunday's game against Phoenix.",
-    "relevant": null
+    "status": "Out",
+    "short": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
+    "relevant": false
   },
   "4066336": {
     "name": "Lauri Markkanen",
