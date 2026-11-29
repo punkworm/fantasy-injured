@@ -696,8 +696,15 @@
     "name": "Mo Bamba",
     "team": "UTAH",
     "status": "Day-To-Day",
-    "short": "Bamba (illness) has been ruled out for Friday's game against the Nuggets.",
+    "short": "Bamba (illness) is listed as questionable for Sunday's game against Phoenix.",
     "relevant": false
+  },
+  "3133602": {
+    "name": "Svi Mykhailiuk",
+    "team": "UTAH",
+    "status": "Day-To-Day",
+    "short": "Mykhailiuk (calf) is questionable for Sunday's game against Phoenix.",
+    "relevant": null
   },
   "4066336": {
     "name": "Lauri Markkanen",
