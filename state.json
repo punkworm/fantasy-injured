@@ -219,8 +219,8 @@
   "2991235": {
     "name": "Steven Adams",
     "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
+    "status": "Out",
+    "short": "Adams (knee) won't play in Monday's game against the Lakers.",
     "relevant": false
   },
   "4592829": {
@@ -570,7 +570,7 @@
     "name": "Robert Williams III",
     "team": "POR",
     "status": "Out",
-    "short": "Williams (illness) is questionable for Sunday's game against the Pelicans.",
+    "short": "Williams (illness) is out for Sunday's game against the Pelicans.",
     "relevant": null
   },
   "4706557": {
@@ -678,12 +678,12 @@
     "short": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
     "relevant": true
   },
-  "6583": {
-    "name": "Anthony Davis",
+  "5105841": {
+    "name": "Felix Okpara",
     "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
-    "relevant": true
+    "status": "Suspension",
+    "short": "Okpara (illness) is available for Friday's game against Toronto.",
+    "relevant": null
   },
   "4997537": {
     "name": "Tristan Vukcevic",
