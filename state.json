@@ -104,25 +104,32 @@
     "short": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
     "relevant": true
   },
+  "4278049": {
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Gafford (shoulder) is questionable for Monday's game against the Celtics.",
+    "relevant": null
+  },
   "3138160": {
     "name": "Caleb Martin",
     "team": "DAL",
     "status": "Day-To-Day",
-    "short": "Head coach Dusty May said Martin (ankle) is day-to-day, leaving his status for Monday's game against the Celtics up in the air, Brad Townsend of The Dallas Morning News of The Dallas Morning News reports.",
+    "short": "Martin (ankle) is doubtful to play in Monday's game against the Celtics.",
     "relevant": null
-  },
-  "6442": {
-    "name": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Head coach Dusty May said he expects Irving (knee) to play in Monday's game against the Celtics, Brad Townsend of The Dallas Morning News reports.",
-    "relevant": true
   },
   "5106040": {
     "name": "Tobi Lawal",
     "team": "DAL",
     "status": "Out",
-    "short": "Lawal (groin) is out for Friday's game against the Suns.",
+    "short": "Lawal (groin) has been ruled out for Monday's game against the Celtics.",
+    "relevant": false
+  },
+  "4683688": {
+    "name": "Dereck Lively II",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Lively (foot) has been ruled out for Monday's game against Boston.",
     "relevant": false
   },
   "5279129": {
@@ -130,13 +137,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "De Larrea (knee) is out for Friday's game against the Suns.",
-    "relevant": false
-  },
-  "4683688": {
-    "name": "Dereck Lively II",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Lively (foot) is out for Friday's game against the Suns.",
     "relevant": false
   },
   "5148538": {
@@ -318,21 +318,7 @@
     "name": "Myles Turner",
     "team": "MIL",
     "status": "Out",
-    "short": "Turner (knee) did not return to Saturday's 119-111 win over the Thunder. He finished with eight points (3-5 FG, 1-3 3Pt, 1-1 FT), three rebounds, one assist and two blocks across 15 minutes.",
-    "relevant": true
-  },
-  "3134907": {
-    "name": "Kyle Kuzma",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Kuzma has been ruled out for Saturday's game against the Thunder due to left foot soreness.",
-    "relevant": false
-  },
-  "4432848": {
-    "name": "Jaime Jaquez Jr.",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Jaquez has been ruled out for Saturday's game against Oklahoma City due to a right ankle impingement.",
+    "short": "Turner (knee) won't play in Monday's game against the Spurs.",
     "relevant": true
   },
   "4432247": {
