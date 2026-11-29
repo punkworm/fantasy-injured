@@ -261,8 +261,8 @@
   "5108024": {
     "name": "Yanic Konan Niederhauser",
     "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Niederhauser (toe) is questionable to suit up for Sunday's game against the Warriors.",
+    "status": "Out",
+    "short": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports.",
     "relevant": false
   },
   "6580": {
@@ -397,6 +397,13 @@
     "status": "Out",
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
+  },
+  "4395628": {
+    "name": "Zion Williamson",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management.",
+    "relevant": null
   },
   "4683634": {
     "name": "Bennedict Mathurin",
