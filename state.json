@@ -510,6 +510,13 @@
     "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
   },
+  "5107251": {
+    "name": "Izaiyah Nelson",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
+    "relevant": false
+  },
   "4065654": {
     "name": "Jonathan Isaac",
     "team": "ORL",
@@ -544,13 +551,6 @@
     "status": "Day-To-Day",
     "short": "Black (back soreness) is questionable to play Sunday's game against the Pistons.",
     "relevant": true
-  },
-  "5107251": {
-    "name": "Izaiyah Nelson",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Head coach Sean Sweeney said Wednesday that Nelson (ankle) has been doing \"some on-court stuff,\" though Sweeney added that the work has been \"minimal,\" Jason Beede of the Orlando Sentinel reports.",
-    "relevant": false
   },
   "3912848": {
     "name": "Dean Wade",
