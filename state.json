@@ -430,7 +430,7 @@
     "name": "Josh Hart",
     "team": "NY",
     "status": "Out",
-    "short": "Hart (calf) is questionable for Sunday's game against the Hawks.",
+    "short": "Hart (calf) won't play in Sunday's game against the Hawks.",
     "relevant": true
   },
   "6585": {
@@ -587,13 +587,6 @@
     "short": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans.",
     "relevant": false
   },
-  "4279888": {
-    "name": "Ja Morant",
-    "team": "POR",
-    "status": "Out",
-    "short": "Morant (hamstring) is listed as questionable for Sunday's game against New Orleans.",
-    "relevant": true
-  },
   "5217746": {
     "name": "Yang Hansen",
     "team": "POR",
@@ -663,20 +656,6 @@
     "status": "Day-To-Day",
     "short": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.",
     "relevant": null
-  },
-  "5093267": {
-    "name": "Collin Murray-Boyles",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.",
-    "relevant": null
-  },
-  "4684272": {
-    "name": "Ja'Kobe Walter",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.",
-    "relevant": false
   },
   "6450": {
     "name": "Kawhi Leonard",
