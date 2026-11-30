@@ -118,19 +118,12 @@
     "short": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
     "relevant": true
   },
-  "4278049": {
-    "name": "Daniel Gafford",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Gafford (shoulder) has been upgraded to probable for Monday's game against Boston.",
-    "relevant": null
-  },
   "3138160": {
     "name": "Caleb Martin",
     "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Martin (ankle) is doubtful to play in Monday's game against the Celtics.",
-    "relevant": null
+    "status": "Out",
+    "short": "Martin (ankle) won't play Monday against the Celtics.",
+    "relevant": false
   },
   "5106040": {
     "name": "Tobi Lawal",
