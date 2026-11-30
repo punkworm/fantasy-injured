@@ -181,6 +181,13 @@
     "short": "Braun finished with 20 points (8-13 FG, 2-4 3Pt, 2-2 FT), eight rebounds, three assists and one steal over 32 minutes during Friday's 120-107 win over the Jazz.",
     "relevant": null
   },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
+    "relevant": true
+  },
   "4278562": {
     "name": "Paul Reed",
     "team": "DET",
@@ -207,13 +214,6 @@
     "team": "DET",
     "status": "Out",
     "short": "Robinson (quadriceps) was assigned to the G League's Motor City Cruise on Monday, Brett Siegel of ClutchPoints.com reports.",
-    "relevant": true
-  },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Duren (hamstring) was assigned to the G League's Motor City Cruise on Monday.",
     "relevant": true
   },
   "5258459": {
