@@ -279,19 +279,19 @@
     "short": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
     "relevant": false
   },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "McConnell ended with eight points (3-7 FG, 2-2 FT), one rebound, two assists, one block and one steal across 12 minutes during Saturday's 108-107 loss to the Bulls.",
+    "relevant": null
+  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
     "status": "Out",
-    "short": "Haliburton (hamstring) will play in Tuesday's game against the Cavaliers, Tony East of Forbes.com reports.",
+    "short": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
     "relevant": true
-  },
-  "4592829": {
-    "name": "Quenton Jackson",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons.",
-    "relevant": false
   },
   "5157066": {
     "name": "Johnny Furphy",
@@ -376,6 +376,20 @@
     "status": "Out",
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
+  },
+  "4601025": {
+    "name": "Pelle Larsson",
+    "team": "MIA",
+    "status": "Day-To-Day",
+    "short": "Larsson totaled 12 points (5-10 FG, 2-5 3Pt), four rebounds, five assists and one block across 30 minutes during Sunday's 124-119 win over the Cavaliers.",
+    "relevant": null
+  },
+  "3032977": {
+    "name": "Giannis Antetokounmpo",
+    "team": "MIA",
+    "status": "Day-To-Day",
+    "short": "Antetokounmpo (Achilles) racked up 36 points (13-23 FG, 10-11 FT), nine rebounds, four assists, two steals and one block across 32 minutes during Sunday's 124-119 win over Cleveland.",
+    "relevant": null
   },
   "5214640": {
     "name": "Kasparas Jakucionis",
@@ -573,11 +587,18 @@
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
   },
-  "1966": {
-    "name": "LeBron James",
+  "4870562": {
+    "name": "Dominick Barlow",
     "team": "PHI",
     "status": "Day-To-Day",
-    "short": "James (back) participated in Monday's practice, and head coach Nick Nurse said he thinks the veteran forward will play in Tuesday's game against the Grizzlies, Noah Levick of NBC Sports Philadelphia reports.",
+    "short": "Barlow (back) is listed as probable for Tuesday's game against Memphis.",
+    "relevant": false
+  },
+  "3917376": {
+    "name": "Jaylen Brown",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Brown (hamstring) won't play Tuesday against Memphis.",
     "relevant": true
   },
   "3912848": {
@@ -585,20 +606,6 @@
     "team": "PHI",
     "status": "Day-To-Day",
     "short": "Wade (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
-    "relevant": false
-  },
-  "3917376": {
-    "name": "Jaylen Brown",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Brown (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
-    "relevant": true
-  },
-  "4870562": {
-    "name": "Dominick Barlow",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Barlow is out for Saturday's game against the Rockets due to lower-back injury management.",
     "relevant": false
   },
   "4871141": {
