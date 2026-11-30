@@ -69,18 +69,18 @@
     "short": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
     "relevant": true
   },
-  "4871145": {
-    "name": "Josh Giddey",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Giddey (ankle) won't play in Saturday's game against the Pacers.",
-    "relevant": true
-  },
   "2595516": {
     "name": "Norman Powell",
     "team": "CHI",
     "status": "Out",
-    "short": "Powell (hamstring) is out for Saturday's game against the Pacers.",
+    "short": "Powell (hamstring) is \"getting better\" but did not participate in Monday's practice, K.C. Johnson of Chicago Sports Network reports.",
+    "relevant": true
+  },
+  "4871145": {
+    "name": "Josh Giddey",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Giddey (ankle) participated in Monday's practice, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": true
   },
   "5095151": {
@@ -108,7 +108,7 @@
     "name": "Daniel Gafford",
     "team": "DAL",
     "status": "Day-To-Day",
-    "short": "Gafford (shoulder) is questionable for Monday's game against the Celtics.",
+    "short": "Gafford (shoulder) has been upgraded to probable for Monday's game against Boston.",
     "relevant": null
   },
   "3138160": {
@@ -257,13 +257,6 @@
     "status": "Out",
     "short": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
     "relevant": null
-  },
-  "2991235": {
-    "name": "Steven Adams",
-    "team": "HOU",
-    "status": "Out",
-    "short": "Adams (knee) won't play in Monday's game against the Lakers.",
-    "relevant": false
   },
   "4592829": {
     "name": "Quenton Jackson",
@@ -628,13 +621,6 @@
     "status": "Day-To-Day",
     "short": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
     "relevant": true
-  },
-  "4898371": {
-    "name": "Maxime Raynaud",
-    "team": "SAC",
-    "status": "Out",
-    "short": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports.",
-    "relevant": false
   },
   "3907387": {
     "name": "Ben Simmons",
