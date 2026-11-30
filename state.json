@@ -321,6 +321,13 @@
     "short": "Turner (knee) won't play in Monday's game against the Spurs.",
     "relevant": true
   },
+  "5157587": {
+    "name": "Rocco Zikarsky",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "The Timberwolves transferred Zikarsky (ankle) from the G League's Iowa Wolves on Monday.",
+    "relevant": null
+  },
   "4432816": {
     "name": "LaMelo Ball",
     "team": "MIN",
@@ -334,13 +341,6 @@
     "status": "Out",
     "short": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
     "relevant": false
-  },
-  "5157587": {
-    "name": "Rocco Zikarsky",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.",
-    "relevant": null
   },
   "3934673": {
     "name": "Donte DiVincenzo",
