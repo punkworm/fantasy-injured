@@ -241,7 +241,7 @@
     "name": "Stephen Curry",
     "team": "GS",
     "status": "Out",
-    "short": "Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.",
+    "short": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
     "relevant": true
   },
   "3102531": {
@@ -412,18 +412,25 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
+  "4683634": {
+    "name": "Bennedict Mathurin",
+    "team": "NO",
+    "status": "Out",
+    "short": "Mathurin (foot) is probable for Monday's game against the Kings.",
+    "relevant": false
+  },
   "4277813": {
     "name": "Herbert Jones",
     "team": "NO",
     "status": "Out",
-    "short": "Jones finished Friday's 126-120 loss to the Thunder with 14 points (4-9 FG, 4-7 3Pt, 2-2 FT), two rebounds, three assists and one steal across 33 minutes.",
+    "short": "Jones (knee) has been ruled out for Monday's game against the Kings.",
     "relevant": false
   },
   "5061589": {
     "name": "Yves Missi",
     "team": "NO",
     "status": "Out",
-    "short": "Missi produced two points (1-6 FG), 12 rebounds, four assists and one block across 31 minutes during Friday's 105-104 victory over the Clippers.",
+    "short": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
     "relevant": false
   },
   "4397688": {
@@ -432,13 +439,6 @@
     "status": "Out",
     "short": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
     "relevant": true
-  },
-  "4683634": {
-    "name": "Bennedict Mathurin",
-    "team": "NO",
-    "status": "Out",
-    "short": "Mathurin (foot) has been ruled out for Sunday's game against Portland.",
-    "relevant": false
   },
   "4683742": {
     "name": "Julian Reese",
