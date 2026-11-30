@@ -258,6 +258,13 @@
     "short": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
     "relevant": null
   },
+  "2991235": {
+    "name": "Steven Adams",
+    "team": "HOU",
+    "status": "Out",
+    "short": "Adams (knee) won't play in Monday's game against the Lakers.",
+    "relevant": false
+  },
   "4592829": {
     "name": "Quenton Jackson",
     "team": "IND",
@@ -621,6 +628,13 @@
     "status": "Day-To-Day",
     "short": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
     "relevant": true
+  },
+  "4898371": {
+    "name": "Maxime Raynaud",
+    "team": "SAC",
+    "status": "Out",
+    "short": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports.",
+    "relevant": false
   },
   "3907387": {
     "name": "Ben Simmons",
