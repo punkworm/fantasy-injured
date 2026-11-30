@@ -275,7 +275,7 @@
   "4600663": {
     "name": "Zach Edey",
     "team": "MEM",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
     "relevant": true
   },
@@ -321,6 +321,13 @@
     "short": "Turner (knee) won't play in Monday's game against the Spurs.",
     "relevant": true
   },
+  "4432816": {
+    "name": "LaMelo Ball",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Ball (ankle) is out for Sunday's game against the Kings.",
+    "relevant": true
+  },
   "4432247": {
     "name": "Jaylen Clark",
     "team": "MIN",
@@ -334,13 +341,6 @@
     "status": "Day-To-Day",
     "short": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.",
     "relevant": null
-  },
-  "4432816": {
-    "name": "LaMelo Ball",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Ball (ankle) is out for Sunday's game against the Kings.",
-    "relevant": true
   },
   "3934673": {
     "name": "Donte DiVincenzo",
@@ -359,7 +359,7 @@
   "4395628": {
     "name": "Zion Williamson",
     "team": "NO",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
     "relevant": true
   },
@@ -531,18 +531,32 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "4066211": {
+    "name": "Robert Williams III",
+    "team": "POR",
+    "status": "Day-To-Day",
+    "short": "Williams (illness) is out for Sunday's game against the Pelicans.",
+    "relevant": null
+  },
+  "6606": {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "status": "Day-To-Day",
+    "short": "Lillard (calf) is out for Sunday's game against the Pelicans.",
+    "relevant": null
+  },
+  "5217746": {
+    "name": "Yang Hansen",
+    "team": "POR",
+    "status": "Day-To-Day",
+    "short": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
+    "relevant": false
+  },
   "4683021": {
     "name": "Deni Avdija",
     "team": "POR",
     "status": "Day-To-Day",
     "short": "Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion.",
-    "relevant": null
-  },
-  "4066211": {
-    "name": "Robert Williams III",
-    "team": "POR",
-    "status": "Out",
-    "short": "Williams (illness) is out for Sunday's game against the Pelicans.",
     "relevant": null
   },
   "4706557": {
@@ -551,20 +565,6 @@
     "status": "Out",
     "short": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans.",
     "relevant": false
-  },
-  "5217746": {
-    "name": "Yang Hansen",
-    "team": "POR",
-    "status": "Out",
-    "short": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
-    "relevant": false
-  },
-  "6606": {
-    "name": "Damian Lillard",
-    "team": "POR",
-    "status": "Out",
-    "short": "Lillard (calf) is out for Sunday's game against the Pelicans.",
-    "relevant": null
   },
   "4578893": {
     "name": "Vit Krejci",
