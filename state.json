@@ -153,18 +153,18 @@
     "short": "Jones (thumb) has been ruled out for the remainder of Sunday's game against the Raptors, Bennett Durando of The Denver Post reports.",
     "relevant": false
   },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (hamstring) was assigned to the G League's Motor City Cruise on Monday.",
+    "relevant": true
+  },
   "3157465": {
     "name": "Duncan Robinson",
     "team": "DET",
     "status": "Out",
     "short": "Robinson (quadriceps) has been ruled out for Sunday's game against the Magic.",
-    "relevant": true
-  },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.",
     "relevant": true
   },
   "4432166": {
