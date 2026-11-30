@@ -279,6 +279,13 @@
     "short": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
     "relevant": false
   },
+  "4396993": {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Out",
+    "short": "Haliburton (hamstring) will play in Tuesday's game against the Cavaliers, Tony East of Forbes.com reports.",
+    "relevant": true
+  },
   "4592829": {
     "name": "Quenton Jackson",
     "team": "IND",
@@ -461,19 +468,19 @@
     "short": "Murray (ankle) is out for Friday's game against Memphis.",
     "relevant": true
   },
+  "6585": {
+    "name": "Andre Drummond",
+    "team": "NY",
+    "status": "Out",
+    "short": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
+    "relevant": false
+  },
   "3062679": {
     "name": "Josh Hart",
     "team": "NY",
     "status": "Day-To-Day",
-    "short": "Hart (calf) won't play in Sunday's game against the Hawks.",
+    "short": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
     "relevant": true
-  },
-  "6585": {
-    "name": "Andre Drummond",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks.",
-    "relevant": false
   },
   "4432823": {
     "name": "Jaylin Williams",
@@ -558,13 +565,6 @@
     "status": "Out",
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
-  },
-  "3059318": {
-    "name": "Joel Embiid",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Embiid (foot) participated in Monday's practice, and head coach Nick Nurse said he thinks the big man will play in Tuesday's game against Memphis, Noah Levick of NBC Sports Philadelphia reports.",
-    "relevant": true
   },
   "1966": {
     "name": "LeBron James",
