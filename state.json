@@ -482,6 +482,13 @@
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
   },
+  "1966": {
+    "name": "LeBron James",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "James (back) participated in Monday's practice, and head coach Nick Nurse said he thinks the veteran forward will play in Tuesday's game against the Grizzlies, Noah Levick of NBC Sports Philadelphia reports.",
+    "relevant": true
+  },
   "3912848": {
     "name": "Dean Wade",
     "team": "PHI",
@@ -494,13 +501,6 @@
     "team": "PHI",
     "status": "Day-To-Day",
     "short": "Brown (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
-    "relevant": true
-  },
-  "1966": {
-    "name": "LeBron James",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.",
     "relevant": true
   },
   "3059318": {
