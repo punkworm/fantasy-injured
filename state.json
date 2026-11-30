@@ -328,19 +328,19 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
+  "4600663": {
+    "name": "Zach Edey",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
+    "relevant": true
+  },
   "4432810": {
     "name": "Isaiah Stewart",
     "team": "MEM",
     "status": "Day-To-Day",
     "short": "Stewart (hip) is questionable for Tuesday's game against the 76ers.",
     "relevant": null
-  },
-  "4600663": {
-    "name": "Zach Edey",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
-    "relevant": true
   },
   "4431785": {
     "name": "Scotty Pippen Jr.",
@@ -381,14 +381,14 @@
     "name": "Pelle Larsson",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Larsson totaled 12 points (5-10 FG, 2-5 3Pt), four rebounds, five assists and one block across 30 minutes during Sunday's 124-119 win over the Cavaliers.",
+    "short": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
     "relevant": null
   },
   "3032977": {
     "name": "Giannis Antetokounmpo",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Antetokounmpo (Achilles) racked up 36 points (13-23 FG, 10-11 FT), nine rebounds, four assists, two steals and one block across 32 minutes during Sunday's 124-119 win over Cleveland.",
+    "short": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
     "relevant": null
   },
   "5214640": {
@@ -591,7 +591,7 @@
     "name": "Dean Wade",
     "team": "PHI",
     "status": "Out",
-    "short": "Wade (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
+    "short": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
     "relevant": false
   },
   "4870562": {
