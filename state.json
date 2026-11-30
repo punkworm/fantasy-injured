@@ -283,7 +283,7 @@
     "name": "T.J. McConnell",
     "team": "IND",
     "status": "Day-To-Day",
-    "short": "McConnell ended with eight points (3-7 FG, 2-2 FT), one rebound, two assists, one block and one steal across 12 minutes during Saturday's 108-107 loss to the Bulls.",
+    "short": "McConnell (hamstring) is questionable for Tuesday's game against Cleveland.",
     "relevant": null
   },
   "4396993": {
@@ -587,6 +587,13 @@
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
   },
+  "3912848": {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Wade (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
+    "relevant": false
+  },
   "4870562": {
     "name": "Dominick Barlow",
     "team": "PHI",
@@ -600,13 +607,6 @@
     "status": "Out",
     "short": "Brown (hamstring) won't play Tuesday against Memphis.",
     "relevant": true
-  },
-  "3912848": {
-    "name": "Dean Wade",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Wade (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
-    "relevant": false
   },
   "4871141": {
     "name": "Ariel Hukporti",
