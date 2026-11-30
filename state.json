@@ -164,7 +164,28 @@
     "name": "Jamal Murray",
     "team": "DEN",
     "status": "Out",
-    "short": "Murray (knee) is questionable for Monday's game against Detroit due to left knee injury management.",
+    "short": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
+    "relevant": true
+  },
+  "3064290": {
+    "name": "Aaron Gordon",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Gordon (knee/rest) is questionable for Monday's game against the Pistons.",
+    "relevant": true
+  },
+  "3978": {
+    "name": "DeMar DeRozan",
+    "team": "DEN",
+    "status": "Out",
+    "short": "DeRozan (back) is listed as questionable for Monday's game against Detroit.",
+    "relevant": true
+  },
+  "4431767": {
+    "name": "Christian Braun",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Braun is questionable for Monday's game against the Pistons due to an illness.",
     "relevant": true
   },
   "4592427": {
@@ -173,27 +194,6 @@
     "status": "Out",
     "short": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
     "relevant": false
-  },
-  "3064290": {
-    "name": "Aaron Gordon",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Gordon (knee/rest) is questionable for Monday's game against the Pistons.",
-    "relevant": null
-  },
-  "3978": {
-    "name": "DeMar DeRozan",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "DeRozan (back) is listed as questionable for Monday's game against Detroit.",
-    "relevant": null
-  },
-  "4431767": {
-    "name": "Christian Braun",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Braun is questionable for Monday's game against the Pistons due to an illness.",
-    "relevant": null
   },
   "4278562": {
     "name": "Paul Reed",
@@ -244,13 +244,6 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
-  "4709138": {
-    "name": "Brandin Podziemski",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Podziemski (knee) is questionable for Tuesday's game against the Jazz.",
-    "relevant": null
-  },
   "4997536": {
     "name": "Gui Santos",
     "team": "GS",
@@ -258,11 +251,18 @@
     "short": "Santos (knee) is available for Sunday's game against the Clippers.",
     "relevant": null
   },
+  "4709138": {
+    "name": "Brandin Podziemski",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Podziemski supplied 24 points (9-15 FG, 5-10 3Pt, 1-2 FT), two rebounds and two assists in 34 minutes during Sunday's 105-103 victory over the Clippers.",
+    "relevant": null
+  },
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
     "status": "Day-To-Day",
-    "short": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness.",
+    "short": "Melton ended with 17 points (6-14 FG, 5-10 3Pt), seven rebounds, three assists and two steals over 27 minutes during Friday's 116-94 loss to the Trail Blazers.",
     "relevant": null
   },
   "3975": {
