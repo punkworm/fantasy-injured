@@ -160,32 +160,32 @@
     "short": "Biberovic (heel) is out for Friday's game against the Suns.",
     "relevant": false
   },
-  "3936299": {
-    "name": "Jamal Murray",
+  "3978": {
+    "name": "DeMar DeRozan",
     "team": "DEN",
     "status": "Out",
-    "short": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
+    "short": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
     "relevant": true
   },
   "3064290": {
     "name": "Aaron Gordon",
     "team": "DEN",
     "status": "Out",
-    "short": "Gordon (knee/rest) is questionable for Monday's game against the Pistons.",
-    "relevant": true
-  },
-  "3978": {
-    "name": "DeMar DeRozan",
-    "team": "DEN",
-    "status": "Out",
-    "short": "DeRozan (back) is listed as questionable for Monday's game against Detroit.",
+    "short": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
     "relevant": true
   },
   "4431767": {
     "name": "Christian Braun",
     "team": "DEN",
     "status": "Out",
-    "short": "Braun is questionable for Monday's game against the Pistons due to an illness.",
+    "short": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
+    "relevant": true
+  },
+  "3936299": {
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
     "relevant": true
   },
   "4592427": {
