@@ -90,19 +90,19 @@
     "short": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "5106268": {
+    "name": "Nae'Qwan Tomlin",
+    "team": "CLE",
+    "status": "Out",
+    "short": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
+    "relevant": false
+  },
   "4432158": {
     "name": "Evan Mobley",
     "team": "CLE",
     "status": "Out",
     "short": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
     "relevant": true
-  },
-  "5106268": {
-    "name": "Nae'Qwan Tomlin",
-    "team": "CLE",
-    "status": "Out",
-    "short": "Tomlin (back) will remain on the inactive list for Sunday's game against the Heat.",
-    "relevant": false
   },
   "4278049": {
     "name": "Daniel Gafford",
@@ -149,9 +149,58 @@
   "4592427": {
     "name": "Spencer Jones",
     "team": "DEN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Jones (thumb) has been ruled out for the remainder of Sunday's game against the Raptors, Bennett Durando of The Denver Post reports.",
     "relevant": false
+  },
+  "3978": {
+    "name": "DeMar DeRozan",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "DeRozan chipped in nine points (4-8 FG, 0-1 3Pt, 1-1 FT), five rebounds, one assist and one steal across 17 minutes during Tuesday's 120-101 loss to the Mavericks.",
+    "relevant": null
+  },
+  "3936299": {
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Murray amassed 18 points (7-19 FG, 0-5 3Pt, 4-4 FT), three rebounds, four assists and two steals across 34 minutes during Sunday's 118-105 loss to the Raptors.",
+    "relevant": null
+  },
+  "3064290": {
+    "name": "Aaron Gordon",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Gordon racked up 13 points (6-13 FG, 1-5 3Pt), five rebounds and one steal across 31 minutes during Sunday's 118-105 loss to Toronto.",
+    "relevant": null
+  },
+  "4431767": {
+    "name": "Christian Braun",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Braun finished with 20 points (8-13 FG, 2-4 3Pt, 2-2 FT), eight rebounds, three assists and one steal over 32 minutes during Friday's 120-107 win over the Jazz.",
+    "relevant": null
+  },
+  "4278562": {
+    "name": "Paul Reed",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "short": "Reed chipped in 16 points (7-12 FG, 1-2 3Pt, 1-1 FT), four rebounds, three assists and one block across 28 minutes during Sunday's 108-101 loss to the Magic.",
+    "relevant": null
+  },
+  "4066372": {
+    "name": "Kevin Huerter",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "short": "Huerter registered six points (2-8 FG, 0-4 3Pt, 2-3 FT), two rebounds, five assists and two blocks across 24 minutes during Friday's 113-98 victory over the Bucks.",
+    "relevant": null
+  },
+  "4432166": {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "status": "Out",
+    "short": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
+    "relevant": null
   },
   "3157465": {
     "name": "Duncan Robinson",
@@ -166,13 +215,6 @@
     "status": "Out",
     "short": "Duren (hamstring) was assigned to the G League's Motor City Cruise on Monday.",
     "relevant": true
-  },
-  "4432166": {
-    "name": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "short": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
-    "relevant": null
   },
   "5258459": {
     "name": "Ebuka Okorie",
