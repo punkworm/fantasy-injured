@@ -447,6 +447,13 @@
     "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
   },
+  "4397140": {
+    "name": "Kevin Porter Jr.",
+    "team": "ORL",
+    "status": "Day-To-Day",
+    "short": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
+    "relevant": true
+  },
   "4432573": {
     "name": "Paolo Banchero",
     "team": "ORL",
@@ -474,13 +481,6 @@
     "status": "Out",
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
-  },
-  "4397140": {
-    "name": "Kevin Porter Jr.",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
-    "relevant": true
   },
   "3912848": {
     "name": "Dean Wade",
@@ -632,7 +632,7 @@
   "3133602": {
     "name": "Svi Mykhailiuk",
     "team": "UTAH",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
     "relevant": false
   },
