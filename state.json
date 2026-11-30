@@ -38,8 +38,15 @@
     "name": "Mitchell Robinson",
     "team": "BOS",
     "status": "Out",
-    "short": "Robinson (illness) has been ruled out for Sunday's game against the Spurs, Zack Cox of the Boston Herald reports.",
+    "short": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports.",
     "relevant": false
+  },
+  "4251": {
+    "name": "Paul George",
+    "team": "BOS",
+    "status": "Out",
+    "short": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
+    "relevant": true
   },
   "3150844": {
     "name": "Moritz Wagner",
@@ -628,6 +635,27 @@
     "status": "Out",
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
+  },
+  "4395723": {
+    "name": "Keldon Johnson",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Johnson (knee) is available for Sunday's game against the Celtics.",
+    "relevant": null
+  },
+  "5037871": {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "status": "Out",
+    "short": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
+    "relevant": true
+  },
+  "5104157": {
+    "name": "Victor Wembanyama",
+    "team": "SA",
+    "status": "Out",
+    "short": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
+    "relevant": true
   },
   "6440": {
     "name": "Tobias Harris",
