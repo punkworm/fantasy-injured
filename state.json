@@ -191,16 +191,23 @@
   "4278562": {
     "name": "Paul Reed",
     "team": "DET",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Reed (wrist) is listed as questionable for Monday's game against the Nuggets.",
     "relevant": true
   },
   "4066372": {
     "name": "Kevin Huerter",
     "team": "DET",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Huerter (calf) is questionable for Monday's game against Denver.",
     "relevant": false
+  },
+  "3157465": {
+    "name": "Duncan Robinson",
+    "team": "DET",
+    "status": "Out",
+    "short": "Robinson (quadriceps) is listed as questionable for Monday's game against Denver.",
+    "relevant": true
   },
   "4433621": {
     "name": "Jalen Duren",
