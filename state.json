@@ -97,13 +97,6 @@
     "short": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
     "relevant": true
   },
-  "3992": {
-    "name": "James Harden",
-    "team": "CLE",
-    "status": "Day-To-Day",
-    "short": "Harden accumulated 20 points (6-15 FG, 2-6 3Pt, 6-7 FT), four rebounds and nine assists over 34 minutes during Sunday's 124-119 loss to the Heat.",
-    "relevant": null
-  },
   "4702134": {
     "name": "Norchad Omier",
     "team": "CLE",
@@ -163,9 +156,16 @@
   "4592427": {
     "name": "Spencer Jones",
     "team": "DEN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
     "relevant": false
+  },
+  "3936299": {
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
+    "relevant": null
   },
   "3064290": {
     "name": "Aaron Gordon",
