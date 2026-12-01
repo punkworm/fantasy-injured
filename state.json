@@ -146,6 +146,13 @@
     "short": "Biberovic (heel) is out for Friday's game against the Suns.",
     "relevant": false
   },
+  "4592427": {
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
+    "relevant": false
+  },
   "3936299": {
     "name": "Jamal Murray",
     "team": "DEN",
@@ -173,13 +180,6 @@
     "status": "Day-To-Day",
     "short": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
     "relevant": true
-  },
-  "4592427": {
-    "name": "Spencer Jones",
-    "team": "DEN",
-    "status": "Out",
-    "short": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
-    "relevant": false
   },
   "4278562": {
     "name": "Paul Reed",
