@@ -65,9 +65,9 @@
   "5044385": {
     "name": "Leonard Miller",
     "team": "CHI",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
-    "relevant": null
+    "relevant": false
   },
   "2595516": {
     "name": "Norman Powell",
@@ -86,7 +86,7 @@
   "3992": {
     "name": "James Harden",
     "team": "CLE",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
     "relevant": null
   },
@@ -355,13 +355,6 @@
     "status": "Day-To-Day",
     "short": "Jaquez (ankle) won't play Monday against San Antonio.",
     "relevant": true
-  },
-  "5214640": {
-    "name": "Kasparas Jakucionis",
-    "team": "MIL",
-    "status": "Out",
-    "short": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
-    "relevant": false
   },
   "3133628": {
     "name": "Myles Turner",
