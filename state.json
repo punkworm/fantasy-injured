@@ -66,7 +66,7 @@
     "name": "Leonard Miller",
     "team": "CHI",
     "status": "Out",
-    "short": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
+    "short": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
     "relevant": false
   },
   "2595516": {
@@ -87,7 +87,7 @@
     "name": "James Harden",
     "team": "CLE",
     "status": "Out",
-    "short": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+    "short": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
     "relevant": null
   },
   "4702134": {
@@ -627,6 +627,13 @@
     "team": "SAC",
     "status": "Out",
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+    "relevant": null
+  },
+  "4845367": {
+    "name": "Stephon Castle",
+    "team": "SA",
+    "status": "Out",
+    "short": "Castle tallied 27 points (10-22 FG, 5-13 3Pt, 2-3 FT), 11 rebounds, eight assists, one steal and two blocks in 36 minutes during Monday's 132-125 loss to Milwaukee.",
     "relevant": null
   },
   "5037871": {
