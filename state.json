@@ -394,7 +394,7 @@
   "4432848": {
     "name": "Jaime Jaquez Jr.",
     "team": "MIL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Jaquez (ankle) won't play Monday against San Antonio.",
     "relevant": true
   },
@@ -685,18 +685,18 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
-  "5037871": {
-    "name": "Dylan Harper",
-    "team": "SA",
-    "status": "Out",
-    "short": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
-    "relevant": true
-  },
   "5104157": {
     "name": "Victor Wembanyama",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
+    "relevant": true
+  },
+  "5037871": {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
     "relevant": true
   },
   "6440": {
