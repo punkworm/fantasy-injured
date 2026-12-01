@@ -485,9 +485,16 @@
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
-    "relevant": null
+    "relevant": false
+  },
+  "3062679": {
+    "name": "Josh Hart",
+    "team": "NY",
+    "status": "Out",
+    "short": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
+    "relevant": true
   },
   "6585": {
     "name": "Andre Drummond",
@@ -495,13 +502,6 @@
     "status": "Out",
     "short": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
     "relevant": false
-  },
-  "3062679": {
-    "name": "Josh Hart",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
-    "relevant": true
   },
   "4432823": {
     "name": "Jaylin Williams",
