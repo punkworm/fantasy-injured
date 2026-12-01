@@ -34,13 +34,6 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
-  "4351852": {
-    "name": "Mitchell Robinson",
-    "team": "BOS",
-    "status": "Out",
-    "short": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports.",
-    "relevant": false
-  },
   "4251": {
     "name": "Paul George",
     "team": "BOS",
@@ -402,7 +395,7 @@
     "name": "Jaime Jaquez Jr.",
     "team": "MIL",
     "status": "Out",
-    "short": "Jaquez (ankle) won't play Monday against San Antonio.",
+    "short": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
     "relevant": true
   },
   "5214640": {
