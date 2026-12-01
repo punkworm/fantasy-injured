@@ -1,11 +1,4 @@
 {
-  "4278039": {
-    "name": "Nickeil Alexander-Walker",
-    "team": "ATL",
-    "status": "Day-To-Day",
-    "short": "Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.",
-    "relevant": null
-  },
   "3146557": {
     "name": "Jock Landale",
     "team": "ATL",
@@ -271,13 +264,6 @@
     "status": "Out",
     "short": "VanVleet (rest) is out for Tuesday's game against Toronto.",
     "relevant": null
-  },
-  "4396993": {
-    "name": "Tyrese Haliburton",
-    "team": "IND",
-    "status": "Out",
-    "short": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
-    "relevant": true
   },
   "5157066": {
     "name": "Johnny Furphy",
@@ -559,13 +545,6 @@
     "short": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
     "relevant": false
   },
-  "4870562": {
-    "name": "Dominick Barlow",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Barlow (back) is listed as probable for Tuesday's game against Memphis.",
-    "relevant": false
-  },
   "3917376": {
     "name": "Jaylen Brown",
     "team": "PHI",
@@ -656,13 +635,6 @@
     "status": "Out",
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
-  },
-  "5104157": {
-    "name": "Victor Wembanyama",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
-    "relevant": true
   },
   "5037871": {
     "name": "Dylan Harper",
