@@ -433,6 +433,13 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
+  "5061589": {
+    "name": "Yves Missi",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Missi (knee) is listed as questionable for Wednesday's game against the Lakers.",
+    "relevant": false
+  },
   "4683634": {
     "name": "Bennedict Mathurin",
     "team": "NO",
@@ -452,13 +459,6 @@
     "team": "NO",
     "status": "Day-To-Day",
     "short": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
-    "relevant": false
-  },
-  "5061589": {
-    "name": "Yves Missi",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
     "relevant": false
   },
   "4683742": {
