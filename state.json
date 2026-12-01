@@ -433,25 +433,32 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
-  "5061589": {
-    "name": "Yves Missi",
+  "4683634": {
+    "name": "Bennedict Mathurin",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
-    "relevant": false
+    "short": "Mathurin (foot) is questionable for Wednesday's game against the Lakers.",
+    "relevant": null
   },
   "4397688": {
     "name": "Trey Murphy III",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
+    "short": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
     "relevant": true
   },
   "4277813": {
     "name": "Herbert Jones",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "Jones (knee) has been ruled out for Monday's game against the Kings.",
+    "short": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
+    "relevant": false
+  },
+  "5061589": {
+    "name": "Yves Missi",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
     "relevant": false
   },
   "4683742": {
