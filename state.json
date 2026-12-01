@@ -97,6 +97,13 @@
     "short": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "4702134": {
+    "name": "Norchad Omier",
+    "team": "CLE",
+    "status": "Out",
+    "short": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+    "relevant": false
+  },
   "5106268": {
     "name": "Nae'Qwan Tomlin",
     "team": "CLE",
@@ -272,19 +279,19 @@
     "short": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
     "relevant": null
   },
-  "4592857": {
-    "name": "Isaiah Crawford",
-    "team": "HOU",
-    "status": "Out",
-    "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-    "relevant": false
-  },
   "2991230": {
     "name": "Fred VanVleet",
     "team": "HOU",
-    "status": "Out",
-    "short": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+    "status": "Day-To-Day",
+    "short": "VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 minutes.",
     "relevant": null
+  },
+  "4592857": {
+    "name": "Isaiah Crawford",
+    "team": "HOU",
+    "status": "Day-To-Day",
+    "short": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
+    "relevant": false
   },
   "2530530": {
     "name": "T.J. McConnell",
@@ -317,8 +324,8 @@
   "5108024": {
     "name": "Yanic Konan Niederhauser",
     "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
+    "status": "Out",
+    "short": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
     "relevant": false
   },
   "6580": {
