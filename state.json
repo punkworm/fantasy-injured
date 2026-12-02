@@ -167,19 +167,19 @@
     "short": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
     "relevant": false
   },
+  "4432166": {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "status": "Out",
+    "short": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
+    "relevant": null
+  },
   "4433621": {
     "name": "Jalen Duren",
     "team": "DET",
     "status": "Out",
     "short": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
     "relevant": true
-  },
-  "4432166": {
-    "name": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "short": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
-    "relevant": null
   },
   "4278562": {
     "name": "Paul Reed",
@@ -648,6 +648,13 @@
     "team": "SA",
     "status": "Out",
     "short": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
+    "relevant": null
+  },
+  "4433134": {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Barnes recorded 39 points (17-32 FG, 2-6 3Pt, 3-3 FT), four rebounds, nine assists, one block and three steals in 38 minutes during Tuesday's 119-114 loss to Houston.",
     "relevant": null
   },
   "6450": {
