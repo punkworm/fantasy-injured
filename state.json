@@ -545,6 +545,13 @@
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
   },
+  "1966": {
+    "name": "LeBron James",
+    "team": "PHI",
+    "status": "Out",
+    "short": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+    "relevant": true
+  },
   "4870562": {
     "name": "Dominick Barlow",
     "team": "PHI",
@@ -571,13 +578,6 @@
     "team": "PHI",
     "status": "Out",
     "short": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-    "relevant": true
-  },
-  "1966": {
-    "name": "LeBron James",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "James (back) is doubtful for Wednesday's game against Denver.",
     "relevant": true
   },
   "4871141": {
