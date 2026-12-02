@@ -167,6 +167,13 @@
     "short": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
     "relevant": false
   },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
+    "relevant": true
+  },
   "4432166": {
     "name": "Cade Cunningham",
     "team": "DET",
@@ -187,13 +194,6 @@
     "status": "Day-To-Day",
     "short": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies.",
     "relevant": false
-  },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
-    "relevant": true
   },
   "5258459": {
     "name": "Ebuka Okorie",
@@ -356,6 +356,13 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "5214640": {
+    "name": "Kasparas Jakucionis",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
+    "relevant": false
+  },
   "4432848": {
     "name": "Jaime Jaquez Jr.",
     "team": "MIL",
@@ -466,13 +473,6 @@
     "team": "OKC",
     "status": "Out",
     "short": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
-    "relevant": false
-  },
-  "5159925": {
-    "name": "Nikola Topic",
-    "team": "OKC",
-    "status": "Out",
-    "short": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
     "relevant": false
   },
   "4593803": {
