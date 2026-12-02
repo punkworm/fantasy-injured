@@ -643,18 +643,18 @@
     "short": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
     "relevant": true
   },
-  "4432811": {
-    "name": "Josh Green",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
-    "relevant": false
-  },
   "3133602": {
     "name": "Svi Mykhailiuk",
     "team": "UTAH",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
+    "relevant": false
+  },
+  "4432811": {
+    "name": "Josh Green",
+    "team": "UTAH",
+    "status": "Day-To-Day",
+    "short": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
     "relevant": false
   },
   "4066336": {
