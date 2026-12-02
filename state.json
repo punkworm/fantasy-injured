@@ -391,6 +391,20 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
+  "4683634": {
+    "name": "Bennedict Mathurin",
+    "team": "NO",
+    "status": "Out",
+    "short": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
+    "relevant": false
+  },
+  "4277813": {
+    "name": "Herbert Jones",
+    "team": "NO",
+    "status": "Out",
+    "short": "Jones (knee) is out for Wednesday's game against the Lakers.",
+    "relevant": false
+  },
   "4712862": {
     "name": "Malik Dia",
     "team": "NO",
@@ -405,26 +419,12 @@
     "short": "Missi (knee) is listed as questionable for Wednesday's game against the Lakers.",
     "relevant": false
   },
-  "4683634": {
-    "name": "Bennedict Mathurin",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Mathurin (foot) is questionable for Wednesday's game against the Lakers.",
-    "relevant": null
-  },
   "4397688": {
     "name": "Trey Murphy III",
     "team": "NO",
     "status": "Day-To-Day",
     "short": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
     "relevant": true
-  },
-  "4277813": {
-    "name": "Herbert Jones",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
-    "relevant": false
   },
   "4683742": {
     "name": "Julian Reese",
