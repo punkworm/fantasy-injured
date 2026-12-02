@@ -251,6 +251,13 @@
     "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
     "relevant": false
   },
+  "4396993": {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Out",
+    "short": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
+    "relevant": true
+  },
   "2530530": {
     "name": "T.J. McConnell",
     "team": "IND",
@@ -264,13 +271,6 @@
     "status": "Out",
     "short": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
     "relevant": false
-  },
-  "4396993": {
-    "name": "Tyrese Haliburton",
-    "team": "IND",
-    "status": "Out",
-    "short": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
-    "relevant": true
   },
   "4433076": {
     "name": "Ben Sheppard",
