@@ -153,19 +153,19 @@
     "short": "De Larrea (knee) is out for Friday's game against the Suns.",
     "relevant": false
   },
+  "4592427": {
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
+    "relevant": false
+  },
   "4431767": {
     "name": "Christian Braun",
     "team": "DEN",
     "status": "Day-To-Day",
     "short": "Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
     "relevant": true
-  },
-  "4592427": {
-    "name": "Spencer Jones",
-    "team": "DEN",
-    "status": "Out",
-    "short": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
-    "relevant": false
   },
   "4433621": {
     "name": "Jalen Duren",
@@ -647,7 +647,7 @@
     "name": "Zach LaVine",
     "team": "SAC",
     "status": "Out",
-    "short": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix.",
+    "short": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": true
   },
   "3907387": {
