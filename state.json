@@ -65,7 +65,7 @@
   "5044385": {
     "name": "Leonard Miller",
     "team": "CHI",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
     "relevant": false
   },
@@ -86,7 +86,7 @@
   "3992": {
     "name": "James Harden",
     "team": "CLE",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
     "relevant": null
   },
@@ -237,19 +237,19 @@
     "short": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
     "relevant": null
   },
-  "4592857": {
-    "name": "Isaiah Crawford",
-    "team": "HOU",
-    "status": "Out",
-    "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-    "relevant": false
-  },
   "2991230": {
     "name": "Fred VanVleet",
     "team": "HOU",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "VanVleet (rest) is out for Tuesday's game against Toronto.",
     "relevant": null
+  },
+  "4592857": {
+    "name": "Isaiah Crawford",
+    "team": "HOU",
+    "status": "Day-To-Day",
+    "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+    "relevant": false
   },
   "4396993": {
     "name": "Tyrese Haliburton",
@@ -275,7 +275,7 @@
   "5108024": {
     "name": "Yanic Konan Niederhauser",
     "team": "LAC",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
     "relevant": false
   },
@@ -303,7 +303,7 @@
   "4600663": {
     "name": "Zach Edey",
     "team": "MEM",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
     "relevant": true
   },
@@ -436,14 +436,14 @@
   "3062679": {
     "name": "Josh Hart",
     "team": "NY",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Hart (calf) is out for Tuesday's game against the Bulls.",
     "relevant": true
   },
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
     "relevant": false
   },
