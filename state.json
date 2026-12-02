@@ -524,6 +524,20 @@
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
   },
+  "3059318": {
+    "name": "Joel Embiid",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Embiid registered 14 points (4-12 FG, 0-2 3Pt, 6-7 FT), 11 rebounds, eight assists and three blocks over 35 minutes in Tuesday's 103-97 win over the Grizzlies.",
+    "relevant": true
+  },
+  "1966": {
+    "name": "LeBron James",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "James finished with 20 points (9-12 FG, 2-3 3Pt, 0-1 FT), seven rebounds, seven assists and one steal in 38 minutes during Tuesday's 103-97 victory over the Grizzlies.",
+    "relevant": null
+  },
   "3912848": {
     "name": "Dean Wade",
     "team": "PHI",
