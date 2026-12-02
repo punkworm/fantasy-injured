@@ -251,19 +251,19 @@
     "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
     "relevant": false
   },
-  "5157066": {
-    "name": "Johnny Furphy",
-    "team": "IND",
-    "status": "Out",
-    "short": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-    "relevant": false
-  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
     "status": "Out",
     "short": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
     "relevant": true
+  },
+  "5157066": {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Out",
+    "short": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+    "relevant": false
   },
   "4433076": {
     "name": "Ben Sheppard",
