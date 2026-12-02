@@ -657,6 +657,13 @@
     "short": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
     "relevant": null
   },
+  "4395625": {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
+    "relevant": true
+  },
   "5149115": {
     "name": "Allen Graves",
     "team": "TOR",
@@ -669,13 +676,6 @@
     "team": "TOR",
     "status": "Out",
     "short": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
-    "relevant": true
-  },
-  "4395625": {
-    "name": "RJ Barrett",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.",
     "relevant": true
   },
   "3133602": {
