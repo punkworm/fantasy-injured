@@ -461,6 +461,13 @@
     "short": "Murray (ankle) is out for Friday's game against Memphis.",
     "relevant": true
   },
+  "3062679": {
+    "name": "Josh Hart",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Hart (calf) is listed as probable for Wednesday's game versus Milwaukee.",
+    "relevant": true
+  },
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
@@ -474,13 +481,6 @@
     "status": "Out",
     "short": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
     "relevant": false
-  },
-  "3062679": {
-    "name": "Josh Hart",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Hart (calf) is listed as questionable for Wednesday's game against the Bucks.",
-    "relevant": true
   },
   "4432823": {
     "name": "Jaylin Williams",
