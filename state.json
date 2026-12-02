@@ -80,7 +80,7 @@
     "name": "James Harden",
     "team": "CLE",
     "status": "Day-To-Day",
-    "short": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
+    "short": "Harden (illness) is questionable for Thursday's game against Chicago.",
     "relevant": null
   },
   "4702134": {
@@ -104,6 +104,13 @@
     "short": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
     "relevant": true
   },
+  "3138160": {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
+    "relevant": false
+  },
   "5106040": {
     "name": "Tobi Lawal",
     "team": "DAL",
@@ -125,13 +132,6 @@
     "short": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
     "relevant": false
   },
-  "3138160": {
-    "name": "Caleb Martin",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Martin (ankle) is doubtful for Wednesday's game against the Magic.",
-    "relevant": false
-  },
   "4683688": {
     "name": "Dereck Lively II",
     "team": "DAL",
@@ -145,13 +145,6 @@
     "status": "Out",
     "short": "De Larrea (knee) is out for Friday's game against the Suns.",
     "relevant": false
-  },
-  "4431767": {
-    "name": "Christian Braun",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Braun (illness) is expected to play in Wednesday's game against Philadelphia, Vic Lombardi of Altitude Sports reports.",
-    "relevant": true
   },
   "4592427": {
     "name": "Spencer Jones",
