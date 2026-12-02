@@ -300,13 +300,6 @@
     "short": "Thybulle (back) is listed as questionable for Wednesday's game versus New Orleans.",
     "relevant": null
   },
-  "4600663": {
-    "name": "Zach Edey",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
-    "relevant": true
-  },
   "4431785": {
     "name": "Scotty Pippen Jr.",
     "team": "MEM",
@@ -524,33 +517,40 @@
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
   },
-  "3059318": {
-    "name": "Joel Embiid",
+  "4870562": {
+    "name": "Dominick Barlow",
     "team": "PHI",
     "status": "Out",
-    "short": "Embiid registered 14 points (4-12 FG, 0-2 3Pt, 6-7 FT), 11 rebounds, eight assists and three blocks over 35 minutes in Tuesday's 103-97 win over the Grizzlies.",
-    "relevant": true
-  },
-  "1966": {
-    "name": "LeBron James",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "James finished with 20 points (9-12 FG, 2-3 3Pt, 0-1 FT), seven rebounds, seven assists and one steal in 38 minutes during Tuesday's 103-97 victory over the Grizzlies.",
+    "short": "Barlow recorded 16 points (8-12 FG), nine rebounds, one assist, one block and two steals across 30 minutes during Tuesday's 103-97 win over the Grizzlies.",
     "relevant": null
   },
   "3912848": {
     "name": "Dean Wade",
     "team": "PHI",
     "status": "Out",
-    "short": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
+    "short": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
     "relevant": false
   },
   "3917376": {
     "name": "Jaylen Brown",
     "team": "PHI",
     "status": "Out",
-    "short": "Brown (hamstring) won't play Tuesday against Memphis.",
+    "short": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
     "relevant": true
+  },
+  "3059318": {
+    "name": "Joel Embiid",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
+    "relevant": true
+  },
+  "1966": {
+    "name": "LeBron James",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "James (back) is doubtful for Wednesday's game against Denver.",
+    "relevant": null
   },
   "4871141": {
     "name": "Ariel Hukporti",
@@ -650,11 +650,25 @@
     "short": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
     "relevant": null
   },
+  "5093267": {
+    "name": "Collin Murray-Boyles",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
+    "relevant": false
+  },
+  "4395724": {
+    "name": "Immanuel Quickley",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
+    "relevant": true
+  },
   "4433134": {
     "name": "Scottie Barnes",
     "team": "TOR",
     "status": "Day-To-Day",
-    "short": "Barnes recorded 39 points (17-32 FG, 2-6 3Pt, 3-3 FT), four rebounds, nine assists, one block and three steals in 38 minutes during Tuesday's 119-114 loss to Houston.",
+    "short": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.",
     "relevant": null
   },
   "6450": {
