@@ -104,10 +104,17 @@
     "short": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
     "relevant": true
   },
+  "4432107": {
+    "name": "Marcus Sasser",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+    "relevant": false
+  },
   "3138160": {
     "name": "Caleb Martin",
     "team": "DAL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
     "relevant": false
   },
@@ -116,13 +123,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "Lawal (groin) won't play Wednesday versus the Magic.",
-    "relevant": false
-  },
-  "4432107": {
-    "name": "Marcus Sasser",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
     "relevant": false
   },
   "5148538": {
@@ -258,6 +258,20 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "3913176": {
+    "name": "Brandon Ingram",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+    "relevant": null
+  },
+  "4066648": {
+    "name": "Rui Hachimura",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
+    "relevant": true
+  },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
@@ -265,26 +279,12 @@
     "short": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
     "relevant": null
   },
-  "4066648": {
-    "name": "Rui Hachimura",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-    "relevant": true
-  },
   "5108024": {
     "name": "Yanic Konan Niederhauser",
     "team": "LAC",
     "status": "Out",
     "short": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
     "relevant": false
-  },
-  "3913176": {
-    "name": "Brandon Ingram",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-    "relevant": null
   },
   "6580": {
     "name": "Bradley Beal",
@@ -433,19 +433,19 @@
     "short": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
     "relevant": null
   },
+  "3136195": {
+    "name": "Karl-Anthony Towns",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
+    "relevant": true
+  },
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
     "status": "Day-To-Day",
     "short": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
     "relevant": false
-  },
-  "3136195": {
-    "name": "Karl-Anthony Towns",
-    "team": "NY",
-    "status": "Out",
-    "short": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
-    "relevant": true
   },
   "6585": {
     "name": "Andre Drummond",
@@ -657,31 +657,31 @@
     "short": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
     "relevant": null
   },
+  "5093267": {
+    "name": "Collin Murray-Boyles",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
+    "relevant": false
+  },
   "4431684": {
     "name": "Trayce Jackson-Davis",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
     "relevant": false
   },
   "4433134": {
     "name": "Scottie Barnes",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
     "relevant": true
-  },
-  "5093267": {
-    "name": "Collin Murray-Boyles",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
-    "relevant": false
   },
   "4395724": {
     "name": "Immanuel Quickley",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
     "relevant": true
   },
