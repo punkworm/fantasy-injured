@@ -510,25 +510,18 @@
     "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
     "relevant": false
   },
-  "4870562": {
-    "name": "Dominick Barlow",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-    "relevant": null
-  },
   "3912848": {
     "name": "Dean Wade",
     "team": "PHI",
     "status": "Out",
-    "short": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
+    "short": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
     "relevant": false
   },
   "3917376": {
     "name": "Jaylen Brown",
     "team": "PHI",
     "status": "Out",
-    "short": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
+    "short": "Brown (hamstring) is out for Friday's game against Atlanta.",
     "relevant": true
   },
   "4871141": {
