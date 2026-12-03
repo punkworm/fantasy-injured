@@ -366,7 +366,7 @@
   "3032976": {
     "name": "Rudy Gobert",
     "team": "MIN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
     "relevant": true
   },
@@ -398,6 +398,13 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
+  "4277813": {
+    "name": "Herbert Jones",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Jones (knee) is out for Wednesday's game against the Lakers.",
+    "relevant": false
+  },
   "4683634": {
     "name": "Bennedict Mathurin",
     "team": "NO",
@@ -411,13 +418,6 @@
     "status": "Day-To-Day",
     "short": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
     "relevant": null
-  },
-  "4277813": {
-    "name": "Herbert Jones",
-    "team": "NO",
-    "status": "Out",
-    "short": "Jones (knee) is out for Wednesday's game against the Lakers.",
-    "relevant": false
   },
   "4712862": {
     "name": "Malik Dia",
@@ -639,7 +639,7 @@
   "4845367": {
     "name": "Stephon Castle",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
     "relevant": null
   },
