@@ -552,18 +552,25 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "5217746": {
+    "name": "Yang Hansen",
+    "team": "POR",
+    "status": "Out",
+    "short": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
+    "relevant": false
+  },
+  "6606": {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "status": "Out",
+    "short": "Lillard (calf) is listed as out for Thursday's game against Utah.",
+    "relevant": null
+  },
   "4066211": {
     "name": "Robert Williams III",
     "team": "POR",
     "status": "Day-To-Day",
     "short": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
-    "relevant": false
-  },
-  "5217746": {
-    "name": "Yang Hansen",
-    "team": "POR",
-    "status": "Day-To-Day",
-    "short": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
     "relevant": false
   },
   "4706557": {
@@ -572,13 +579,6 @@
     "status": "Out",
     "short": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
     "relevant": false
-  },
-  "6606": {
-    "name": "Damian Lillard",
-    "team": "POR",
-    "status": "Out",
-    "short": "Lillard (calf) won't play in Tuesday's game against the Timberwolves.",
-    "relevant": null
   },
   "4578893": {
     "name": "Vit Krejci",
@@ -664,18 +664,18 @@
     "short": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
     "relevant": true
   },
+  "4432811": {
+    "name": "Josh Green",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
+    "relevant": false
+  },
   "3133602": {
     "name": "Svi Mykhailiuk",
     "team": "UTAH",
     "status": "Out",
-    "short": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
-    "relevant": false
-  },
-  "4432811": {
-    "name": "Josh Green",
-    "team": "UTAH",
-    "status": "Day-To-Day",
-    "short": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
+    "short": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
     "relevant": false
   },
   "4066336": {
