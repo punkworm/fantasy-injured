@@ -223,6 +223,13 @@
     "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
     "relevant": false
   },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
+    "relevant": false
+  },
   "4592829": {
     "name": "Quenton Jackson",
     "team": "IND",
@@ -237,13 +244,6 @@
     "short": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
     "relevant": true
   },
-  "2530530": {
-    "name": "T.J. McConnell",
-    "team": "IND",
-    "status": "Out",
-    "short": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-    "relevant": false
-  },
   "5157066": {
     "name": "Johnny Furphy",
     "team": "IND",
@@ -257,6 +257,13 @@
     "status": "Out",
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
+  },
+  "4396907": {
+    "name": "Darius Garland",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Garland closed Tuesday's 104-94 victory over the Suns with 28 points (11-21 FG, 5-8 3Pt, 1-1 FT), two rebounds, seven assists and one steal in 33 minutes.",
+    "relevant": null
   },
   "4066648": {
     "name": "Rui Hachimura",
