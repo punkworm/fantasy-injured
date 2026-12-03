@@ -251,19 +251,19 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "4066648": {
+    "name": "Rui Hachimura",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
+    "relevant": true
+  },
   "5108024": {
     "name": "Yanic Konan Niederhauser",
     "team": "LAC",
     "status": "Out",
     "short": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
     "relevant": false
-  },
-  "4066648": {
-    "name": "Rui Hachimura",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
-    "relevant": null
   },
   "3913176": {
     "name": "Brandon Ingram",
@@ -628,6 +628,13 @@
     "status": "Out",
     "short": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
     "relevant": null
+  },
+  "4431684": {
+    "name": "Trayce Jackson-Davis",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Jackson-Davis (illness) isn't listed on the injury report for Sunday's game against New York, Zulfi Sheikh of Sportsnet.ca reports.",
+    "relevant": false
   },
   "4433134": {
     "name": "Scottie Barnes",
