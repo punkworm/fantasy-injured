@@ -345,9 +345,9 @@
   "3032976": {
     "name": "Rudy Gobert",
     "team": "MIN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-    "relevant": null
+    "relevant": true
   },
   "4432816": {
     "name": "LaMelo Ball",
