@@ -223,6 +223,13 @@
     "short": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
     "relevant": false
   },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
+    "relevant": false
+  },
   "4592829": {
     "name": "Quenton Jackson",
     "team": "IND",
@@ -236,13 +243,6 @@
     "status": "Out",
     "short": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
     "relevant": true
-  },
-  "2530530": {
-    "name": "T.J. McConnell",
-    "team": "IND",
-    "status": "Out",
-    "short": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-    "relevant": false
   },
   "5157066": {
     "name": "Johnny Furphy",
@@ -398,19 +398,19 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
-  "4437244": {
-    "name": "Jalen Green",
-    "team": "NO",
-    "status": "Out",
-    "short": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
-    "relevant": null
-  },
   "4683634": {
     "name": "Bennedict Mathurin",
     "team": "NO",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
     "relevant": false
+  },
+  "4437244": {
+    "name": "Jalen Green",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
+    "relevant": null
   },
   "4277813": {
     "name": "Herbert Jones",
@@ -565,6 +565,13 @@
     "status": "Out",
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
+  },
+  "3907497": {
+    "name": "Dejounte Murray",
+    "team": "PHX",
+    "status": "Out",
+    "short": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+    "relevant": true
   },
   "4701232": {
     "name": "Mark Williams",
