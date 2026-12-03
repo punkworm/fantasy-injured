@@ -636,13 +636,6 @@
     "short": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
     "relevant": null
   },
-  "4592479": {
-    "name": "Julian Champagnie",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness.",
-    "relevant": null
-  },
   "6440": {
     "name": "Tobias Harris",
     "team": "SA",
@@ -657,6 +650,13 @@
     "short": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
     "relevant": null
   },
+  "4433134": {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
+    "relevant": true
+  },
   "5093267": {
     "name": "Collin Murray-Boyles",
     "team": "TOR",
@@ -670,13 +670,6 @@
     "status": "Out",
     "short": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
     "relevant": true
-  },
-  "4433134": {
-    "name": "Scottie Barnes",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.",
-    "relevant": null
   },
   "6450": {
     "name": "Kawhi Leonard",
