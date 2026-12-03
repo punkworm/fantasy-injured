@@ -594,19 +594,19 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
-  "6440": {
-    "name": "Tobias Harris",
-    "team": "SA",
-    "status": "Out",
-    "short": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
-    "relevant": true
-  },
   "5101845": {
     "name": "Jayden Quaintance",
     "team": "SA",
     "status": "Out",
-    "short": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-    "relevant": null
+    "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+    "relevant": false
+  },
+  "6440": {
+    "name": "Tobias Harris",
+    "team": "SA",
+    "status": "Out",
+    "short": "Harris (calf) is out for Friday's game against the Mavericks.",
+    "relevant": true
   },
   "5093267": {
     "name": "Collin Murray-Boyles",
