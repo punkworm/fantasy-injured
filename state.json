@@ -594,19 +594,19 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "6440": {
+    "name": "Tobias Harris",
+    "team": "SA",
+    "status": "Out",
+    "short": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+    "relevant": true
+  },
   "5101845": {
     "name": "Jayden Quaintance",
     "team": "SA",
     "status": "Out",
     "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
     "relevant": false
-  },
-  "6440": {
-    "name": "Tobias Harris",
-    "team": "SA",
-    "status": "Out",
-    "short": "Harris (calf) is out for Friday's game against the Mavericks.",
-    "relevant": true
   },
   "5093267": {
     "name": "Collin Murray-Boyles",
