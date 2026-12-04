@@ -212,9 +212,9 @@
   "4592829": {
     "name": "Quenton Jackson",
     "team": "IND",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
-    "relevant": null
+    "relevant": false
   },
   "2530530": {
     "name": "T.J. McConnell",
