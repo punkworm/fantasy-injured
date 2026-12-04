@@ -244,6 +244,13 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "5108024": {
+    "name": "Yanic Konan Niederhauser",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+    "relevant": false
+  },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
@@ -264,13 +271,6 @@
     "status": "Day-To-Day",
     "short": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
     "relevant": true
-  },
-  "5108024": {
-    "name": "Yanic Konan Niederhauser",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-    "relevant": false
   },
   "6580": {
     "name": "Bradley Beal",
@@ -608,6 +608,13 @@
     "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
     "relevant": false
   },
+  "6450": {
+    "name": "Kawhi Leonard",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+    "relevant": true
+  },
   "5093267": {
     "name": "Collin Murray-Boyles",
     "team": "TOR",
@@ -634,13 +641,6 @@
     "team": "TOR",
     "status": "Day-To-Day",
     "short": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-    "relevant": true
-  },
-  "6450": {
-    "name": "Kawhi Leonard",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
     "relevant": true
   },
   "4395625": {
