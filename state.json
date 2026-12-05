@@ -2,9 +2,9 @@
   "4397020": {
     "name": "Luguentz Dort",
     "team": "ATL",
-    "status": "Day-To-Day",
-    "short": "Dort is questionable to return to Friday's game against the 76ers due to a left shoulder contusion, Kevin Chouinard of the Hawks' official site reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+    "relevant": false
   },
   "4873201": {
     "name": "Asa Newell",
@@ -100,22 +100,15 @@
   "4432107": {
     "name": "Marcus Sasser",
     "team": "DAL",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
     "relevant": false
   },
   "3138160": {
     "name": "Caleb Martin",
     "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-    "relevant": false
-  },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
     "status": "Out",
-    "short": "Lawal (groin) is questionable for Friday's game against San Antonio.",
+    "short": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
     "relevant": false
   },
   "5148538": {
