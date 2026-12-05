@@ -594,6 +594,13 @@
     "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
     "relevant": false
   },
+  "4395625": {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
+    "relevant": true
+  },
   "6450": {
     "name": "Kawhi Leonard",
     "team": "TOR",
@@ -601,40 +608,12 @@
     "short": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
     "relevant": true
   },
-  "5093267": {
-    "name": "Collin Murray-Boyles",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
-    "relevant": false
-  },
   "4431684": {
     "name": "Trayce Jackson-Davis",
     "team": "TOR",
     "status": "Day-To-Day",
     "short": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
     "relevant": false
-  },
-  "4433134": {
-    "name": "Scottie Barnes",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-    "relevant": true
-  },
-  "4395724": {
-    "name": "Immanuel Quickley",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-    "relevant": true
-  },
-  "4395625": {
-    "name": "RJ Barrett",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
-    "relevant": true
   },
   "4432811": {
     "name": "Josh Green",
