@@ -391,6 +391,13 @@
     "short": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
     "relevant": null
   },
+  "2528426": {
+    "name": "Jordan Clarkson",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
+    "relevant": false
+  },
   "3136195": {
     "name": "Karl-Anthony Towns",
     "team": "NY",
@@ -411,13 +418,6 @@
     "status": "Day-To-Day",
     "short": "",
     "relevant": null
-  },
-  "2528426": {
-    "name": "Jordan Clarkson",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
-    "relevant": false
   },
   "4900671": {
     "name": "Ajay Mitchell",
