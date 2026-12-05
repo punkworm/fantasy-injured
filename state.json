@@ -468,33 +468,33 @@
     "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
   },
-  "4432573": {
-    "name": "Paolo Banchero",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
-    "relevant": true
-  },
   "5107251": {
     "name": "Izaiyah Nelson",
     "team": "ORL",
     "status": "Out",
-    "short": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
-    "relevant": false
-  },
-  "4065654": {
-    "name": "Jonathan Isaac",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
+    "short": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
     "relevant": false
   },
   "5214637": {
     "name": "Noah Penda",
     "team": "ORL",
     "status": "Out",
-    "short": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
+    "short": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
     "relevant": false
+  },
+  "4065654": {
+    "name": "Jonathan Isaac",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+    "relevant": false
+  },
+  "4432573": {
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+    "relevant": true
   },
   "3912848": {
     "name": "Dean Wade",
