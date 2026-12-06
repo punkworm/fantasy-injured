@@ -618,9 +618,9 @@
   "4278129": {
     "name": "Deandre Ayton",
     "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
-    "relevant": null
+    "status": "Out",
+    "short": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+    "relevant": false
   },
   "4997537": {
     "name": "Tristan Vukcevic",
