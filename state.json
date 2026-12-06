@@ -34,11 +34,18 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "5175643": {
+    "name": "Egor Demin",
+    "team": "BKN",
+    "status": "Day-To-Day",
+    "short": "Demin (back) is listed as probable for Monday's game against the Bulls.",
+    "relevant": null
+  },
   "3150844": {
     "name": "Moritz Wagner",
     "team": "BKN",
     "status": "Out",
-    "short": "Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.",
+    "short": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
     "relevant": false
   },
   "5279130": {
@@ -299,6 +306,13 @@
     "status": "Out",
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
+  },
+  "3032977": {
+    "name": "Giannis Antetokounmpo",
+    "team": "MIA",
+    "status": "Day-To-Day",
+    "short": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
+    "relevant": null
   },
   "4601025": {
     "name": "Pelle Larsson",
