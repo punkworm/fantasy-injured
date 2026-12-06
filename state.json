@@ -86,16 +86,9 @@
   "5041951": {
     "name": "Meleek Thomas",
     "team": "CLE",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-    "relevant": null
-  },
-  "4066328": {
-    "name": "Jarrett Allen",
-    "team": "CLE",
-    "status": "Day-To-Day",
-    "short": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-    "relevant": null
+    "relevant": false
   },
   "4702134": {
     "name": "Norchad Omier",
