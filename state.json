@@ -363,19 +363,19 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
-  "4997538": {
-    "name": "Karlo Matkovic",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Matkovic notched five points (2-3 FG, 1-2 3Pt), four rebounds, one assist and one steal in 13 minutes during Monday's 123-119 overtime loss to the Suns.",
-    "relevant": null
-  },
   "4683634": {
     "name": "Bennedict Mathurin",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
+    "short": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
     "relevant": false
+  },
+  "4997538": {
+    "name": "Karlo Matkovic",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
+    "relevant": null
   },
   "4683742": {
     "name": "Julian Reese",
@@ -384,19 +384,19 @@
     "short": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
     "relevant": null
   },
+  "3934719": {
+    "name": "OG Anunoby",
+    "team": "NY",
+    "status": "Out",
+    "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+    "relevant": true
+  },
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
     "status": "Out",
     "short": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
     "relevant": false
-  },
-  "3934719": {
-    "name": "OG Anunoby",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-    "relevant": true
   },
   "4683730": {
     "name": "Jaden Akins",
