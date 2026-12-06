@@ -384,19 +384,19 @@
     "short": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
     "relevant": null
   },
+  "3934719": {
+    "name": "OG Anunoby",
+    "team": "NY",
+    "status": "Out",
+    "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+    "relevant": true
+  },
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
     "status": "Out",
     "short": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
     "relevant": false
-  },
-  "3934719": {
-    "name": "OG Anunoby",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-    "relevant": null
   },
   "4683730": {
     "name": "Jaden Akins",
