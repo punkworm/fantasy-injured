@@ -55,13 +55,6 @@
     "short": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
     "relevant": false
   },
-  "3032979": {
-    "name": "Dennis Schroder",
-    "team": "CHA",
-    "status": "Out",
-    "short": "Schroder (hamstring) is out for Wednesday's game the Bulls.",
-    "relevant": false
-  },
   "5061575": {
     "name": "Kon Knueppel",
     "team": "CHA",
@@ -86,7 +79,7 @@
   "5041951": {
     "name": "Meleek Thomas",
     "team": "CLE",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
     "relevant": false
   },
@@ -215,6 +208,13 @@
     "status": "Out",
     "short": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
     "relevant": null
+  },
+  "5157066": {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Out",
+    "short": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
+    "relevant": false
   },
   "4592829": {
     "name": "Quenton Jackson",
