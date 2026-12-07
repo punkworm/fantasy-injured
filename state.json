@@ -86,7 +86,7 @@
   "5041951": {
     "name": "Meleek Thomas",
     "team": "CLE",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
     "relevant": false
   },
@@ -317,7 +317,7 @@
   "4431671": {
     "name": "Jaden McDaniels",
     "team": "MIN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
     "relevant": true
   },
@@ -373,7 +373,7 @@
   "3934719": {
     "name": "OG Anunoby",
     "team": "NY",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
     "relevant": true
   },
