@@ -73,7 +73,7 @@
     "name": "Norman Powell",
     "team": "CHI",
     "status": "Out",
-    "short": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets.",
+    "short": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
     "relevant": true
   },
   "5095151": {
@@ -356,19 +356,19 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
-  "4683634": {
-    "name": "Bennedict Mathurin",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
-    "relevant": false
-  },
   "4997538": {
     "name": "Karlo Matkovic",
     "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
-    "relevant": null
+    "status": "Out",
+    "short": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
+    "relevant": false
+  },
+  "4683634": {
+    "name": "Bennedict Mathurin",
+    "team": "NO",
+    "status": "Out",
+    "short": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+    "relevant": false
   },
   "4683742": {
     "name": "Julian Reese",
