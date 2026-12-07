@@ -303,9 +303,9 @@
   "3032977": {
     "name": "Giannis Antetokounmpo",
     "team": "MIA",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Antetokounmpo (toe) is listed as doubtful for Monday's game against the Pacers.",
-    "relevant": null
+    "relevant": true
   },
   "3133628": {
     "name": "Myles Turner",
@@ -542,7 +542,7 @@
     "name": "Tobias Harris",
     "team": "SA",
     "status": "Out",
-    "short": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
+    "short": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
     "relevant": true
   },
   "5101845": {
