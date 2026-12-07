@@ -111,6 +111,13 @@
     "short": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
     "relevant": true
   },
+  "4683688": {
+    "name": "Dereck Lively II",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
+    "relevant": false
+  },
   "4432107": {
     "name": "Marcus Sasser",
     "team": "DAL",
@@ -130,13 +137,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
-    "relevant": false
-  },
-  "4683688": {
-    "name": "Dereck Lively II",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Lively (foot) has been ruled out for Monday's game against Boston.",
     "relevant": false
   },
   "5279129": {
