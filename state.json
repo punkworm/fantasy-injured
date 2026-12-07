@@ -65,9 +65,9 @@
   "4871145": {
     "name": "Josh Giddey",
     "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Giddey (hamstring) is questionable for Monday's game against the Nets.",
-    "relevant": null
+    "status": "Out",
+    "short": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+    "relevant": true
   },
   "2595516": {
     "name": "Norman Powell",
