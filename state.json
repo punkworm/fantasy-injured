@@ -552,19 +552,19 @@
     "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
     "relevant": false
   },
+  "4395625": {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Barrett is listed as doubtful for Monday's game against the Hornets.",
+    "relevant": true
+  },
   "4431684": {
     "name": "Trayce Jackson-Davis",
     "team": "TOR",
     "status": "Out",
     "short": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
-  },
-  "4395625": {
-    "name": "RJ Barrett",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-    "relevant": true
   },
   "6450": {
     "name": "Kawhi Leonard",
