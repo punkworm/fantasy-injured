@@ -321,6 +321,20 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4432247": {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.",
+    "relevant": false
+  },
+  "3934673": {
+    "name": "Donte DiVincenzo",
+    "team": "MIN",
+    "status": "Out",
+    "short": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.",
+    "relevant": false
+  },
   "4431671": {
     "name": "Jaden McDaniels",
     "team": "MIN",
@@ -334,20 +348,6 @@
     "status": "Out",
     "short": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
     "relevant": true
-  },
-  "4432247": {
-    "name": "Jaylen Clark",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
-    "relevant": false
-  },
-  "3934673": {
-    "name": "Donte DiVincenzo",
-    "team": "MIN",
-    "status": "Out",
-    "short": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
-    "relevant": false
   },
   "4594268": {
     "name": "Anthony Edwards",
