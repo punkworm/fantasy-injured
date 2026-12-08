@@ -258,6 +258,13 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
+  "4065733": {
+    "name": "Ty Jerome",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+    "relevant": true
+  },
   "4903027": {
     "name": "Cedric Coward",
     "team": "MEM",
@@ -278,13 +285,6 @@
     "status": "Out",
     "short": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
     "relevant": false
-  },
-  "4065733": {
-    "name": "Ty Jerome",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-    "relevant": null
   },
   "5041935": {
     "name": "Cameron Boozer",
