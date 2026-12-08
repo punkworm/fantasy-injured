@@ -143,7 +143,7 @@
     "name": "Jamal Murray",
     "team": "DEN",
     "status": "Day-To-Day",
-    "short": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
+    "short": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
     "relevant": null
   },
   "4592427": {
@@ -384,19 +384,19 @@
     "short": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
     "relevant": null
   },
+  "3934719": {
+    "name": "OG Anunoby",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
+    "relevant": true
+  },
   "4897943": {
     "name": "Dalton Knecht",
     "team": "NY",
     "status": "Day-To-Day",
     "short": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
     "relevant": null
-  },
-  "3934719": {
-    "name": "OG Anunoby",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
-    "relevant": true
   },
   "2528426": {
     "name": "Jordan Clarkson",
