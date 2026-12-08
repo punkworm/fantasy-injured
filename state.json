@@ -307,19 +307,19 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "3032977": {
+    "name": "Giannis Antetokounmpo",
+    "team": "MIA",
+    "status": "Day-To-Day",
+    "short": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+    "relevant": true
+  },
   "6475": {
     "name": "Klay Thompson",
     "team": "MIA",
     "status": "Day-To-Day",
     "short": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
     "relevant": null
-  },
-  "3032977": {
-    "name": "Giannis Antetokounmpo",
-    "team": "MIA",
-    "status": "Out",
-    "short": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-    "relevant": true
   },
   "3133628": {
     "name": "Myles Turner",
