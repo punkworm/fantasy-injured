@@ -594,6 +594,20 @@
     "short": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
     "relevant": true
   },
+  "4066336": {
+    "name": "Lauri Markkanen",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+    "relevant": null
+  },
+  "4277961": {
+    "name": "Jaren Jackson Jr.",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+    "relevant": true
+  },
   "3133602": {
     "name": "Svi Mykhailiuk",
     "team": "UTAH",
@@ -607,20 +621,6 @@
     "status": "Out",
     "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
     "relevant": false
-  },
-  "4066336": {
-    "name": "Lauri Markkanen",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
-    "relevant": null
-  },
-  "4277961": {
-    "name": "Jaren Jackson Jr.",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-    "relevant": true
   },
   "4278129": {
     "name": "Deandre Ayton",
