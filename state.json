@@ -153,6 +153,13 @@
     "short": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
     "relevant": false
   },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
+    "relevant": true
+  },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
@@ -173,13 +180,6 @@
     "status": "Out",
     "short": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
     "relevant": null
-  },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-    "relevant": true
   },
   "2990962": {
     "name": "Taurean Prince",
@@ -587,18 +587,18 @@
     "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
     "relevant": false
   },
+  "4395625": {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
+    "relevant": true
+  },
   "6450": {
     "name": "Kawhi Leonard",
     "team": "TOR",
     "status": "Out",
     "short": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
-    "relevant": true
-  },
-  "4395625": {
-    "name": "RJ Barrett",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Barrett (hamstring) was a full participant in Wednesday's practice, Ryan Wolstat of the Toronto Sun reports.",
     "relevant": true
   },
   "4431684": {
