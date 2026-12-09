@@ -69,6 +69,13 @@
     "short": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "5041951": {
+    "name": "Meleek Thomas",
+    "team": "CLE",
+    "status": "Day-To-Day",
+    "short": "Thomas (illness) is questionable for Thursday's game in Miami.",
+    "relevant": false
+  },
   "4701233": {
     "name": "Craig Porter Jr.",
     "team": "CLE",
@@ -82,13 +89,6 @@
     "status": "Out",
     "short": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
     "relevant": true
-  },
-  "5041951": {
-    "name": "Meleek Thomas",
-    "team": "CLE",
-    "status": "Day-To-Day",
-    "short": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-    "relevant": false
   },
   "4702134": {
     "name": "Norchad Omier",
@@ -384,19 +384,19 @@
     "short": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
     "relevant": null
   },
+  "2528426": {
+    "name": "Jordan Clarkson",
+    "team": "NY",
+    "status": "Out",
+    "short": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
+    "relevant": false
+  },
   "3934719": {
     "name": "OG Anunoby",
     "team": "NY",
     "status": "Day-To-Day",
     "short": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
     "relevant": true
-  },
-  "2528426": {
-    "name": "Jordan Clarkson",
-    "team": "NY",
-    "status": "Out",
-    "short": "Clarkson did not participate in Wednesday's practice in full, per Steve Popper of Newsday.",
-    "relevant": false
   },
   "4897943": {
     "name": "Dalton Knecht",
