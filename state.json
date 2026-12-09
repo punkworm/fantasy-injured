@@ -587,13 +587,6 @@
     "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
     "relevant": false
   },
-  "6450": {
-    "name": "Kawhi Leonard",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
-    "relevant": true
-  },
   "4395625": {
     "name": "RJ Barrett",
     "team": "TOR",
@@ -607,6 +600,13 @@
     "status": "Out",
     "short": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
+  },
+  "6450": {
+    "name": "Kawhi Leonard",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+    "relevant": true
   },
   "4066336": {
     "name": "Lauri Markkanen",
