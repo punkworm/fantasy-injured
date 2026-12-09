@@ -468,19 +468,19 @@
     "short": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
     "relevant": true
   },
-  "3912848": {
-    "name": "Dean Wade",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
-    "relevant": false
-  },
   "3917376": {
     "name": "Jaylen Brown",
     "team": "PHI",
     "status": "Out",
-    "short": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+    "short": "Brown (hamstring) was a full participant in Wednesday's practice, Ky Carlin of USA Today reports.",
     "relevant": true
+  },
+  "3912848": {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Wade (illness) missed Wednesday's practice, per Ky Carlin of USA Today",
+    "relevant": false
   },
   "4871141": {
     "name": "Ariel Hukporti",
