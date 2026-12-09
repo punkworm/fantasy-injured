@@ -104,11 +104,18 @@
     "short": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
     "relevant": false
   },
+  "4896372": {
+    "name": "Walter Clayton Jr.",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
+    "relevant": null
+  },
   "4278078": {
     "name": "P.J. Washington",
     "team": "DAL",
     "status": "Day-To-Day",
-    "short": "Washington closed Friday's 129-122 loss to the Spurs with 18 points (7-12 FG, 4-9 3Pt), eight rebounds and two assists across 39 minutes.",
+    "short": "Washington (illness) is questionable for Thursday's game against Portland.",
     "relevant": null
   },
   "4683688": {
@@ -116,20 +123,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
-    "relevant": false
-  },
-  "4432107": {
-    "name": "Marcus Sasser",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Sasser (leg) won't play Friday against the Spurs.",
-    "relevant": false
-  },
-  "3138160": {
-    "name": "Caleb Martin",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
     "relevant": false
   },
   "5148538": {
@@ -164,7 +157,7 @@
     "name": "Javonte Green",
     "team": "DET",
     "status": "Out",
-    "short": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+    "short": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
     "relevant": false
   },
   "4278562": {
