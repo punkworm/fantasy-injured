@@ -104,6 +104,13 @@
     "short": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
     "relevant": false
   },
+  "4278078": {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Washington closed Friday's 129-122 loss to the Spurs with 18 points (7-12 FG, 4-9 3Pt), eight rebounds and two assists across 39 minutes.",
+    "relevant": null
+  },
   "4683688": {
     "name": "Dereck Lively II",
     "team": "DAL",
@@ -156,22 +163,22 @@
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
     "relevant": false
   },
   "4278562": {
     "name": "Paul Reed",
     "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
+    "status": "Out",
+    "short": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
     "relevant": true
   },
   "4432166": {
     "name": "Cade Cunningham",
     "team": "DET",
     "status": "Out",
-    "short": "Cunningham (knee) won't play Saturday against the Celtics.",
+    "short": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
     "relevant": null
   },
   "4433621": {
@@ -220,7 +227,7 @@
     "name": "Johnny Furphy",
     "team": "IND",
     "status": "Out",
-    "short": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+    "short": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
     "relevant": false
   },
   "4592829": {
