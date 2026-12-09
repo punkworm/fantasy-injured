@@ -506,9 +506,16 @@
   "3995": {
     "name": "Jrue Holiday",
     "team": "POR",
-    "status": "Day-To-Day",
-    "short": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+    "status": "Out",
+    "short": "Holiday (shoulder) is out for Thursday's game in Dallas.",
     "relevant": true
+  },
+  "6606": {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "status": "Out",
+    "short": "Lillard (calf) is out for Thursday's game against Dallas.",
+    "relevant": null
   },
   "5217746": {
     "name": "Yang Hansen",
@@ -516,13 +523,6 @@
     "status": "Out",
     "short": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
     "relevant": false
-  },
-  "6606": {
-    "name": "Damian Lillard",
-    "team": "POR",
-    "status": "Out",
-    "short": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
-    "relevant": null
   },
   "4578893": {
     "name": "Vit Krejci",
