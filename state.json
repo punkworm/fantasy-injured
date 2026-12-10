@@ -269,7 +269,7 @@
     "name": "Giannis Antetokounmpo",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Antetokounmpo (toe) was spotted participating in pregame warmups ahead of Thursday's game against Cleveland, Zachary Weinberger of ClutchPoints.com reports.",
+    "short": "Antetokounmpo (toe) has been upgraded to probable for Thursday's game against the Cavaliers, Zachary Weinberger of ClutchPoints.com reports.",
     "relevant": true
   },
   "4277843": {
@@ -321,19 +321,19 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
+  "4997538": {
+    "name": "Karlo Matkovic",
+    "team": "NO",
+    "status": "Out",
+    "short": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+    "relevant": false
+  },
   "3442": {
     "name": "DeAndre Jordan",
     "team": "NO",
     "status": "Day-To-Day",
     "short": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
     "relevant": null
-  },
-  "4997538": {
-    "name": "Karlo Matkovic",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
-    "relevant": false
   },
   "4683634": {
     "name": "Bennedict Mathurin",
