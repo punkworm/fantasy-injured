@@ -545,19 +545,19 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "4395723": {
+    "name": "Keldon Johnson",
+    "team": "SA",
+    "status": "Out",
+    "short": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+    "relevant": false
+  },
   "3064560": {
     "name": "Luke Kornet",
     "team": "SA",
     "status": "Day-To-Day",
     "short": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
     "relevant": false
-  },
-  "4395723": {
-    "name": "Keldon Johnson",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
-    "relevant": null
   },
   "5037871": {
     "name": "Dylan Harper",
