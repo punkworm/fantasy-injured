@@ -62,10 +62,17 @@
     "short": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": true
   },
+  "4432158": {
+    "name": "Evan Mobley",
+    "team": "CLE",
+    "status": "Out",
+    "short": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+    "relevant": true
+  },
   "5041951": {
     "name": "Meleek Thomas",
     "team": "CLE",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Thomas (illness) is doubtful for Thursday's game in Miami.",
     "relevant": false
   },
@@ -75,13 +82,6 @@
     "status": "Out",
     "short": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
     "relevant": false
-  },
-  "4432158": {
-    "name": "Evan Mobley",
-    "team": "CLE",
-    "status": "Out",
-    "short": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-    "relevant": true
   },
   "4702134": {
     "name": "Norchad Omier",
@@ -96,6 +96,20 @@
     "status": "Out",
     "short": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
     "relevant": false
+  },
+  "4896372": {
+    "name": "Walter Clayton Jr.",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
+    "relevant": null
+  },
+  "4278078": {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Washington (illness) is questionable for Thursday's game against Portland.",
+    "relevant": null
   },
   "4683688": {
     "name": "Dereck Lively II",
