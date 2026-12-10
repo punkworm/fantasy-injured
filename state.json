@@ -254,16 +254,9 @@
   "3945274": {
     "name": "Luka Doncic",
     "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
-    "relevant": null
-  },
-  "4066457": {
-    "name": "Austin Reaves",
-    "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
-    "relevant": null
+    "status": "Out",
+    "short": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+    "relevant": true
   },
   "4065733": {
     "name": "Ty Jerome",
