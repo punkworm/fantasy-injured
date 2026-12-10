@@ -139,6 +139,13 @@
     "short": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
     "relevant": false
   },
+  "4432166": {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "status": "Out",
+    "short": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+    "relevant": null
+  },
   "4433621": {
     "name": "Jalen Duren",
     "team": "DET",
@@ -159,13 +166,6 @@
     "status": "Out",
     "short": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
     "relevant": true
-  },
-  "4432166": {
-    "name": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "short": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-    "relevant": null
   },
   "2990962": {
     "name": "Taurean Prince",
