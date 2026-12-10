@@ -234,7 +234,7 @@
     "name": "Yanic Konan Niederhauser",
     "team": "LAC",
     "status": "Out",
-    "short": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+    "short": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
     "relevant": false
   },
   "6580": {
@@ -251,19 +251,19 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
+  "5060631": {
+    "name": "Adou Thiero",
+    "team": "LAL",
+    "status": "Day-To-Day",
+    "short": "Thiero totaled zero points (0-2 FG, 0-1 3Pt), one assist and one steal over six minutes during Tuesday's 118-114 overtime win over the Hornets.",
+    "relevant": null
+  },
   "3945274": {
     "name": "Luka Doncic",
     "team": "LAL",
     "status": "Out",
-    "short": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+    "short": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
     "relevant": true
-  },
-  "4066457": {
-    "name": "Austin Reaves",
-    "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
-    "relevant": null
   },
   "4065733": {
     "name": "Ty Jerome",
