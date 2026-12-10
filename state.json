@@ -321,33 +321,33 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4432847": {
+    "name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Shannon contributed 18 points (6-15 FG, 2-6 3Pt, 4-6 FT), two rebounds, five assists and three steals in 36 minutes during Sunday's 105-104 victory over the Clippers.",
+    "relevant": null
+  },
+  "4432247": {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+    "relevant": false
+  },
+  "4432816": {
+    "name": "LaMelo Ball",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+    "relevant": true
+  },
   "3934673": {
     "name": "Donte DiVincenzo",
     "team": "MIN",
     "status": "Out",
     "short": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
     "relevant": false
-  },
-  "4432247": {
-    "name": "Jaylen Clark",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-    "relevant": false
-  },
-  "4431671": {
-    "name": "Jaden McDaniels",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-    "relevant": true
-  },
-  "4432816": {
-    "name": "LaMelo Ball",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
-    "relevant": true
   },
   "4594268": {
     "name": "Anthony Edwards",
