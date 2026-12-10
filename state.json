@@ -545,6 +545,20 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "5037871": {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
+    "relevant": null
+  },
+  "5104157": {
+    "name": "Victor Wembanyama",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
+    "relevant": null
+  },
   "4395723": {
     "name": "Keldon Johnson",
     "team": "SA",
@@ -558,13 +572,6 @@
     "status": "Day-To-Day",
     "short": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
     "relevant": false
-  },
-  "5037871": {
-    "name": "Dylan Harper",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
-    "relevant": null
   },
   "6440": {
     "name": "Tobias Harris",
