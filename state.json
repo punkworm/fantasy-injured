@@ -545,6 +545,20 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "3064560": {
+    "name": "Luke Kornet",
+    "team": "SA",
+    "status": "Out",
+    "short": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+    "relevant": false
+  },
+  "6440": {
+    "name": "Tobias Harris",
+    "team": "SA",
+    "status": "Out",
+    "short": "Harris (calf) has been ruled out for Friday's game against Boston.",
+    "relevant": true
+  },
   "5037871": {
     "name": "Dylan Harper",
     "team": "SA",
@@ -565,20 +579,6 @@
     "status": "Out",
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
-  },
-  "3064560": {
-    "name": "Luke Kornet",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-    "relevant": false
-  },
-  "6440": {
-    "name": "Tobias Harris",
-    "team": "SA",
-    "status": "Out",
-    "short": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-    "relevant": true
   },
   "5101845": {
     "name": "Jayden Quaintance",
@@ -640,7 +640,7 @@
     "name": "AJ Dybantsa",
     "team": "WSH",
     "status": "Day-To-Day",
-    "short": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
+    "short": "Dybantsa supplied 22 points (7-13 FG, 2-5 3Pt, 6-8 FT), eight rebounds, two assists, two blocks and one steal in 35 minutes during Sunday's 115-112 victory over New York.",
     "relevant": null
   },
   "4997537": {
