@@ -69,18 +69,18 @@
     "short": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": true
   },
-  "4701233": {
-    "name": "Craig Porter Jr.",
-    "team": "CLE",
-    "status": "Day-To-Day",
-    "short": "Porter (illness) is questionable for Saturday's game against the Warriors.",
-    "relevant": false
-  },
   "5041951": {
     "name": "Meleek Thomas",
     "team": "CLE",
     "status": "Day-To-Day",
-    "short": "Thomas (illness) is questionable for Saturday's game against the Warriors.",
+    "short": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
+    "relevant": false
+  },
+  "4701233": {
+    "name": "Craig Porter Jr.",
+    "team": "CLE",
+    "status": "Day-To-Day",
+    "short": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
     "relevant": false
   },
   "4702134": {
