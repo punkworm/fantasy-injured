@@ -300,6 +300,13 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4432816": {
+    "name": "LaMelo Ball",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+    "relevant": true
+  },
   "5279133": {
     "name": "Joan Beringer",
     "team": "MIN",
@@ -313,13 +320,6 @@
     "status": "Out",
     "short": "Clark (hamstring) is out for Thursday's game in Sacramento.",
     "relevant": false
-  },
-  "4432816": {
-    "name": "LaMelo Ball",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
-    "relevant": true
   },
   "3934673": {
     "name": "Donte DiVincenzo",
