@@ -279,6 +279,13 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4601025": {
+    "name": "Pelle Larsson",
+    "team": "MIA",
+    "status": "Day-To-Day",
+    "short": "Larsson supplied 14 points (4-9 FG, 0-3 3Pt, 6-6 FT), six rebounds, two assists and two steals over 29 minutes during Monday's 138-110 loss to the Pacers.",
+    "relevant": null
+  },
   "4277843": {
     "name": "Gary Trent Jr.",
     "team": "MIL",
@@ -360,7 +367,7 @@
     "name": "OG Anunoby",
     "team": "NY",
     "status": "Day-To-Day",
-    "short": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+    "short": "Anunoby (hamstring) is questionable for Saturday's game against the Heat.",
     "relevant": true
   },
   "2528426": {
