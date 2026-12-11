@@ -283,7 +283,7 @@
     "name": "Pelle Larsson",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Larsson supplied 14 points (4-9 FG, 0-3 3Pt, 6-6 FT), six rebounds, two assists and two steals over 29 minutes during Monday's 138-110 loss to the Pacers.",
+    "short": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
     "relevant": null
   },
   "4277843": {
@@ -363,19 +363,26 @@
     "short": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
     "relevant": null
   },
+  "4431823": {
+    "name": "Miles McBride",
+    "team": "NY",
+    "status": "Out",
+    "short": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+    "relevant": false
+  },
+  "2528426": {
+    "name": "Jordan Clarkson",
+    "team": "NY",
+    "status": "Out",
+    "short": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+    "relevant": false
+  },
   "3934719": {
     "name": "OG Anunoby",
     "team": "NY",
     "status": "Day-To-Day",
     "short": "Anunoby (hamstring) is questionable for Saturday's game against the Heat.",
     "relevant": true
-  },
-  "2528426": {
-    "name": "Jordan Clarkson",
-    "team": "NY",
-    "status": "Out",
-    "short": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
-    "relevant": false
   },
   "4432823": {
     "name": "Jaylin Williams",
