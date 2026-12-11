@@ -510,11 +510,18 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "5037871": {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
+    "relevant": null
+  },
   "5104157": {
     "name": "Victor Wembanyama",
     "team": "SA",
     "status": "Day-To-Day",
-    "short": "Wembanyama (knee) went through shootaround, and there's \"optimism\" that he'll play Friday against the Celtics in the NBA Cup Final, Maxime Aubin of L'Equipe reports.",
+    "short": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
     "relevant": null
   },
   "3064560": {
@@ -530,13 +537,6 @@
     "status": "Out",
     "short": "Harris (calf) has been ruled out for Friday's game against Boston.",
     "relevant": true
-  },
-  "5037871": {
-    "name": "Dylan Harper",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
-    "relevant": null
   },
   "4395723": {
     "name": "Keldon Johnson",
