@@ -164,7 +164,14 @@
     "name": "Charles Bassey",
     "team": "GS",
     "status": "Day-To-Day",
-    "short": "Bassey will start Thursday's game against the Nuggets, Anthony Slater of ESPN.com reports.",
+    "short": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
+    "relevant": null
+  },
+  "6589": {
+    "name": "Draymond Green",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
     "relevant": null
   },
   "4066436": {
@@ -173,13 +180,6 @@
     "status": "Day-To-Day",
     "short": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
     "relevant": false
-  },
-  "6589": {
-    "name": "Draymond Green",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
-    "relevant": null
   },
   "4432171": {
     "name": "Moses Moody",
