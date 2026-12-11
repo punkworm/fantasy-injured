@@ -283,7 +283,14 @@
     "name": "Gary Trent Jr.",
     "team": "MIL",
     "status": "Day-To-Day",
-    "short": "Trent (adductor) is out for Thursday's game against Toronto.",
+    "short": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
+    "relevant": false
+  },
+  "3134907": {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Kuzma (adductor) is out for Saturday's game at Memphis.",
     "relevant": false
   },
   "3133628": {
