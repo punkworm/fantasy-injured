@@ -153,12 +153,19 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
-  "3134903": {
-    "name": "Gary Payton II",
+  "4432171": {
+    "name": "Moses Moody",
     "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
+    "status": "Out",
+    "short": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
     "relevant": false
+  },
+  "6430": {
+    "name": "Jimmy Butler III",
+    "team": "GS",
+    "status": "Out",
+    "short": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
+    "relevant": true
   },
   "3102531": {
     "name": "Kristaps Porzingis",
@@ -166,20 +173,6 @@
     "status": "Out",
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
-  },
-  "4432171": {
-    "name": "Moses Moody",
-    "team": "GS",
-    "status": "Out",
-    "short": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-    "relevant": null
-  },
-  "6430": {
-    "name": "Jimmy Butler III",
-    "team": "GS",
-    "status": "Out",
-    "short": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
-    "relevant": null
   },
   "5157066": {
     "name": "Johnny Furphy",
