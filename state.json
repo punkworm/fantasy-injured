@@ -163,14 +163,14 @@
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
     "relevant": false
   },
   "6589": {
     "name": "Draymond Green",
     "team": "GS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
     "relevant": null
   },
@@ -233,7 +233,7 @@
   "3945274": {
     "name": "Luka Doncic",
     "team": "LAL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
     "relevant": true
   },
