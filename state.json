@@ -164,21 +164,21 @@
     "name": "De'Anthony Melton",
     "team": "GS",
     "status": "Day-To-Day",
-    "short": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+    "short": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
     "relevant": false
+  },
+  "6589": {
+    "name": "Draymond Green",
+    "team": "GS",
+    "status": "Out",
+    "short": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+    "relevant": null
   },
   "4397886": {
     "name": "Charles Bassey",
     "team": "GS",
     "status": "Day-To-Day",
     "short": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
-    "relevant": null
-  },
-  "6589": {
-    "name": "Draymond Green",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
     "relevant": null
   },
   "4432171": {
