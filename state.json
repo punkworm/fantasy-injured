@@ -51,9 +51,9 @@
   "4702670": {
     "name": "Grant Nelson",
     "team": "BKN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
-    "relevant": null
+    "relevant": false
   },
   "3150844": {
     "name": "Moritz Wagner",
@@ -164,14 +164,14 @@
     "name": "Paul Reed",
     "team": "DET",
     "status": "Out",
-    "short": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
+    "short": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
     "relevant": true
   },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
     "status": "Out",
-    "short": "Green (groin) is out for Sunday's game in Indiana.",
+    "short": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
     "relevant": false
   },
   "4433621": {
