@@ -160,26 +160,26 @@
     "short": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
     "relevant": false
   },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
-    "relevant": true
-  },
   "4278562": {
     "name": "Paul Reed",
     "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+    "status": "Out",
+    "short": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
     "relevant": true
   },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+    "status": "Out",
+    "short": "Green (groin) is out for Sunday's game in Indiana.",
     "relevant": false
+  },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (ankle) won't play Sunday against the Pacers.",
+    "relevant": true
   },
   "4432166": {
     "name": "Cade Cunningham",
