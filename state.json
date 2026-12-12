@@ -482,19 +482,19 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "3995": {
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "status": "Out",
+    "short": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+    "relevant": true
+  },
   "6606": {
     "name": "Damian Lillard",
     "team": "POR",
     "status": "Out",
     "short": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
     "relevant": null
-  },
-  "3995": {
-    "name": "Jrue Holiday",
-    "team": "POR",
-    "status": "Out",
-    "short": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-    "relevant": true
   },
   "4578893": {
     "name": "Vit Krejci",
