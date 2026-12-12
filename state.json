@@ -160,13 +160,6 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
-  "6589": {
-    "name": "Draymond Green",
-    "team": "GS",
-    "status": "Out",
-    "short": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
-    "relevant": null
-  },
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
@@ -179,6 +172,13 @@
     "team": "GS",
     "status": "Day-To-Day",
     "short": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
+    "relevant": null
+  },
+  "6589": {
+    "name": "Draymond Green",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
     "relevant": null
   },
   "4432171": {
