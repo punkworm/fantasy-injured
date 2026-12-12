@@ -583,16 +583,30 @@
   "4066259": {
     "name": "De'Aaron Fox",
     "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
+    "status": "Out",
+    "short": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
     "relevant": true
   },
-  "3064560": {
-    "name": "Luke Kornet",
+  "5037871": {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Harper (ankle) is listed as questionable for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
+    "relevant": null
+  },
+  "5104157": {
+    "name": "Victor Wembanyama",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, Paul Garcia of ProjectSpurs.com reports.",
+    "relevant": null
+  },
+  "6440": {
+    "name": "Tobias Harris",
     "team": "SA",
     "status": "Out",
-    "short": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston.",
-    "relevant": false
+    "short": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts.",
+    "relevant": true
   },
   "4395723": {
     "name": "Keldon Johnson",
