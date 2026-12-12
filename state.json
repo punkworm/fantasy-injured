@@ -345,9 +345,9 @@
   "4432847": {
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.",
-    "relevant": null
+    "status": "Out",
+    "short": "Shannon (wrist) won't play Saturday against the Suns.",
+    "relevant": false
   },
   "5279133": {
     "name": "Joan Beringer",
