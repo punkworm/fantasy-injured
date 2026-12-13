@@ -205,8 +205,8 @@
   "6589": {
     "name": "Draymond Green",
     "team": "GS",
-    "status": "Out",
-    "short": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+    "status": "Day-To-Day",
+    "short": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
     "relevant": null
   },
   "4432171": {
@@ -318,7 +318,7 @@
     "name": "Pelle Larsson",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+    "short": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
     "relevant": false
   },
   "4277843": {
