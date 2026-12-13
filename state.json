@@ -230,19 +230,19 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
+  "4396993": {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Out",
+    "short": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
+    "relevant": true
+  },
   "5157066": {
     "name": "Johnny Furphy",
     "team": "IND",
     "status": "Out",
     "short": "Furphy (knee) is out for Sunday's game against the Pistons.",
     "relevant": false
-  },
-  "4396993": {
-    "name": "Tyrese Haliburton",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-    "relevant": null
   },
   "4592829": {
     "name": "Quenton Jackson",
@@ -388,7 +388,7 @@
     "name": "Karlo Matkovic",
     "team": "NO",
     "status": "Out",
-    "short": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.",
+    "short": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
     "relevant": false
   },
   "4683634": {
