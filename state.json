@@ -125,25 +125,32 @@
     "short": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
     "relevant": false
   },
+  "6442": {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Irving (thumb) is doubtful for Monday's game against the Bucks.",
+    "relevant": null
+  },
   "4701208": {
     "name": "Moussa Cisse",
     "team": "DAL",
     "status": "Day-To-Day",
-    "short": "Dallas recalled Cisse from the G League's Texas Legends on Saturday.",
+    "short": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks.",
     "relevant": null
+  },
+  "5279129": {
+    "name": "Sergio de Larrea",
+    "team": "DAL",
+    "status": "Out",
+    "short": "De Larrea (knee) has been ruled out for Monday's game against the Bucks.",
+    "relevant": false
   },
   "5105806": {
     "name": "Jett Howard",
     "team": "DAL",
     "status": "Day-To-Day",
     "short": "Howard (calf) is available for Saturday's game against the Spurs.",
-    "relevant": null
-  },
-  "6442": {
-    "name": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports.",
     "relevant": null
   },
   "4683688": {
@@ -158,13 +165,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
-    "relevant": false
-  },
-  "5279129": {
-    "name": "Sergio de Larrea",
-    "team": "DAL",
-    "status": "Out",
-    "short": "De Larrea (knee) is out for Friday's game against the Suns.",
     "relevant": false
   },
   "4592427": {
