@@ -604,9 +604,9 @@
   "5093267": {
     "name": "Collin Murray-Boyles",
     "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+    "relevant": false
   },
   "6450": {
     "name": "Kawhi Leonard",
