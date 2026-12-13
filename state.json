@@ -318,7 +318,7 @@
     "name": "Pelle Larsson",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
+    "short": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
     "relevant": false
   },
   "4277843": {
@@ -486,22 +486,22 @@
     "name": "Dominick Barlow",
     "team": "PHI",
     "status": "Day-To-Day",
-    "short": "Barlow supplied 12 points (6-7 FG), five rebounds, two assists, one block and one steal across 23 minutes during Thursday's 110-93 loss to the Pistons.",
+    "short": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
     "relevant": null
-  },
-  "3912848": {
-    "name": "Dean Wade",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports.",
-    "relevant": false
   },
   "3917376": {
     "name": "Jaylen Brown",
     "team": "PHI",
     "status": "Out",
-    "short": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports.",
+    "short": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
     "relevant": true
+  },
+  "3912848": {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Wade (hamstring) won't play in Monday's game against Orlando.",
+    "relevant": false
   },
   "4871141": {
     "name": "Ariel Hukporti",
