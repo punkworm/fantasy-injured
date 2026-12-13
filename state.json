@@ -454,13 +454,6 @@
     "short": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
     "relevant": true
   },
-  "4593034": {
-    "name": "Alex Morales",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Morales (thumb) is out for Saturday's game against the 76ers.",
-    "relevant": false
-  },
   "5107251": {
     "name": "Izaiyah Nelson",
     "team": "ORL",
@@ -642,6 +635,13 @@
     "status": "Out",
     "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
     "relevant": false
+  },
+  "5174563": {
+    "name": "Kyshawn George",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "George (wrist) is listed as questionable for Monday's game against the Celtics.",
+    "relevant": null
   },
   "4997537": {
     "name": "Tristan Vukcevic",
