@@ -41,26 +41,26 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "4397424": {
+    "name": "Neemias Queta",
+    "team": "BOS",
+    "status": "Out",
+    "short": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+    "relevant": true
+  },
+  "4251": {
+    "name": "Paul George",
+    "team": "BOS",
+    "status": "Out",
+    "short": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+    "relevant": true
+  },
   "4066354": {
     "name": "Payton Pritchard",
     "team": "BOS",
     "status": "Out",
     "short": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
     "relevant": true
-  },
-  "4251": {
-    "name": "Paul George",
-    "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-    "relevant": null
-  },
-  "4397424": {
-    "name": "Neemias Queta",
-    "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-    "relevant": null
   },
   "4702670": {
     "name": "Grant Nelson",
