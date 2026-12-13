@@ -93,9 +93,9 @@
   "5044385": {
     "name": "Leonard Miller",
     "team": "CHI",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-    "relevant": null
+    "relevant": false
   },
   "2595516": {
     "name": "Norman Powell",
