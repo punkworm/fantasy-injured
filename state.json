@@ -1,17 +1,17 @@
 {
+  "4701230": {
+    "name": "Jalen Johnson",
+    "team": "ATL",
+    "status": "Out",
+    "short": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
+    "relevant": true
+  },
   "4397020": {
     "name": "Luguentz Dort",
     "team": "ATL",
     "status": "Out",
     "short": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
     "relevant": false
-  },
-  "4701230": {
-    "name": "Jalen Johnson",
-    "team": "ATL",
-    "status": "Out",
-    "short": "Johnson (ankle) won't play in Monday's game against the Suns.",
-    "relevant": true
   },
   "4712863": {
     "name": "Mouhamed Gueye",
@@ -508,13 +508,6 @@
     "team": "PHI",
     "status": "Day-To-Day",
     "short": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
-    "relevant": null
-  },
-  "4870562": {
-    "name": "Dominick Barlow",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
     "relevant": null
   },
   "3912848": {
