@@ -1,4 +1,11 @@
 {
+  "4397020": {
+    "name": "Luguentz Dort",
+    "team": "ATL",
+    "status": "Out",
+    "short": "Dort (shoulder) is listed as questionable for Monday's game against the Suns.",
+    "relevant": false
+  },
   "4701230": {
     "name": "Jalen Johnson",
     "team": "ATL",
@@ -11,13 +18,6 @@
     "team": "ATL",
     "status": "Out",
     "short": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
-    "relevant": false
-  },
-  "4397020": {
-    "name": "Luguentz Dort",
-    "team": "ATL",
-    "status": "Out",
-    "short": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
     "relevant": false
   },
   "4873201": {
@@ -615,13 +615,6 @@
     "short": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
     "relevant": false
   },
-  "6450": {
-    "name": "Kawhi Leonard",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
-    "relevant": true
-  },
   "4431684": {
     "name": "Trayce Jackson-Davis",
     "team": "TOR",
@@ -633,7 +626,7 @@
     "name": "Jaren Jackson Jr.",
     "team": "UTAH",
     "status": "Out",
-    "short": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+    "short": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
     "relevant": true
   },
   "4432811": {
