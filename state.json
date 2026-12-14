@@ -160,13 +160,6 @@
     "short": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
     "relevant": false
   },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
-    "relevant": true
-  },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
@@ -179,6 +172,13 @@
     "team": "DET",
     "status": "Out",
     "short": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
+    "relevant": true
+  },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
     "relevant": true
   },
   "4432166": {
@@ -640,7 +640,7 @@
     "name": "Collin Murray-Boyles",
     "team": "TOR",
     "status": "Out",
-    "short": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
+    "short": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
     "relevant": false
   },
   "4395625": {
