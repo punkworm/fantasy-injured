@@ -335,19 +335,19 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4432847": {
+    "name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
+    "relevant": false
+  },
   "4432816": {
     "name": "LaMelo Ball",
     "team": "MIN",
     "status": "Out",
     "short": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
     "relevant": true
-  },
-  "4432847": {
-    "name": "Terrence Shannon Jr.",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Shannon (wrist) is listed as questionable for Monday's game against the Jazz.",
-    "relevant": false
   },
   "5279133": {
     "name": "Joan Beringer",
@@ -391,6 +391,13 @@
     "short": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
     "relevant": false
   },
+  "4431823": {
+    "name": "Miles McBride",
+    "team": "NY",
+    "status": "Out",
+    "short": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
+    "relevant": false
+  },
   "6585": {
     "name": "Andre Drummond",
     "team": "NY",
@@ -404,13 +411,6 @@
     "status": "Day-To-Day",
     "short": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
     "relevant": null
-  },
-  "4431823": {
-    "name": "Miles McBride",
-    "team": "NY",
-    "status": "Out",
-    "short": "McBride (groin) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-    "relevant": false
   },
   "2528426": {
     "name": "Jordan Clarkson",
