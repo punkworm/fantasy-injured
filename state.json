@@ -234,7 +234,7 @@
     "name": "Alperen Sengun",
     "team": "HOU",
     "status": "Day-To-Day",
-    "short": "Sengun closed Sunday's 115-107 loss to the Bulls with 18 points (9-15 FG), eight rebounds, 11 assists and one steal in 33 minutes.",
+    "short": "Sengun (illness) is listed as questionable for Monday's game against New York.",
     "relevant": null
   },
   "2991230": {
@@ -321,19 +321,19 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "4277843": {
-    "name": "Gary Trent Jr.",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Trent (groin) is listed as probable for Monday's game against the Mavericks.",
-    "relevant": false
-  },
   "3134907": {
     "name": "Kyle Kuzma",
     "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Kuzma (groin) is listed as questionable for Monday's game against the Mavericks.",
+    "status": "Out",
+    "short": "Kuzma (adductor) has been ruled out for Monday's game at Dallas.",
     "relevant": false
+  },
+  "4432848": {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
+    "relevant": true
   },
   "3133628": {
     "name": "Myles Turner",
