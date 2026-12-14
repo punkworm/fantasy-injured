@@ -335,6 +335,13 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4432247": {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
+    "relevant": false
+  },
   "4432847": {
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
@@ -354,13 +361,6 @@
     "team": "MIN",
     "status": "Day-To-Day",
     "short": "Beringer (knee) is questionable for Monday's game against the Jazz.",
-    "relevant": false
-  },
-  "4432247": {
-    "name": "Jaylen Clark",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Clark (hamstring) is listed as questionable for Monday's game against the Jazz.",
     "relevant": false
   },
   "3934673": {
