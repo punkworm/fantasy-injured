@@ -601,6 +601,20 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "3064560": {
+    "name": "Luke Kornet",
+    "team": "SA",
+    "status": "Out",
+    "short": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+    "relevant": false
+  },
+  "5101845": {
+    "name": "Jayden Quaintance",
+    "team": "SA",
+    "status": "Out",
+    "short": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+    "relevant": false
+  },
   "4066259": {
     "name": "De'Aaron Fox",
     "team": "SA",
@@ -620,13 +634,6 @@
     "team": "SA",
     "status": "Out",
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-    "relevant": false
-  },
-  "5101845": {
-    "name": "Jayden Quaintance",
-    "team": "SA",
-    "status": "Out",
-    "short": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
     "relevant": false
   },
   "5093267": {
