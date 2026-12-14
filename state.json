@@ -65,7 +65,7 @@
   "4702670": {
     "name": "Grant Nelson",
     "team": "BKN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
     "relevant": false
   },
@@ -90,19 +90,19 @@
     "short": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
     "relevant": true
   },
-  "2595516": {
-    "name": "Norman Powell",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
-    "relevant": true
-  },
   "5044385": {
     "name": "Leonard Miller",
     "team": "CHI",
     "status": "Out",
     "short": "Miller (illness) is listed as out for Sunday's game versus Houston.",
     "relevant": false
+  },
+  "2595516": {
+    "name": "Norman Powell",
+    "team": "CHI",
+    "status": "Out",
+    "short": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+    "relevant": true
   },
   "5095151": {
     "name": "Caleb Wilson",
@@ -247,7 +247,7 @@
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
     "relevant": true
   },
@@ -429,7 +429,7 @@
   "4222252": {
     "name": "Isaiah Hartenstein",
     "team": "OKC",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
     "relevant": true
   },
@@ -618,7 +618,7 @@
   "5093267": {
     "name": "Collin Murray-Boyles",
     "team": "TOR",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
     "relevant": false
   },
