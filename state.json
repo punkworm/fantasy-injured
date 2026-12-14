@@ -41,6 +41,13 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "4065648": {
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "status": "Out",
+    "short": "Tatum ended with 36 points (10-24 FG, 5-13 3Pt, 11-13 FT), six rebounds, 11 assists and one steal across 38 minutes in Sunday's 115-105 victory over Brooklyn.",
+    "relevant": null
+  },
   "4397424": {
     "name": "Neemias Queta",
     "team": "BOS",
@@ -493,7 +500,7 @@
     "name": "Joel Embiid",
     "team": "PHI",
     "status": "Day-To-Day",
-    "short": "Embiid recorded 14 points (4-13 FG, 6-7 FT), 11 rebounds, five assists, one block and one steal over 35 minutes during Saturday's 118-100 loss to Orlando.",
+    "short": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
     "relevant": null
   },
   "4870562": {
@@ -587,18 +594,18 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "4066259": {
+    "name": "De'Aaron Fox",
+    "team": "SA",
+    "status": "Out",
+    "short": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
+    "relevant": true
+  },
   "5037871": {
     "name": "Dylan Harper",
     "team": "SA",
     "status": "Day-To-Day",
     "short": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
-    "relevant": true
-  },
-  "4066259": {
-    "name": "De'Aaron Fox",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
     "relevant": true
   },
   "4395723": {
