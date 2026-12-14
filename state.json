@@ -177,14 +177,14 @@
   "4278562": {
     "name": "Paul Reed",
     "team": "DET",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
     "relevant": true
   },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Green (groin) is out for Sunday's game in Indiana.",
     "relevant": false
   },
@@ -326,6 +326,13 @@
     "team": "MIA",
     "status": "Day-To-Day",
     "short": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
+    "relevant": false
+  },
+  "5214640": {
+    "name": "Kasparas Jakucionis",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
     "relevant": false
   },
   "4277843": {
