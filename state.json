@@ -170,14 +170,14 @@
   "4278562": {
     "name": "Paul Reed",
     "team": "DET",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
     "relevant": true
   },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Green (groin) is out for Sunday's game in Indiana.",
     "relevant": false
   },
@@ -185,7 +185,7 @@
     "name": "Jalen Duren",
     "team": "DET",
     "status": "Out",
-    "short": "Duren (ankle) won't play Sunday against the Pacers.",
+    "short": "Duren (hamstring, ankle) is doubtful for Monday's game against the Nets.",
     "relevant": true
   },
   "4432166": {
