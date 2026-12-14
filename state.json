@@ -45,7 +45,7 @@
     "name": "Mitchell Robinson",
     "team": "BOS",
     "status": "Out",
-    "short": "Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
+    "short": "Robinson will start Sunday's game against the Nets, Sean Grande of NBC Sports Boston reports.",
     "relevant": false
   },
   "4066354": {
@@ -619,8 +619,15 @@
     "name": "Collin Murray-Boyles",
     "team": "TOR",
     "status": "Day-To-Day",
-    "short": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+    "short": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
     "relevant": false
+  },
+  "4395625": {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
+    "relevant": true
   },
   "4431684": {
     "name": "Trayce Jackson-Davis",
