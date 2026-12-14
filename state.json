@@ -356,33 +356,33 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
-  "5279133": {
-    "name": "Joan Beringer",
+  "4432816": {
+    "name": "LaMelo Ball",
     "team": "MIN",
     "status": "Out",
-    "short": "Beringer (knee) won't play in Saturday's game against the Suns.",
-    "relevant": false
+    "short": "Ball (ankle) is questionable for Monday's game against the Jazz.",
+    "relevant": true
   },
   "4432247": {
     "name": "Jaylen Clark",
     "team": "MIN",
     "status": "Out",
-    "short": "Clark (hamstring) has been ruled out for Saturday's game against the Suns.",
+    "short": "Clark (hamstring) is listed as questionable for Monday's game against the Jazz.",
     "relevant": false
   },
   "4432847": {
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Shannon (wrist) won't play Saturday against the Suns.",
     "relevant": false
   },
-  "4432816": {
-    "name": "LaMelo Ball",
+  "5279133": {
+    "name": "Joan Beringer",
     "team": "MIN",
-    "status": "Out",
-    "short": "Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-    "relevant": true
+    "status": "Day-To-Day",
+    "short": "Beringer (knee) won't play in Saturday's game against the Suns.",
+    "relevant": false
   },
   "3934673": {
     "name": "Donte DiVincenzo",
