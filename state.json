@@ -111,19 +111,12 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
-  "4701208": {
-    "name": "Moussa Cisse",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Cisse (shoulder) has been upgraded to probable for Monday's game against the Bucks.",
-    "relevant": null
-  },
   "6442": {
     "name": "Kyrie Irving",
     "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Irving (thumb) is doubtful for Monday's game against the Bucks.",
-    "relevant": null
+    "status": "Out",
+    "short": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
+    "relevant": true
   },
   "5279129": {
     "name": "Sergio de Larrea",
