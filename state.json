@@ -44,22 +44,22 @@
   "4397424": {
     "name": "Neemias Queta",
     "team": "BOS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
-    "relevant": true
-  },
-  "4251": {
-    "name": "Paul George",
-    "team": "BOS",
-    "status": "Out",
-    "short": "George (rest) is listed as out for Sunday's game versus the Nets.",
     "relevant": true
   },
   "4066354": {
     "name": "Payton Pritchard",
     "team": "BOS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+    "relevant": true
+  },
+  "4251": {
+    "name": "Paul George",
+    "team": "BOS",
+    "status": "Day-To-Day",
+    "short": "George (rest) is listed as out for Sunday's game versus the Nets.",
     "relevant": true
   },
   "4702670": {
@@ -90,19 +90,19 @@
     "short": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
     "relevant": true
   },
+  "2595516": {
+    "name": "Norman Powell",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
+    "relevant": true
+  },
   "5044385": {
     "name": "Leonard Miller",
     "team": "CHI",
     "status": "Out",
     "short": "Miller (illness) is listed as out for Sunday's game versus Houston.",
     "relevant": false
-  },
-  "2595516": {
-    "name": "Norman Powell",
-    "team": "CHI",
-    "status": "Out",
-    "short": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
-    "relevant": true
   },
   "5095151": {
     "name": "Caleb Wilson",
@@ -263,13 +263,6 @@
     "team": "IND",
     "status": "Out",
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
-    "relevant": false
-  },
-  "5108024": {
-    "name": "Yanic Konan Niederhauser",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
     "relevant": false
   },
   "6580": {
@@ -625,7 +618,7 @@
   "5093267": {
     "name": "Collin Murray-Boyles",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
     "relevant": false
   },
