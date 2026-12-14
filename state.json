@@ -286,6 +286,13 @@
     "short": "Doncic (calf) is out for Monday's game against the Pelicans.",
     "relevant": true
   },
+  "5231919": {
+    "name": "Karim Lopez",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
+    "relevant": false
+  },
   "4065733": {
     "name": "Ty Jerome",
     "team": "MEM",
