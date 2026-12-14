@@ -524,19 +524,19 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
-  "5203685": {
-    "name": "Khaman Maluach",
-    "team": "PHX",
-    "status": "Day-To-Day",
-    "short": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",
-    "relevant": null
-  },
   "3913174": {
     "name": "Luke Kennard",
     "team": "PHX",
     "status": "Out",
     "short": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
     "relevant": false
+  },
+  "5203685": {
+    "name": "Khaman Maluach",
+    "team": "PHX",
+    "status": "Day-To-Day",
+    "short": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",
+    "relevant": null
   },
   "4701232": {
     "name": "Mark Williams",
