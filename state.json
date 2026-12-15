@@ -335,26 +335,26 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4432848": {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
+    "relevant": true
+  },
+  "3134907": {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "short": "Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets.",
+    "relevant": false
+  },
   "5214640": {
     "name": "Kasparas Jakucionis",
     "team": "MIL",
     "status": "Day-To-Day",
     "short": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
     "relevant": null
-  },
-  "3134907": {
-    "name": "Kyle Kuzma",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Kuzma (adductor) has been ruled out for Monday's game at Dallas.",
-    "relevant": false
-  },
-  "4432848": {
-    "name": "Jaime Jaquez Jr.",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
-    "relevant": true
   },
   "3133628": {
     "name": "Myles Turner",
