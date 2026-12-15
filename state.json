@@ -489,19 +489,26 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
-  "6606": {
-    "name": "Damian Lillard",
-    "team": "POR",
-    "status": "Out",
-    "short": "Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
-    "relevant": null
-  },
   "3995": {
     "name": "Jrue Holiday",
     "team": "POR",
     "status": "Out",
-    "short": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+    "short": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
     "relevant": true
+  },
+  "6606": {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "status": "Out",
+    "short": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
+    "relevant": null
+  },
+  "4431736": {
+    "name": "Toumani Camara",
+    "team": "POR",
+    "status": "Day-To-Day",
+    "short": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
+    "relevant": null
   },
   "4578893": {
     "name": "Vit Krejci",
@@ -593,13 +600,6 @@
     "status": "Out",
     "short": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
-  },
-  "4277961": {
-    "name": "Jaren Jackson Jr.",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
-    "relevant": true
   },
   "4432811": {
     "name": "Josh Green",
