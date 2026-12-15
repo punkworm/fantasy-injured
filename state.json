@@ -303,14 +303,14 @@
   "3134907": {
     "name": "Kyle Kuzma",
     "team": "MIL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Kuzma (adductor) has been ruled out for Monday's game at Dallas.",
     "relevant": false
   },
   "4432848": {
     "name": "Jaime Jaquez Jr.",
     "team": "MIL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
     "relevant": true
   },
@@ -369,6 +369,13 @@
     "status": "Out",
     "short": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
     "relevant": false
+  },
+  "5289900": {
+    "name": "Mohamed Diawara",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Diawara won't return to Monday's game against the Rockets due to a left calf injury. He ends the night with zero points (0-3 FG, 0-3 3Pt) and two rebounds in eight minutes.",
+    "relevant": null
   },
   "4431823": {
     "name": "Miles McBride",
