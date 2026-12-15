@@ -461,6 +461,13 @@
     "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
   },
+  "5214637": {
+    "name": "Noah Penda",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
+    "relevant": false
+  },
   "4065654": {
     "name": "Jonathan Isaac",
     "team": "ORL",
@@ -487,13 +494,6 @@
     "team": "ORL",
     "status": "Out",
     "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
-    "relevant": false
-  },
-  "5214637": {
-    "name": "Noah Penda",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
     "relevant": false
   },
   "3917376": {
