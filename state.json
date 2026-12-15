@@ -646,9 +646,9 @@
   "5041955": {
     "name": "Darryn Peterson",
     "team": "UTAH",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal and one block in 10 minutes.",
-    "relevant": null
+    "relevant": true
   },
   "4432811": {
     "name": "Josh Green",
