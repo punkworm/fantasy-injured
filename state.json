@@ -188,13 +188,6 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
-  "6589": {
-    "name": "Draymond Green",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies.",
-    "relevant": null
-  },
   "4432171": {
     "name": "Moses Moody",
     "team": "GS",
@@ -494,6 +487,13 @@
     "team": "PHI",
     "status": "Out",
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+    "relevant": null
+  },
+  "5041953": {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "status": "Day-To-Day",
+    "short": "Peat was recalled from the G League's Valley Suns on Friday.",
     "relevant": null
   },
   "3913174": {
