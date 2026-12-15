@@ -405,25 +405,25 @@
     "short": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
     "relevant": false
   },
-  "4431823": {
-    "name": "Miles McBride",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
-    "relevant": false
-  },
   "5289900": {
     "name": "Mohamed Diawara",
     "team": "NY",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Diawara won't return to Monday's game against the Rockets due to a left calf injury. He ends the night with zero points (0-3 FG, 0-3 3Pt) and two rebounds in eight minutes.",
-    "relevant": null
+    "relevant": false
   },
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
     "status": "Out",
-    "short": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
+    "short": "Clarkson (right plantar fasciitis) is out for Wednesday's game against the Pelicans.",
+    "relevant": false
+  },
+  "4431823": {
+    "name": "Miles McBride",
+    "team": "NY",
+    "status": "Out",
+    "short": "McBride (groin) won't play Wednesday in New Orleans.",
     "relevant": false
   },
   "4222252": {
