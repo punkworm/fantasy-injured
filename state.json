@@ -223,6 +223,13 @@
     "short": "Sengun (illness) is listed as out for Monday's game against New York.",
     "relevant": true
   },
+  "5157066": {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Out",
+    "short": "Furphy has been assigned to the Noblesville Boom of the G League on Sunday",
+    "relevant": false
+  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
@@ -656,6 +663,13 @@
     "status": "Out",
     "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
     "relevant": false
+  },
+  "5160992": {
+    "name": "Alex Sarr",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
+    "relevant": null
   },
   "4997537": {
     "name": "Tristan Vukcevic",
