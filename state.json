@@ -328,6 +328,13 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4432847": {
+    "name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
+    "relevant": false
+  },
   "5279133": {
     "name": "Joan Beringer",
     "team": "MIN",
@@ -340,13 +347,6 @@
     "team": "MIN",
     "status": "Out",
     "short": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
-    "relevant": false
-  },
-  "4432847": {
-    "name": "Terrence Shannon Jr.",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
     "relevant": false
   },
   "3934673": {
@@ -499,9 +499,16 @@
   "5041953": {
     "name": "Koa Peat",
     "team": "PHX",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
     "relevant": false
+  },
+  "4278585": {
+    "name": "Collin Gillespie",
+    "team": "PHX",
+    "status": "Day-To-Day",
+    "short": "Gillespie was helped to the locker room during Monday's game against Atlanta after appearing to suffer an ankle injury, Kellan Olson of ArizonaSports.com reports.",
+    "relevant": null
   },
   "4701232": {
     "name": "Mark Williams",
