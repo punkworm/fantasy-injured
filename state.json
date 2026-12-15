@@ -325,7 +325,7 @@
     "name": "Nikola Jovic",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Jovic logged 15 points (5-6 FG, 4-5 3Pt, 1-2 FT) and two rebounds in 16 minutes during Monday's 125-120 win over the Bulls.",
+    "short": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
     "relevant": null
   },
   "5164559": {
@@ -356,25 +356,25 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
-  "4432847": {
-    "name": "Terrence Shannon Jr.",
+  "4432247": {
+    "name": "Jaylen Clark",
     "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
+    "status": "Out",
+    "short": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
     "relevant": false
   },
   "5279133": {
     "name": "Joan Beringer",
     "team": "MIN",
     "status": "Day-To-Day",
-    "short": "Beringer won't return to Monday's game against Utah due to a left knee sprain. He totaled three rebounds and one steal in eight minutes prior to exiting.",
+    "short": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
     "relevant": null
   },
-  "4432247": {
-    "name": "Jaylen Clark",
+  "4432847": {
+    "name": "Terrence Shannon Jr.",
     "team": "MIN",
-    "status": "Out",
-    "short": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
+    "status": "Day-To-Day",
+    "short": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
     "relevant": false
   },
   "3934673": {
