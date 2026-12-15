@@ -97,6 +97,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5279129": {
+    "name": "Sergio de Larrea",
+    "team": "DAL",
+    "status": "Out",
+    "short": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
+    "relevant": false
+  },
   "4278078": {
     "name": "P.J. Washington",
     "team": "DAL",
@@ -110,13 +117,6 @@
     "status": "Day-To-Day",
     "short": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
     "relevant": true
-  },
-  "5279129": {
-    "name": "Sergio de Larrea",
-    "team": "DAL",
-    "status": "Out",
-    "short": "De Larrea (knee) has been ruled out for Monday's game against the Bucks.",
-    "relevant": false
   },
   "5105806": {
     "name": "Jett Howard",
@@ -591,7 +591,7 @@
     "name": "Keegan Murray",
     "team": "SAC",
     "status": "Day-To-Day",
-    "short": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
+    "short": "Murray (ankle) is listed as questionable for Wednesday's game against the Thunder.",
     "relevant": true
   },
   "3907387": {
