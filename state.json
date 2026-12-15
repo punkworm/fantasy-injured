@@ -489,19 +489,19 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
-  "5041953": {
-    "name": "Koa Peat",
-    "team": "PHX",
-    "status": "Day-To-Day",
-    "short": "Peat was recalled from the G League's Valley Suns on Friday.",
-    "relevant": null
-  },
   "3913174": {
     "name": "Luke Kennard",
     "team": "PHX",
     "status": "Out",
     "short": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
     "relevant": false
+  },
+  "5041953": {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "status": "Day-To-Day",
+    "short": "Peat is questionable for Monday's game against the Hawks due to left ankle soreness.",
+    "relevant": null
   },
   "5203685": {
     "name": "Khaman Maluach",
