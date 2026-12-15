@@ -34,26 +34,26 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
-  "4351852": {
-    "name": "Mitchell Robinson",
-    "team": "BOS",
-    "status": "Out",
-    "short": "Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
-    "relevant": false
-  },
   "4066354": {
     "name": "Payton Pritchard",
     "team": "BOS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
     "relevant": true
   },
   "4065648": {
     "name": "Jayson Tatum",
     "team": "BOS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
     "relevant": null
+  },
+  "4351852": {
+    "name": "Mitchell Robinson",
+    "team": "BOS",
+    "status": "Day-To-Day",
+    "short": "Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
+    "relevant": false
   },
   "4397688": {
     "name": "Trey Murphy III",
@@ -325,7 +325,7 @@
     "name": "Joan Beringer",
     "team": "MIN",
     "status": "Day-To-Day",
-    "short": "Beringer (knee) is available for Monday's game against the Jazz.",
+    "short": "Beringer won't return to Monday's game against Utah due to a left knee sprain. He totaled three rebounds and one steal in eight minutes prior to exiting.",
     "relevant": null
   },
   "4432247": {
