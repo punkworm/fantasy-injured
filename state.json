@@ -251,19 +251,19 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
-  "3945274": {
-    "name": "Luka Doncic",
-    "team": "LAL",
-    "status": "Out",
-    "short": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
-    "relevant": true
-  },
   "4683774": {
     "name": "Bronny James",
     "team": "LAL",
     "status": "Out",
     "short": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
     "relevant": false
+  },
+  "3945274": {
+    "name": "Luka Doncic",
+    "team": "LAL",
+    "status": "Out",
+    "short": "Doncic (calf) is out for Monday's game against the Pelicans.",
+    "relevant": true
   },
   "5231919": {
     "name": "Karim Lopez",
