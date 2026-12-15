@@ -468,6 +468,20 @@
     "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
   },
+  "4065654": {
+    "name": "Jonathan Isaac",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Isaac (knee) won't play Wednesday versus the Cavs.",
+    "relevant": false
+  },
+  "4432573": {
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
+    "relevant": true
+  },
   "4566434": {
     "name": "Franz Wagner",
     "team": "ORL",
@@ -488,20 +502,6 @@
     "status": "Out",
     "short": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
     "relevant": false
-  },
-  "4065654": {
-    "name": "Jonathan Isaac",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
-    "relevant": false
-  },
-  "4432573": {
-    "name": "Paolo Banchero",
-    "team": "ORL",
-    "status": "Out",
-    "short": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
-    "relevant": true
   },
   "3917376": {
     "name": "Jaylen Brown",
