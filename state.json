@@ -202,18 +202,18 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
+  "4871144": {
+    "name": "Alperen Sengun",
+    "team": "HOU",
+    "status": "Out",
+    "short": "Sengun (illness) is listed as out for Monday's game against New York.",
+    "relevant": true
+  },
   "2991230": {
     "name": "Fred VanVleet",
     "team": "HOU",
     "status": "Out",
     "short": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
-    "relevant": null
-  },
-  "4871144": {
-    "name": "Alperen Sengun",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Sengun (illness) is listed as questionable for Monday's game against New York.",
     "relevant": null
   },
   "4396993": {
@@ -334,13 +334,6 @@
     "status": "Out",
     "short": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
     "relevant": false
-  },
-  "4432816": {
-    "name": "LaMelo Ball",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
-    "relevant": true
   },
   "5279133": {
     "name": "Joan Beringer",
@@ -482,18 +475,18 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
-  "5041953": {
-    "name": "Koa Peat",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
-    "relevant": false
-  },
   "3913174": {
     "name": "Luke Kennard",
     "team": "PHX",
     "status": "Out",
     "short": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
+    "relevant": false
+  },
+  "5041953": {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
     "relevant": false
   },
   "5203685": {
