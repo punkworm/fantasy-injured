@@ -279,19 +279,19 @@
     "short": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
     "relevant": true
   },
+  "5231919": {
+    "name": "Karim Lopez",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.",
+    "relevant": false
+  },
   "4596528": {
     "name": "Lawson Lovering",
     "team": "MEM",
     "status": "Day-To-Day",
     "short": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
     "relevant": null
-  },
-  "5231919": {
-    "name": "Karim Lopez",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
-    "relevant": false
   },
   "4065733": {
     "name": "Ty Jerome",
