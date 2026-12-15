@@ -356,6 +356,13 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4432847": {
+    "name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
+    "relevant": false
+  },
   "4432247": {
     "name": "Jaylen Clark",
     "team": "MIN",
@@ -369,13 +376,6 @@
     "status": "Day-To-Day",
     "short": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
     "relevant": null
-  },
-  "4432847": {
-    "name": "Terrence Shannon Jr.",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
-    "relevant": false
   },
   "3934673": {
     "name": "Donte DiVincenzo",
@@ -391,18 +391,18 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
-  "4683634": {
-    "name": "Bennedict Mathurin",
-    "team": "NO",
-    "status": "Out",
-    "short": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
-    "relevant": false
-  },
   "4997538": {
     "name": "Karlo Matkovic",
     "team": "NO",
     "status": "Out",
-    "short": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
+    "short": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
+    "relevant": false
+  },
+  "4683634": {
+    "name": "Bennedict Mathurin",
+    "team": "NO",
+    "status": "Out",
+    "short": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
     "relevant": false
   },
   "5289900": {
@@ -430,7 +430,7 @@
     "name": "Isaiah Hartenstein",
     "team": "OKC",
     "status": "Day-To-Day",
-    "short": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
+    "short": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
     "relevant": true
   },
   "4593803": {
