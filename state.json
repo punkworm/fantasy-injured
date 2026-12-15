@@ -227,14 +227,14 @@
     "name": "Johnny Furphy",
     "team": "IND",
     "status": "Out",
-    "short": "Furphy has been assigned to the Noblesville Boom of the G League on Sunday",
+    "short": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
     "relevant": false
   },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
     "status": "Day-To-Day",
-    "short": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+    "short": "Haliburton (calf) is questionable for Wednesday's game against the Warriors.",
     "relevant": true
   },
   "4592829": {
@@ -528,22 +528,22 @@
     "name": "Luke Kennard",
     "team": "PHX",
     "status": "Out",
-    "short": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
+    "short": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
+    "relevant": false
+  },
+  "5041953": {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
     "relevant": false
   },
   "4278585": {
     "name": "Collin Gillespie",
     "team": "PHX",
-    "status": "Day-To-Day",
-    "short": "Gillespie suffered a right ankle sprain during Monday's game against Atlanta, Hayden Cilley of ClutchPoints.com reports.",
-    "relevant": null
-  },
-  "5041953": {
-    "name": "Koa Peat",
-    "team": "PHX",
-    "status": "Day-To-Day",
-    "short": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
-    "relevant": false
+    "status": "Out",
+    "short": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
+    "relevant": true
   },
   "4701232": {
     "name": "Mark Williams",
