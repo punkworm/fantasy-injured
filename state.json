@@ -104,19 +104,19 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "4278078": {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
+    "relevant": null
+  },
   "6442": {
     "name": "Kyrie Irving",
     "team": "DAL",
     "status": "Day-To-Day",
     "short": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
     "relevant": true
-  },
-  "4278078": {
-    "name": "P.J. Washington",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Washington was ejected from Monday's game against Milwaukee after being assessed a double technical foul, Mike Curtis of The Dallas Morning News reports. He'll finish with 14 points (5-9 FG, 2-5 3Pt, 2-2 FT), seven rebounds, one assist, two steals and one block in 27 minutes.",
-    "relevant": null
   },
   "5279129": {
     "name": "Sergio de Larrea",
