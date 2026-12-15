@@ -524,6 +524,13 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "6606": {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "status": "Out",
+    "short": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
+    "relevant": null
+  },
   "5217746": {
     "name": "Yang Hansen",
     "team": "POR",
@@ -537,13 +544,6 @@
     "status": "Out",
     "short": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
     "relevant": true
-  },
-  "6606": {
-    "name": "Damian Lillard",
-    "team": "POR",
-    "status": "Out",
-    "short": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
-    "relevant": null
   },
   "4431736": {
     "name": "Toumani Camara",
