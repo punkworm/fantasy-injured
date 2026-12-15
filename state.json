@@ -48,6 +48,13 @@
     "short": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
     "relevant": null
   },
+  "4397688": {
+    "name": "Trey Murphy III",
+    "team": "BKN",
+    "status": "Day-To-Day",
+    "short": "Murphy (knees) has been ruled out for Monday's game against the Pistons.",
+    "relevant": null
+  },
   "3150844": {
     "name": "Moritz Wagner",
     "team": "BKN",
@@ -146,25 +153,25 @@
     "short": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
     "relevant": false
   },
-  "4433621": {
-    "name": "Jalen Duren",
+  "4278562": {
+    "name": "Paul Reed",
     "team": "DET",
     "status": "Out",
-    "short": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
+    "short": "Reed (ankle) won't play in Wednesday's game against the Suns.",
     "relevant": true
   },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
     "status": "Out",
-    "short": "Green (adductor) has been ruled out for Monday's game against the Nets.",
+    "short": "Green (adductor) is out for Wednesday's game versus the Suns.",
     "relevant": false
   },
-  "4278562": {
-    "name": "Paul Reed",
+  "4433621": {
+    "name": "Jalen Duren",
     "team": "DET",
     "status": "Out",
-    "short": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
+    "short": "Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
     "relevant": true
   },
   "4432166": {
@@ -185,7 +192,7 @@
     "name": "Draymond Green",
     "team": "GS",
     "status": "Day-To-Day",
-    "short": "Green registered 10 points (4-5 FG, 1-2 3Pt, 1-2 FT), four rebounds, seven assists and two steals over 32 minutes during Monday's 135-129 loss to the Grizzlies.",
+    "short": "Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.",
     "relevant": null
   },
   "4432171": {
