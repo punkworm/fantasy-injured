@@ -209,13 +209,6 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
-  "2991230": {
-    "name": "Fred VanVleet",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
-    "relevant": null
-  },
   "4871144": {
     "name": "Alperen Sengun",
     "team": "HOU",
@@ -275,15 +268,15 @@
   "4683774": {
     "name": "Bronny James",
     "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+    "status": "Out",
+    "short": "James (illness) is out for Wednesday's game in Minnesota.",
     "relevant": false
   },
   "3945274": {
     "name": "Luka Doncic",
     "team": "LAL",
     "status": "Day-To-Day",
-    "short": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
+    "short": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
     "relevant": true
   },
   "4596528": {
