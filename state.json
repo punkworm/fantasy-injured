@@ -34,6 +34,13 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "4251": {
+    "name": "Paul George",
+    "team": "BOS",
+    "status": "Out",
+    "short": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
+    "relevant": true
+  },
   "3078576": {
     "name": "Derrick White",
     "team": "BOS",
@@ -163,9 +170,9 @@
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Melton (knee) has been downgraded to questionable for Wednesday's game against the Pacers.",
-    "relevant": null
+    "status": "Out",
+    "short": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
+    "relevant": false
   },
   "3975": {
     "name": "Stephen Curry",
@@ -173,13 +180,6 @@
     "status": "Out",
     "short": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
     "relevant": true
-  },
-  "6589": {
-    "name": "Draymond Green",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.",
-    "relevant": null
   },
   "4432171": {
     "name": "Moses Moody",
@@ -213,7 +213,7 @@
     "name": "Tyrese Haliburton",
     "team": "IND",
     "status": "Day-To-Day",
-    "short": "Head coach Rick Carlisle said he expects Haliburton (calf) to play in Wednesday's game against the Warriors, Tony East of Forbes.com reports.",
+    "short": "Haliburton (calf) is available for Wednesday's game against the Warriors.",
     "relevant": true
   },
   "5157066": {
