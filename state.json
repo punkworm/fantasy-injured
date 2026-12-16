@@ -181,6 +181,13 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+    "relevant": null
+  },
   "6589": {
     "name": "Draymond Green",
     "team": "GS",
@@ -594,19 +601,19 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
-  "5037871": {
-    "name": "Dylan Harper",
-    "team": "SA",
-    "status": "Out",
-    "short": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-    "relevant": true
-  },
   "3064560": {
     "name": "Luke Kornet",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
     "relevant": false
+  },
+  "5037871": {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+    "relevant": true
   },
   "5101845": {
     "name": "Jayden Quaintance",
