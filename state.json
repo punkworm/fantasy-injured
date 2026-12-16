@@ -342,18 +342,25 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4432847": {
+    "name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
+    "relevant": false
+  },
+  "4592492": {
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
+    "relevant": null
+  },
   "5279133": {
     "name": "Joan Beringer",
     "team": "MIN",
     "status": "Out",
     "short": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
-    "relevant": false
-  },
-  "4432847": {
-    "name": "Terrence Shannon Jr.",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
     "relevant": false
   },
   "4432247": {
