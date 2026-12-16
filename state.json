@@ -272,6 +272,13 @@
     "short": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
     "relevant": true
   },
+  "4593016": {
+    "name": "Quinten Post",
+    "team": "MEM",
+    "status": "Day-To-Day",
+    "short": "Post (left ankle sprain) is questionable for Wednesday's game against the Heat.",
+    "relevant": null
+  },
   "5231919": {
     "name": "Karim Lopez",
     "team": "MEM",
@@ -552,6 +559,13 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "3995": {
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "status": "Out",
+    "short": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
+    "relevant": true
+  },
   "6606": {
     "name": "Damian Lillard",
     "team": "POR",
@@ -565,13 +579,6 @@
     "status": "Out",
     "short": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
     "relevant": false
-  },
-  "3995": {
-    "name": "Jrue Holiday",
-    "team": "POR",
-    "status": "Out",
-    "short": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
-    "relevant": true
   },
   "4578893": {
     "name": "Vit Krejci",
