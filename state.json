@@ -163,9 +163,9 @@
   "3975": {
     "name": "Stephen Curry",
     "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
-    "relevant": null
+    "status": "Out",
+    "short": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
+    "relevant": true
   },
   "6589": {
     "name": "Draymond Green",
