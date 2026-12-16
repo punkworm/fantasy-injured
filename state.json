@@ -1,4 +1,11 @@
 {
+  "4712863": {
+    "name": "Mouhamed Gueye",
+    "team": "ATL",
+    "status": "Out",
+    "short": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+    "relevant": false
+  },
   "2490149": {
     "name": "CJ McCollum",
     "team": "ATL",
@@ -12,13 +19,6 @@
     "status": "Out",
     "short": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
     "relevant": true
-  },
-  "4712863": {
-    "name": "Mouhamed Gueye",
-    "team": "ATL",
-    "status": "Out",
-    "short": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
-    "relevant": false
   },
   "4873201": {
     "name": "Asa Newell",
