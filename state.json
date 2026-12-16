@@ -94,15 +94,15 @@
     "name": "Sergio de Larrea",
     "team": "DAL",
     "status": "Out",
-    "short": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
+    "short": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
     "relevant": false
   },
   "4278078": {
     "name": "P.J. Washington",
     "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
-    "relevant": null
+    "status": "Out",
+    "short": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
+    "relevant": true
   },
   "5105806": {
     "name": "Jett Howard",
