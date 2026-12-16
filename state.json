@@ -66,7 +66,7 @@
     "name": "Caleb Wilson",
     "team": "CHI",
     "status": "Out",
-    "short": "Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",
+    "short": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
     "relevant": true
   },
   "5106268": {
@@ -559,6 +559,13 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "5217746": {
+    "name": "Yang Hansen",
+    "team": "POR",
+    "status": "Out",
+    "short": "Hansen (ankle) won't play in Thursday's game against the Pacers.",
+    "relevant": false
+  },
   "3995": {
     "name": "Jrue Holiday",
     "team": "POR",
@@ -572,13 +579,6 @@
     "status": "Out",
     "short": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
     "relevant": null
-  },
-  "5217746": {
-    "name": "Yang Hansen",
-    "team": "POR",
-    "status": "Out",
-    "short": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
-    "relevant": false
   },
   "4578893": {
     "name": "Vit Krejci",
