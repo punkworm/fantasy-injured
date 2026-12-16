@@ -209,6 +209,13 @@
     "short": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
     "relevant": true
   },
+  "4396993": {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "Haliburton (calf) is available for Wednesday's game against the Warriors.",
+    "relevant": null
+  },
   "5157066": {
     "name": "Johnny Furphy",
     "team": "IND",
@@ -412,18 +419,18 @@
     "short": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
     "relevant": false
   },
+  "2528426": {
+    "name": "Jordan Clarkson",
+    "team": "NY",
+    "status": "Out",
+    "short": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
+    "relevant": false
+  },
   "5289900": {
     "name": "Mohamed Diawara",
     "team": "NY",
     "status": "Out",
     "short": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-    "relevant": false
-  },
-  "2528426": {
-    "name": "Jordan Clarkson",
-    "team": "NY",
-    "status": "Out",
-    "short": "Clarkson (right plantar fasciitis) is out for Wednesday's game against the Pelicans.",
     "relevant": false
   },
   "4431823": {
