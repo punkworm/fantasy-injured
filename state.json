@@ -34,19 +34,12 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
-  "4066354": {
-    "name": "Payton Pritchard",
-    "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",
-    "relevant": true
-  },
   "3078576": {
     "name": "Derrick White",
     "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
-    "relevant": null
+    "status": "Out",
+    "short": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+    "relevant": true
   },
   "4432194": {
     "name": "Day'Ron Sharpe",
