@@ -76,6 +76,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "4278078": {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
+    "relevant": true
+  },
   "5106040": {
     "name": "Tobi Lawal",
     "team": "DAL",
@@ -96,13 +103,6 @@
     "status": "Out",
     "short": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
     "relevant": false
-  },
-  "4278078": {
-    "name": "P.J. Washington",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
-    "relevant": true
   },
   "4683688": {
     "name": "Dereck Lively II",
@@ -129,7 +129,7 @@
     "name": "Isaiah Joe",
     "team": "DET",
     "status": "Out",
-    "short": "Joe (illness) is questionable for Wednesday's game versus Phoenix.",
+    "short": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
     "relevant": null
   },
   "4278562": {
@@ -650,19 +650,19 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4431893": {
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",
+    "relevant": false
+  },
   "5093267": {
     "name": "Collin Murray-Boyles",
     "team": "TOR",
     "status": "Out",
     "short": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
-  },
-  "4431893": {
-    "name": "Jamison Battle",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",
-    "relevant": null
   },
   "6450": {
     "name": "Kawhi Leonard",
