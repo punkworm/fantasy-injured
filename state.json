@@ -41,6 +41,13 @@
     "short": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
     "relevant": true
   },
+  "4432194": {
+    "name": "Day'Ron Sharpe",
+    "team": "BKN",
+    "status": "Day-To-Day",
+    "short": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
+    "relevant": null
+  },
   "3150844": {
     "name": "Moritz Wagner",
     "team": "BKN",
@@ -487,6 +494,13 @@
     "team": "ORL",
     "status": "Out",
     "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
+    "relevant": false
+  },
+  "4873090": {
+    "name": "Labaron Philon Jr.",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Philon ended with seven points (3-6 FG, 0-1 3Pt, 1-2 FT), two assists and two steals across 14 minutes during Monday's 133-101 loss to Orlando.",
     "relevant": false
   },
   "3917376": {
