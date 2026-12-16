@@ -90,6 +90,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5105806": {
+    "name": "Jett Howard",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Howard (calf) is available for Saturday's game against the Spurs.",
+    "relevant": false
+  },
   "5279129": {
     "name": "Sergio de Larrea",
     "team": "DAL",
@@ -103,13 +110,6 @@
     "status": "Out",
     "short": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
     "relevant": true
-  },
-  "5105806": {
-    "name": "Jett Howard",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Howard (calf) is available for Saturday's game against the Spurs.",
-    "relevant": null
   },
   "4683688": {
     "name": "Dereck Lively II",
