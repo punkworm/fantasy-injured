@@ -360,7 +360,7 @@
     "name": "Bones Hyland",
     "team": "MIN",
     "status": "Out",
-    "short": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
+    "short": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
     "relevant": true
   },
   "4432847": {
@@ -432,6 +432,13 @@
     "status": "Out",
     "short": "McBride (groin) won't play Wednesday in New Orleans.",
     "relevant": false
+  },
+  "2991350": {
+    "name": "Alex Caruso",
+    "team": "OKC",
+    "status": "Day-To-Day",
+    "short": "Caruso finished Sunday's 116-110 victory over Toronto with 11 points (2-8 FG, 1-6 3Pt, 6-8 FT), seven rebounds, four assists and one steal over 30 minutes.",
+    "relevant": null
   },
   "4222252": {
     "name": "Isaiah Hartenstein",
