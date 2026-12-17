@@ -254,8 +254,15 @@
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
+    "status": "Out",
+    "short": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+    "relevant": true
+  },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
     "status": "Day-To-Day",
-    "short": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
+    "short": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
     "relevant": null
   },
   "5157066": {
