@@ -713,12 +713,19 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4431893": {
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Battle (back) is questionable for Friday's game against the Warriors.",
+    "relevant": false
+  },
   "4433134": {
     "name": "Scottie Barnes",
     "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Barnes (knee) is feeling better Thursday, Josh Lewenberg of TSN.ca reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Barnes (knee) is out for Friday's game against the Warriors.",
+    "relevant": true
   },
   "6450": {
     "name": "Kawhi Leonard",
@@ -733,13 +740,6 @@
     "status": "Day-To-Day",
     "short": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
     "relevant": null
-  },
-  "4431893": {
-    "name": "Jamison Battle",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
-    "relevant": false
   },
   "5093267": {
     "name": "Collin Murray-Boyles",
