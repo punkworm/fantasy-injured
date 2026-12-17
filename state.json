@@ -34,25 +34,25 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
-  "4066354": {
-    "name": "Payton Pritchard",
+  "3078576": {
+    "name": "Derrick White",
     "team": "BOS",
-    "status": "Out",
-    "short": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
+    "status": "Day-To-Day",
+    "short": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
     "relevant": true
   },
   "4251": {
     "name": "Paul George",
     "team": "BOS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
     "relevant": true
   },
-  "3078576": {
-    "name": "Derrick White",
+  "4066354": {
+    "name": "Payton Pritchard",
     "team": "BOS",
     "status": "Out",
-    "short": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+    "short": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
     "relevant": true
   },
   "3150844": {
@@ -184,14 +184,14 @@
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
     "relevant": false
   },
   "3975": {
     "name": "Stephen Curry",
     "team": "GS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
     "relevant": true
   },
@@ -265,18 +265,18 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
-  "5113969": {
-    "name": "Cameron Carr",
-    "team": "LAL",
-    "status": "Out",
-    "short": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-    "relevant": false
-  },
   "4683774": {
     "name": "Bronny James",
     "team": "LAL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "James (illness) is out for Wednesday's game in Minnesota.",
+    "relevant": false
+  },
+  "5113969": {
+    "name": "Cameron Carr",
+    "team": "LAL",
+    "status": "Day-To-Day",
+    "short": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
     "relevant": false
   },
   "4593016": {
@@ -618,14 +618,14 @@
   "3064560": {
     "name": "Luke Kornet",
     "team": "SA",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
     "relevant": false
   },
   "6440": {
     "name": "Tobias Harris",
     "team": "SA",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
     "relevant": true
   },
