@@ -181,25 +181,25 @@
     "short": "Jones (thumb) has been ruled out for Thursday's game against the Hawks.",
     "relevant": false
   },
-  "4395702": {
-    "name": "Isaiah Joe",
-    "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
-    "relevant": null
-  },
   "4278562": {
     "name": "Paul Reed",
     "team": "DET",
     "status": "Out",
-    "short": "Reed (ankle) won't play in Wednesday's game against the Suns.",
+    "short": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
     "relevant": true
+  },
+  "4395702": {
+    "name": "Isaiah Joe",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "short": "Joe (illness) is listed as questionable for Friday's game against the Cavaliers.",
+    "relevant": null
   },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
     "status": "Out",
-    "short": "Green (adductor) is out for Wednesday's game versus the Suns.",
+    "short": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
     "relevant": false
   },
   "4432166": {
