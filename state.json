@@ -282,7 +282,7 @@
   "4593016": {
     "name": "Quinten Post",
     "team": "MEM",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
     "relevant": false
   },
@@ -419,18 +419,18 @@
     "short": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
     "relevant": false
   },
+  "5289900": {
+    "name": "Mohamed Diawara",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
+    "relevant": false
+  },
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
     "status": "Out",
     "short": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-    "relevant": false
-  },
-  "5289900": {
-    "name": "Mohamed Diawara",
-    "team": "NY",
-    "status": "Out",
-    "short": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
     "relevant": false
   },
   "4431823": {
@@ -555,14 +555,14 @@
   "5041953": {
     "name": "Koa Peat",
     "team": "PHX",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
     "relevant": false
   },
   "4278585": {
     "name": "Collin Gillespie",
     "team": "PHX",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
     "relevant": true
   },
@@ -618,14 +618,14 @@
   "3064560": {
     "name": "Luke Kornet",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
     "relevant": false
   },
   "6440": {
     "name": "Tobias Harris",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
     "relevant": true
   },
@@ -653,9 +653,16 @@
   "4431893": {
     "name": "Jamison Battle",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
     "relevant": false
+  },
+  "4433134": {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.",
+    "relevant": null
   },
   "5093267": {
     "name": "Collin Murray-Boyles",
