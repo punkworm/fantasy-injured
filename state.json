@@ -108,7 +108,7 @@
     "name": "Sergio de Larrea",
     "team": "DAL",
     "status": "Out",
-    "short": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
+    "short": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
     "relevant": false
   },
   "5105806": {
@@ -507,7 +507,7 @@
     "name": "Alex Caruso",
     "team": "OKC",
     "status": "Out",
-    "short": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
+    "short": "Caruso (ankle) won't play in Friday's game against the Hornets.",
     "relevant": null
   },
   "4593803": {
@@ -629,19 +629,19 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
-  "3995": {
-    "name": "Jrue Holiday",
-    "team": "POR",
-    "status": "Out",
-    "short": "Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.",
-    "relevant": true
-  },
   "5217746": {
     "name": "Yang Hansen",
     "team": "POR",
     "status": "Out",
     "short": "Hansen (ankle) won't play in Thursday's game against the Pacers.",
     "relevant": false
+  },
+  "3995": {
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "status": "Out",
+    "short": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
+    "relevant": true
   },
   "6606": {
     "name": "Damian Lillard",
@@ -663,6 +663,13 @@
     "status": "Out",
     "short": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
     "relevant": null
+  },
+  "4594327": {
+    "name": "Keegan Murray",
+    "team": "SAC",
+    "status": "Out",
+    "short": "Murray (ankle) is available for Wednesday's game against the Thunder.",
+    "relevant": true
   },
   "3907387": {
     "name": "Ben Simmons",
