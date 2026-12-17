@@ -76,6 +76,13 @@
     "short": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
     "relevant": true
   },
+  "5242496": {
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Essengue racked up nine points (4-8 FG, 1-3 3Pt), two rebounds, two assists and two steals across 20 minutes during Monday's 125-120 loss to the Heat.",
+    "relevant": null
+  },
   "5095151": {
     "name": "Caleb Wilson",
     "team": "CHI",
@@ -138,6 +145,27 @@
     "status": "Out",
     "short": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
     "relevant": false
+  },
+  "4066648": {
+    "name": "Rui Hachimura",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports.",
+    "relevant": null
+  },
+  "3936099": {
+    "name": "Derrick Jones Jr.",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.",
+    "relevant": null
+  },
+  "2991139": {
+    "name": "Kris Dunn",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.",
+    "relevant": null
   },
   "4592427": {
     "name": "Spencer Jones",
@@ -216,6 +244,13 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
+  "2991235": {
+    "name": "Steven Adams",
+    "team": "HOU",
+    "status": "Day-To-Day",
+    "short": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
+    "relevant": null
+  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
@@ -243,6 +278,20 @@
     "status": "Out",
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
+  },
+  "4431690": {
+    "name": "Zeke Nnaji",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "The Nuggets are trading Nnaji to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+    "relevant": null
+  },
+  "3064290": {
+    "name": "Aaron Gordon",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+    "relevant": null
   },
   "5108024": {
     "name": "Yanic Konan Niederhauser",
