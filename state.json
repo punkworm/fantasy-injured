@@ -706,6 +706,13 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "6450": {
+    "name": "Kawhi Leonard",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
+    "relevant": true
+  },
   "4411057": {
     "name": "Kevin McCullar Jr.",
     "team": "TOR",
@@ -733,13 +740,6 @@
     "status": "Out",
     "short": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
-  },
-  "6450": {
-    "name": "Kawhi Leonard",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
-    "relevant": true
   },
   "4431684": {
     "name": "Trayce Jackson-Davis",
