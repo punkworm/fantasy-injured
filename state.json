@@ -377,19 +377,19 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4432848": {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
+    "relevant": true
+  },
   "5164559": {
     "name": "Nate Ament",
     "team": "MIL",
     "status": "Day-To-Day",
     "short": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
     "relevant": false
-  },
-  "4432848": {
-    "name": "Jaime Jaquez Jr.",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
-    "relevant": true
   },
   "3134907": {
     "name": "Kyle Kuzma",
@@ -649,6 +649,13 @@
     "status": "Out",
     "short": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
     "relevant": null
+  },
+  "4594327": {
+    "name": "Keegan Murray",
+    "team": "SAC",
+    "status": "Out",
+    "short": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
+    "relevant": true
   },
   "3907387": {
     "name": "Ben Simmons",
