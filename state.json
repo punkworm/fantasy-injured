@@ -90,6 +90,20 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5105806": {
+    "name": "Jett Howard",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Howard (calf) is available for Saturday's game against the Spurs.",
+    "relevant": false
+  },
+  "5106040": {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+    "relevant": false
+  },
   "6442": {
     "name": "Kyrie Irving",
     "team": "DAL",
@@ -103,20 +117,6 @@
     "status": "Out",
     "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
     "relevant": true
-  },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
-    "relevant": false
-  },
-  "5105806": {
-    "name": "Jett Howard",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Howard (calf) is available for Saturday's game against the Spurs.",
-    "relevant": false
   },
   "5279129": {
     "name": "Sergio de Larrea",
@@ -149,7 +149,7 @@
   "4395702": {
     "name": "Isaiah Joe",
     "team": "DET",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
     "relevant": null
   },
