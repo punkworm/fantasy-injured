@@ -573,13 +573,6 @@
     "short": "Walker (illness) is out Thursday against Dallas.",
     "relevant": false
   },
-  "3917376": {
-    "name": "Jaylen Brown",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-    "relevant": true
-  },
   "3912848": {
     "name": "Dean Wade",
     "team": "PHI",
@@ -594,18 +587,18 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
-  "3913174": {
-    "name": "Luke Kennard",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Kennard (back) won't play in Friday's game against the Bucks.",
-    "relevant": false
-  },
   "5041953": {
     "name": "Koa Peat",
     "team": "PHX",
     "status": "Out",
     "short": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
+    "relevant": false
+  },
+  "3913174": {
+    "name": "Luke Kennard",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Kennard (back) won't play in Friday's game against the Bucks.",
     "relevant": false
   },
   "4278585": {
@@ -669,13 +662,6 @@
     "team": "SAC",
     "status": "Out",
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
-    "relevant": null
-  },
-  "3064560": {
-    "name": "Luke Kornet",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
     "relevant": null
   },
   "5101845": {
