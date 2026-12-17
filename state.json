@@ -209,19 +209,26 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
+  "6589": {
+    "name": "Draymond Green",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Green (shoulder) is available for Wednesday's game in Indiana.",
+    "relevant": null
+  },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors.",
+    "relevant": true
+  },
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
     "status": "Day-To-Day",
     "short": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
     "relevant": false
-  },
-  "3975": {
-    "name": "Stephen Curry",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.",
-    "relevant": true
   },
   "4432171": {
     "name": "Moses Moody",
