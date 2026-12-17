@@ -209,6 +209,13 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
+  "4396993": {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "Haliburton (calf) is available for Wednesday's game against the Warriors.",
+    "relevant": null
+  },
   "5157066": {
     "name": "Johnny Furphy",
     "team": "IND",
@@ -460,13 +467,6 @@
     "status": "Out",
     "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
-  },
-  "4277847": {
-    "name": "Wendell Carter Jr.",
-    "team": "ORL",
-    "status": "Day-To-Day",
-    "short": "Carter exited to the locker room in the second quarter of Wednesday's game against the Cavaliers due to an apparent left foot/ankle injury, Jason Beede of the Orlando Sentinel reports.",
-    "relevant": null
   },
   "5214637": {
     "name": "Noah Penda",
