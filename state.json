@@ -251,6 +251,13 @@
     "short": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
     "relevant": null
   },
+  "5157066": {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Out",
+    "short": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
+    "relevant": false
+  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
@@ -264,13 +271,6 @@
     "status": "Day-To-Day",
     "short": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
     "relevant": null
-  },
-  "5157066": {
-    "name": "Johnny Furphy",
-    "team": "IND",
-    "status": "Out",
-    "short": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
-    "relevant": false
   },
   "4592829": {
     "name": "Quenton Jackson",
