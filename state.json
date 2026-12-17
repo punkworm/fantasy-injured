@@ -405,19 +405,26 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
-  "4592492": {
-    "name": "Bones Hyland",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-    "relevant": true
-  },
   "4432847": {
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
     "status": "Out",
-    "short": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
+    "short": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
     "relevant": false
+  },
+  "4433247": {
+    "name": "Jonathan Kuminga",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
+    "relevant": null
+  },
+  "4592492": {
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
+    "relevant": true
   },
   "5279133": {
     "name": "Joan Beringer",
@@ -670,13 +677,6 @@
     "status": "Day-To-Day",
     "short": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
     "relevant": false
-  },
-  "6440": {
-    "name": "Tobias Harris",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-    "relevant": true
   },
   "5101845": {
     "name": "Jayden Quaintance",
