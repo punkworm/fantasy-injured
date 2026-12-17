@@ -713,6 +713,13 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "5093267": {
+    "name": "Collin Murray-Boyles",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
+    "relevant": false
+  },
   "4431893": {
     "name": "Jamison Battle",
     "team": "TOR",
@@ -740,13 +747,6 @@
     "status": "Day-To-Day",
     "short": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
     "relevant": null
-  },
-  "5093267": {
-    "name": "Collin Murray-Boyles",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.",
-    "relevant": false
   },
   "4431684": {
     "name": "Trayce Jackson-Davis",
