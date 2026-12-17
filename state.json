@@ -254,9 +254,9 @@
   "5113969": {
     "name": "Cameron Carr",
     "team": "LAL",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota.",
-    "relevant": null
+    "relevant": false
   },
   "4683774": {
     "name": "Bronny James",
