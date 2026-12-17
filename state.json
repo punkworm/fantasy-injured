@@ -706,6 +706,13 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4433134": {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Barnes (knee) is feeling better Thursday, Josh Lewenberg of TSN.ca reports.",
+    "relevant": null
+  },
   "6450": {
     "name": "Kawhi Leonard",
     "team": "TOR",
@@ -726,13 +733,6 @@
     "status": "Day-To-Day",
     "short": "Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.",
     "relevant": false
-  },
-  "4433134": {
-    "name": "Scottie Barnes",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.",
-    "relevant": null
   },
   "5093267": {
     "name": "Collin Murray-Boyles",
