@@ -321,18 +321,18 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "3134907": {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
+    "relevant": false
+  },
   "5164559": {
     "name": "Nate Ament",
     "team": "MIL",
     "status": "Out",
     "short": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
-    "relevant": false
-  },
-  "3134907": {
-    "name": "Kyle Kuzma",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets.",
     "relevant": false
   },
   "5214640": {
@@ -443,8 +443,8 @@
   "4222252": {
     "name": "Isaiah Hartenstein",
     "team": "OKC",
-    "status": "Day-To-Day",
-    "short": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
+    "status": "Out",
+    "short": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
     "relevant": true
   },
   "4593803": {
