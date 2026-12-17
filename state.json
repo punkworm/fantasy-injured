@@ -34,25 +34,25 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "4066354": {
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "status": "Out",
+    "short": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
+    "relevant": true
+  },
+  "4593841": {
+    "name": "Baylor Scheierman",
+    "team": "BOS",
+    "status": "Day-To-Day",
+    "short": "Scheierman racked up 14 points (4-8 FG, 2-5 3Pt, 4-4 FT), seven rebounds, two assists and one steal across 30 minutes during Wednesday's 119-114 victory over the Wizards.",
+    "relevant": null
+  },
   "3078576": {
     "name": "Derrick White",
     "team": "BOS",
     "status": "Day-To-Day",
     "short": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
-    "relevant": true
-  },
-  "4251": {
-    "name": "Paul George",
-    "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
-    "relevant": true
-  },
-  "4066354": {
-    "name": "Payton Pritchard",
-    "team": "BOS",
-    "status": "Out",
-    "short": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
     "relevant": true
   },
   "3150844": {
@@ -68,6 +68,13 @@
     "status": "Out",
     "short": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
     "relevant": false
+  },
+  "4395651": {
+    "name": "Coby White",
+    "team": "CHA",
+    "status": "Out",
+    "short": "White finished Wednesday's 109-86 win over the Clippers with 21 points (8-13 FG, 3-5 3Pt, 2-2 FT), five rebounds and two assists in 28 minutes.",
+    "relevant": null
   },
   "5061575": {
     "name": "Kon Knueppel",
@@ -293,18 +300,18 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "3064290": {
+    "name": "Aaron Gordon",
+    "team": "LAC",
+    "status": "Out",
+    "short": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
+    "relevant": true
+  },
   "4431690": {
     "name": "Zeke Nnaji",
     "team": "LAC",
     "status": "Day-To-Day",
     "short": "The Nuggets are trading Nnaji to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
-    "relevant": null
-  },
-  "3064290": {
-    "name": "Aaron Gordon",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
     "relevant": null
   },
   "5108024": {
