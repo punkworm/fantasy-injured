@@ -328,33 +328,33 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "5214640": {
+    "name": "Kasparas Jakucionis",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "short": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+    "relevant": false
+  },
+  "5164559": {
+    "name": "Nate Ament",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "short": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+    "relevant": false
+  },
+  "4432848": {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "short": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
+    "relevant": true
+  },
   "3134907": {
     "name": "Kyle Kuzma",
     "team": "MIL",
     "status": "Out",
     "short": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
     "relevant": false
-  },
-  "5164559": {
-    "name": "Nate Ament",
-    "team": "MIL",
-    "status": "Out",
-    "short": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
-    "relevant": false
-  },
-  "5214640": {
-    "name": "Kasparas Jakucionis",
-    "team": "MIL",
-    "status": "Out",
-    "short": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
-    "relevant": false
-  },
-  "4432848": {
-    "name": "Jaime Jaquez Jr.",
-    "team": "MIL",
-    "status": "Out",
-    "short": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
-    "relevant": true
   },
   "3133628": {
     "name": "Myles Turner",
@@ -440,19 +440,19 @@
     "short": "McBride (groin) won't play Wednesday in New Orleans.",
     "relevant": false
   },
+  "4222252": {
+    "name": "Isaiah Hartenstein",
+    "team": "OKC",
+    "status": "Day-To-Day",
+    "short": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
+    "relevant": true
+  },
   "2991350": {
     "name": "Alex Caruso",
     "team": "OKC",
     "status": "Day-To-Day",
     "short": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
     "relevant": null
-  },
-  "4222252": {
-    "name": "Isaiah Hartenstein",
-    "team": "OKC",
-    "status": "Out",
-    "short": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
-    "relevant": true
   },
   "4593803": {
     "name": "Jalen Williams",
