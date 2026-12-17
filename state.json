@@ -97,26 +97,26 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5106040": {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+    "relevant": false
+  },
+  "5105806": {
+    "name": "Jett Howard",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+    "relevant": false
+  },
   "6442": {
     "name": "Kyrie Irving",
     "team": "DAL",
     "status": "Out",
     "short": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
     "relevant": true
-  },
-  "5105806": {
-    "name": "Jett Howard",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Howard (calf) is available for Saturday's game against the Spurs.",
-    "relevant": false
-  },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
-    "relevant": false
   },
   "4278078": {
     "name": "P.J. Washington",
