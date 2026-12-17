@@ -34,6 +34,13 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "4066354": {
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "status": "Out",
+    "short": "Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports.",
+    "relevant": true
+  },
   "4251": {
     "name": "Paul George",
     "team": "BOS",
@@ -269,7 +276,7 @@
     "name": "Quinten Post",
     "team": "MEM",
     "status": "Out",
-    "short": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
+    "short": "Post (left ankle sprain) is questionable for Wednesday's game against the Heat.",
     "relevant": false
   },
   "5231919": {
