@@ -573,13 +573,6 @@
     "short": "Walker (illness) is out Thursday against Dallas.",
     "relevant": false
   },
-  "3912848": {
-    "name": "Dean Wade",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-    "relevant": false
-  },
   "4871141": {
     "name": "Ariel Hukporti",
     "team": "PHI",
@@ -587,18 +580,18 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
-  "5041953": {
-    "name": "Koa Peat",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
-    "relevant": false
-  },
   "3913174": {
     "name": "Luke Kennard",
     "team": "PHX",
     "status": "Out",
     "short": "Kennard (back) won't play in Friday's game against the Bucks.",
+    "relevant": false
+  },
+  "5041953": {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
     "relevant": false
   },
   "4278585": {
