@@ -268,9 +268,9 @@
   "4593016": {
     "name": "Quinten Post",
     "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Post (left ankle sprain) is questionable for Wednesday's game against the Heat.",
-    "relevant": null
+    "status": "Out",
+    "short": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
+    "relevant": false
   },
   "5231919": {
     "name": "Karim Lopez",
