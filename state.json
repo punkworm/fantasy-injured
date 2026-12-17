@@ -447,11 +447,25 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
+  "4683634": {
+    "name": "Bennedict Mathurin",
+    "team": "NO",
+    "status": "Out",
+    "short": "Mathurin (foot) has been ruled out for Friday's game against the Kings.",
+    "relevant": false
+  },
+  "4997538": {
+    "name": "Karlo Matkovic",
+    "team": "NO",
+    "status": "Out",
+    "short": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings.",
+    "relevant": false
+  },
   "4576086": {
     "name": "Bryce McGowens",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "McGowens recorded 13 points (4-6 FG, 2-3 3Pt, 3-4 FT), two rebounds, three assists and three steals in 23 minutes during Sunday's 122-110 win over the Kings.",
+    "short": "McGowens (illness) is questionable for Friday's game against the Kings.",
     "relevant": null
   },
   "5170947": {
@@ -460,20 +474,6 @@
     "status": "Day-To-Day",
     "short": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
     "relevant": null
-  },
-  "4997538": {
-    "name": "Karlo Matkovic",
-    "team": "NO",
-    "status": "Out",
-    "short": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
-    "relevant": false
-  },
-  "4683634": {
-    "name": "Bennedict Mathurin",
-    "team": "NO",
-    "status": "Out",
-    "short": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
-    "relevant": false
   },
   "5289900": {
     "name": "Mohamed Diawara",
