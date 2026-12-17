@@ -209,13 +209,6 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
-  "4871144": {
-    "name": "Alperen Sengun",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
-    "relevant": true
-  },
   "5157066": {
     "name": "Johnny Furphy",
     "team": "IND",
@@ -256,6 +249,13 @@
     "team": "LAC",
     "status": "Out",
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+    "relevant": null
+  },
+  "5113969": {
+    "name": "Cameron Carr",
+    "team": "LAL",
+    "status": "Day-To-Day",
+    "short": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota.",
     "relevant": null
   },
   "4683774": {
