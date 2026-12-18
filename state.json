@@ -377,19 +377,19 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4278053": {
+    "name": "Davion Mitchell",
+    "team": "MIA",
+    "status": "Out",
+    "short": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
+    "relevant": true
+  },
   "3059319": {
     "name": "Andrew Wiggins",
     "team": "MIA",
     "status": "Out",
     "short": "Wiggins (personal) is out for Friday's game against the Clippers.",
     "relevant": true
-  },
-  "4278053": {
-    "name": "Davion Mitchell",
-    "team": "MIA",
-    "status": "Day-To-Day",
-    "short": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
-    "relevant": null
   },
   "5164559": {
     "name": "Nate Ament",
@@ -549,7 +549,7 @@
     "name": "Wendell Carter Jr.",
     "team": "ORL",
     "status": "Out",
-    "short": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
+    "short": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
     "relevant": true
   },
   "5214637": {
