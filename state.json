@@ -2,7 +2,7 @@
   "4397183": {
     "name": "Aaron Wiggins",
     "team": "ATL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
     "relevant": true
   },
@@ -153,24 +153,24 @@
     "short": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
     "relevant": false
   },
-  "3936099": {
-    "name": "Derrick Jones Jr.",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-    "relevant": false
-  },
   "4066648": {
     "name": "Rui Hachimura",
     "team": "DEN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
     "relevant": true
+  },
+  "3936099": {
+    "name": "Derrick Jones Jr.",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+    "relevant": false
   },
   "2991139": {
     "name": "Kris Dunn",
     "team": "DEN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
     "relevant": false
   },
@@ -265,19 +265,19 @@
     "short": "Adams (back) is questionable for Friday's game against Memphis.",
     "relevant": null
   },
+  "4396993": {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+    "relevant": true
+  },
   "5157066": {
     "name": "Johnny Furphy",
     "team": "IND",
     "status": "Out",
     "short": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
     "relevant": false
-  },
-  "4396993": {
-    "name": "Tyrese Haliburton",
-    "team": "IND",
-    "status": "Out",
-    "short": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-    "relevant": true
   },
   "4592829": {
     "name": "Quenton Jackson",
