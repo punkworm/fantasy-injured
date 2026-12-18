@@ -240,9 +240,9 @@
   "2991235": {
     "name": "Steven Adams",
     "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Adams (back) is questionable for Friday's game against Memphis.",
-    "relevant": null
+    "status": "Out",
+    "short": "Adams (back) has been ruled out for Friday's game at Memphis.",
+    "relevant": false
   },
   "4396993": {
     "name": "Tyrese Haliburton",
