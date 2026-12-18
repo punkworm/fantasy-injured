@@ -107,9 +107,23 @@
   "5106040": {
     "name": "Tobi Lawal",
     "team": "DAL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
     "relevant": false
+  },
+  "5105806": {
+    "name": "Jett Howard",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+    "relevant": false
+  },
+  "6442": {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
+    "relevant": true
   },
   "5279129": {
     "name": "Sergio de Larrea",
@@ -117,20 +131,6 @@
     "status": "Out",
     "short": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
     "relevant": false
-  },
-  "5105806": {
-    "name": "Jett Howard",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-    "relevant": false
-  },
-  "6442": {
-    "name": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
-    "relevant": true
   },
   "4278078": {
     "name": "P.J. Washington",
