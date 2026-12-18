@@ -461,6 +461,13 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
+  "4576086": {
+    "name": "Bryce McGowens",
+    "team": "NO",
+    "status": "Out",
+    "short": "McGowens (illness) is out for Friday's game against the Kings.",
+    "relevant": false
+  },
   "4683634": {
     "name": "Bennedict Mathurin",
     "team": "NO",
@@ -474,13 +481,6 @@
     "status": "Out",
     "short": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings.",
     "relevant": false
-  },
-  "4576086": {
-    "name": "Bryce McGowens",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "McGowens (illness) is questionable for Friday's game against the Kings.",
-    "relevant": null
   },
   "5170947": {
     "name": "AJ Johnson",
