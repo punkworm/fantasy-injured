@@ -104,6 +104,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5105806": {
+    "name": "Jett Howard",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
+    "relevant": false
+  },
   "5279129": {
     "name": "Sergio de Larrea",
     "team": "DAL",
@@ -124,13 +131,6 @@
     "status": "Out",
     "short": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
     "relevant": true
-  },
-  "5105806": {
-    "name": "Jett Howard",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-    "relevant": false
   },
   "4278078": {
     "name": "P.J. Washington",
