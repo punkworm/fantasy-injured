@@ -59,7 +59,7 @@
     "name": "Egor Demin",
     "team": "BKN",
     "status": "Out",
-    "short": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
+    "short": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
     "relevant": true
   },
   "5279130": {
@@ -293,19 +293,19 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "3064290": {
+    "name": "Aaron Gordon",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
+    "relevant": true
+  },
   "4431690": {
     "name": "Zeke Nnaji",
     "team": "LAC",
     "status": "Out",
     "short": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
     "relevant": false
-  },
-  "3064290": {
-    "name": "Aaron Gordon",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
-    "relevant": true
   },
   "6580": {
     "name": "Bradley Beal",
