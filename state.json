@@ -44,16 +44,9 @@
   "4593841": {
     "name": "Baylor Scheierman",
     "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "Scheierman (rest) is listed as questionable for Friday's game against the Jazz.",
-    "relevant": null
-  },
-  "4066354": {
-    "name": "Payton Pritchard",
-    "team": "BOS",
     "status": "Out",
-    "short": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
-    "relevant": true
+    "short": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
+    "relevant": false
   },
   "5175643": {
     "name": "Egor Demin",
@@ -222,13 +215,6 @@
     "status": "Out",
     "short": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
     "relevant": null
-  },
-  "3975": {
-    "name": "Stephen Curry",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors.",
-    "relevant": true
   },
   "4432171": {
     "name": "Moses Moody",
@@ -605,7 +591,7 @@
     "name": "Luke Kennard",
     "team": "PHX",
     "status": "Out",
-    "short": "Kennard (back) won't play in Friday's game against the Bucks.",
+    "short": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
     "relevant": false
   },
   "5041953": {
