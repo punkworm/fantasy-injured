@@ -384,6 +384,20 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "3059319": {
+    "name": "Andrew Wiggins",
+    "team": "MIA",
+    "status": "Out",
+    "short": "Wiggins (personal) is out for Friday's game against the Clippers.",
+    "relevant": true
+  },
+  "4278053": {
+    "name": "Davion Mitchell",
+    "team": "MIA",
+    "status": "Day-To-Day",
+    "short": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+    "relevant": null
+  },
   "4395725": {
     "name": "Tyler Herro",
     "team": "MIL",
@@ -423,22 +437,8 @@
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
     "status": "Out",
-    "short": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
+    "short": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
     "relevant": false
-  },
-  "4433247": {
-    "name": "Jonathan Kuminga",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
-    "relevant": null
-  },
-  "4592492": {
-    "name": "Bones Hyland",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-    "relevant": true
   },
   "5279133": {
     "name": "Joan Beringer",
