@@ -59,7 +59,7 @@
     "name": "Egor Demin",
     "team": "BKN",
     "status": "Out",
-    "short": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
+    "short": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
     "relevant": true
   },
   "5279130": {
@@ -108,15 +108,8 @@
     "name": "Kyrie Irving",
     "team": "DAL",
     "status": "Out",
-    "short": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
+    "short": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
     "relevant": true
-  },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
-    "relevant": false
   },
   "5105806": {
     "name": "Jett Howard",
@@ -759,7 +752,7 @@
     "name": "Anthony Davis",
     "team": "WSH",
     "status": "Day-To-Day",
-    "short": "Davis contributed 31 points (12-26 FG, 1-3 3Pt, 6-7 FT), 19 rebounds, three assists, one block and one steal across 38 minutes during Wednesday's 119-114 loss to the Celtics.",
+    "short": "Davis is questionable for Friday's game against the Knicks due to back spasms.",
     "relevant": null
   },
   "4997537": {
