@@ -58,9 +58,9 @@
   "5175643": {
     "name": "Egor Demin",
     "team": "BKN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
-    "relevant": null
+    "relevant": true
   },
   "5279130": {
     "name": "Nolan Traore",
