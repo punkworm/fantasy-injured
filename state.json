@@ -139,6 +139,13 @@
     "short": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
     "relevant": false
   },
+  "4066648": {
+    "name": "Rui Hachimura",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
+    "relevant": true
+  },
   "4698719": {
     "name": "Trevon Brazile",
     "team": "DEN",
@@ -159,13 +166,6 @@
     "status": "Day-To-Day",
     "short": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
     "relevant": false
-  },
-  "4066648": {
-    "name": "Rui Hachimura",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-    "relevant": true
   },
   "4592427": {
     "name": "Spencer Jones",
@@ -310,7 +310,7 @@
   "4593016": {
     "name": "Quinten Post",
     "team": "MEM",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Post (ankle) is doubtful for Friday's game against Houston.",
     "relevant": false
   },
