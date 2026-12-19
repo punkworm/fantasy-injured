@@ -139,6 +139,20 @@
     "short": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
     "relevant": false
   },
+  "4698719": {
+    "name": "Trevon Brazile",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+    "relevant": null
+  },
+  "2991139": {
+    "name": "Kris Dunn",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
+    "relevant": false
+  },
   "3936099": {
     "name": "Derrick Jones Jr.",
     "team": "DEN",
@@ -152,13 +166,6 @@
     "status": "Day-To-Day",
     "short": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
     "relevant": true
-  },
-  "2991139": {
-    "name": "Kris Dunn",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-    "relevant": false
   },
   "4592427": {
     "name": "Spencer Jones",
