@@ -296,9 +296,9 @@
   "4432170": {
     "name": "Isaiah Jackson",
     "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Jackson exited to the locker room in the first quarter of Friday's game against the Heat due to an apparent head injury, NBA writer Justin Russo reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
+    "relevant": false
   },
   "3064290": {
     "name": "Aaron Gordon",
