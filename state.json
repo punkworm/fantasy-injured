@@ -202,18 +202,32 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
+  "4997536": {
+    "name": "Gui Santos",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Santos amassed 12 points (5-9 FG, 0-2 3Pt, 2-3 FT), four rebounds and two assists across 27 minutes during Friday's 115-112 loss to the Raptors.",
+    "relevant": null
+  },
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
     "status": "Day-To-Day",
-    "short": "Melton (knee) has been ruled out for Friday's game at Toronto.",
+    "short": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
     "relevant": false
   },
   "6589": {
     "name": "Draymond Green",
     "team": "GS",
     "status": "Day-To-Day",
-    "short": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+    "short": "Green (abdomen) is questionable to face the Bucks on Sunday.",
+    "relevant": null
+  },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
     "relevant": null
   },
   "4432171": {
