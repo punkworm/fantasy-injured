@@ -356,19 +356,26 @@
     "short": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
     "relevant": true
   },
-  "4593016": {
-    "name": "Quinten Post",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Post (ankle) has been ruled out for Friday's game against Houston.",
-    "relevant": false
-  },
   "5231919": {
     "name": "Karim Lopez",
     "team": "MEM",
     "status": "Out",
-    "short": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.",
+    "short": "Lopez (hamstring) has been ruled out for Sunday's game against Phoenix.",
     "relevant": false
+  },
+  "4593016": {
+    "name": "Quinten Post",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
+    "relevant": false
+  },
+  "5041935": {
+    "name": "Cameron Boozer",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
+    "relevant": true
   },
   "4596528": {
     "name": "Lawson Lovering",
@@ -382,13 +389,6 @@
     "team": "MEM",
     "status": "Out",
     "short": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
-    "relevant": true
-  },
-  "5041935": {
-    "name": "Cameron Boozer",
-    "team": "MEM",
-    "status": "Out",
-    "short": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
     "relevant": true
   },
   "5105550": {
