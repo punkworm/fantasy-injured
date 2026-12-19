@@ -41,6 +41,13 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "4397424": {
+    "name": "Neemias Queta",
+    "team": "BOS",
+    "status": "Day-To-Day",
+    "short": "Queta logged 18 points (6-12 FG, 0-1 3Pt, 6-8 FT), 11 rebounds, six assists, four blocks and two steals in 28 minutes during Wednesday's 119-114 victory over the Wizards.",
+    "relevant": null
+  },
   "4593841": {
     "name": "Baylor Scheierman",
     "team": "BOS",
@@ -296,7 +303,7 @@
   "4432170": {
     "name": "Isaiah Jackson",
     "team": "LAC",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
     "relevant": false
   },
@@ -711,6 +718,13 @@
     "team": "SAC",
     "status": "Out",
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+    "relevant": null
+  },
+  "5037871": {
+    "name": "Dylan Harper",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Harper finished Wednesday's 106-93 win over the Raptors with 17 points (8-18 FG, 1-4 3Pt), four rebounds, seven assists and one steal over 32 minutes.",
     "relevant": null
   },
   "5101845": {
