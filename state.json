@@ -139,6 +139,13 @@
     "short": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
     "relevant": false
   },
+  "3936099": {
+    "name": "Derrick Jones Jr.",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
+    "relevant": false
+  },
   "4066648": {
     "name": "Rui Hachimura",
     "team": "DEN",
@@ -158,13 +165,6 @@
     "team": "DEN",
     "status": "Day-To-Day",
     "short": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
-    "relevant": false
-  },
-  "3936099": {
-    "name": "Derrick Jones Jr.",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
     "relevant": false
   },
   "4592427": {
@@ -311,7 +311,7 @@
     "name": "Quinten Post",
     "team": "MEM",
     "status": "Out",
-    "short": "Post (ankle) is doubtful for Friday's game against Houston.",
+    "short": "Post (ankle) has been ruled out for Friday's game against Houston.",
     "relevant": false
   },
   "5231919": {
