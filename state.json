@@ -79,9 +79,9 @@
   "5242496": {
     "name": "Noa Essengue",
     "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Essengue (neck) is questionable to play Friday against the Spurs.",
-    "relevant": null
+    "status": "Out",
+    "short": "Essengue (neck) is out for Friday's game against the Spurs.",
+    "relevant": false
   },
   "5095151": {
     "name": "Caleb Wilson",
@@ -240,8 +240,8 @@
   "2991235": {
     "name": "Steven Adams",
     "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Adams (back) is questionable for Friday's game against Memphis.",
+    "status": "Out",
+    "short": "Adams (back) has been ruled out for Friday's game at Memphis.",
     "relevant": false
   },
   "4396993": {
