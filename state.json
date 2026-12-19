@@ -104,25 +104,25 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
-  "5105806": {
-    "name": "Jett Howard",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
-    "relevant": false
-  },
   "5279129": {
     "name": "Sergio de Larrea",
     "team": "DAL",
     "status": "Out",
-    "short": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls.",
+    "short": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls.",
     "relevant": false
   },
   "5148538": {
     "name": "Tarik Biberovic",
     "team": "DAL",
     "status": "Out",
-    "short": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
+    "short": "Biberovic (heel) has been ruled out for Saturday's game against Chicago.",
+    "relevant": false
+  },
+  "5105806": {
+    "name": "Jett Howard",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
     "relevant": false
   },
   "6442": {
