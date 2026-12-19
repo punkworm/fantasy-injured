@@ -86,7 +86,7 @@
   "5242496": {
     "name": "Noa Essengue",
     "team": "CHI",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Essengue (neck) is out for Friday's game against the Spurs.",
     "relevant": false
   },
@@ -734,25 +734,25 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "3134908": {
-    "name": "Jakob Poeltl",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Poeltl won't return to Friday's game against the Warriors due to an oblique injury, Eric Smith of Sportsnet 590 The Fan reports.",
-    "relevant": true
-  },
   "4431893": {
     "name": "Jamison Battle",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
   },
   "4433134": {
     "name": "Scottie Barnes",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Barnes (knee) is out for Friday's game against the Warriors.",
+    "relevant": true
+  },
+  "3134908": {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Poeltl won't return to Friday's game against the Warriors due to an oblique injury, Eric Smith of Sportsnet 590 The Fan reports.",
     "relevant": true
   },
   "6450": {
@@ -793,7 +793,7 @@
   "6583": {
     "name": "Anthony Davis",
     "team": "WSH",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Davis (back) has been ruled out for Friday's game against the Knicks.",
     "relevant": true
   },
