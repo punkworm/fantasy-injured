@@ -80,7 +80,7 @@
     "name": "Tre Jones",
     "team": "CHI",
     "status": "Day-To-Day",
-    "short": "Jones amassed 13 points (5-9 FG, 3-3 FT), three rebounds, four assists and one block in 18 minutes during Monday's 125-120 loss to the Heat.",
+    "short": "Jones exited to the locker room in the first quarter of Friday's game against the Spurs due to an apparent facial laceration, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": null
   },
   "5242496": {
@@ -619,7 +619,7 @@
     "name": "Dillon Brooks",
     "team": "PHX",
     "status": "Day-To-Day",
-    "short": "Brooks went back to the locker room with an apparent left leg injury during Friday's game versus the Bucks, Kellan Olson of ArizonaSports.com reports.",
+    "short": "Brooks totaled 28 points (9-21 FG, 2-8 3Pt, 8-8 FT), three rebounds, one assist and one steal in 33 minutes during Wednesday's 120-108 victory over the Pistons.",
     "relevant": null
   },
   "5041953": {
@@ -712,6 +712,13 @@
     "status": "Out",
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
+  },
+  "3134908": {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Poeltl totaled 24 points (11-16 FG, 2-5 FT), four rebounds, one assist, one steal and one block over 30 minutes in Wednesday's 106-93 loss to the Spurs.",
+    "relevant": true
   },
   "4431893": {
     "name": "Jamison Battle",
