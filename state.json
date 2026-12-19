@@ -83,19 +83,47 @@
     "short": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
     "relevant": true
   },
-  "4871145": {
-    "name": "Josh Giddey",
+  "2595516": {
+    "name": "Norman Powell",
     "team": "CHI",
     "status": "Day-To-Day",
-    "short": "Giddey accounted for 13 points (6-11 FG, 1-2 3Pt, 0-1 FT), 10 rebounds, 10 assists and two steals across 33 minutes in Friday's 111-107 win over the Spurs.",
+    "short": "Powell ended Friday's 111-107 win over the Spurs with 24 points (6-16 FG, 4-8 3Pt, 8-10 FT), one rebound, one assist and one steal across 31 minutes.",
+    "relevant": null
+  },
+  "4431687": {
+    "name": "Patrick Williams",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
+    "relevant": null
+  },
+  "4397189": {
+    "name": "Jalen Smith",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
+    "relevant": null
+  },
+  "4395626": {
+    "name": "Tre Jones",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Jones is questionable for Saturday's game against Dallas due to an illness.",
     "relevant": null
   },
   "5242496": {
     "name": "Noa Essengue",
     "team": "CHI",
     "status": "Day-To-Day",
-    "short": "Essengue (neck) is out for Friday's game against the Spurs.",
+    "short": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.",
     "relevant": false
+  },
+  "4871145": {
+    "name": "Josh Giddey",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
+    "relevant": null
   },
   "5095151": {
     "name": "Caleb Wilson",
