@@ -290,7 +290,7 @@
     "name": "Isaiah Jackson",
     "team": "LAC",
     "status": "Day-To-Day",
-    "short": "Jackson will start Friday's game against the Heat, Joey Linn of SI.com reports.",
+    "short": "Jackson exited to the locker room in the first quarter of Friday's game against the Heat due to an apparent head injury, NBA writer Justin Russo reports.",
     "relevant": null
   },
   "3064290": {
@@ -614,6 +614,13 @@
     "status": "Out",
     "short": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
     "relevant": false
+  },
+  "3155526": {
+    "name": "Dillon Brooks",
+    "team": "PHX",
+    "status": "Day-To-Day",
+    "short": "Brooks went back to the locker room with an apparent left leg injury during Friday's game versus the Bucks, Kellan Olson of ArizonaSports.com reports.",
+    "relevant": null
   },
   "5041953": {
     "name": "Koa Peat",
