@@ -678,13 +678,6 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
-  "5217746": {
-    "name": "Yang Hansen",
-    "team": "POR",
-    "status": "Out",
-    "short": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
-    "relevant": false
-  },
   "3995": {
     "name": "Jrue Holiday",
     "team": "POR",
@@ -748,6 +741,20 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4431893": {
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Battle (back) is questionable for Sunday's game versus the Rockets.",
+    "relevant": false
+  },
+  "3134908": {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets.",
+    "relevant": true
+  },
   "4432241": {
     "name": "Jamal Shead",
     "team": "TOR",
@@ -760,20 +767,6 @@
     "team": "TOR",
     "status": "Out",
     "short": "Barnes (knee) is out for Sunday's tilt with the Rockets.",
-    "relevant": true
-  },
-  "4431893": {
-    "name": "Jamison Battle",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
-    "relevant": false
-  },
-  "3134908": {
-    "name": "Jakob Poeltl",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Poeltl won't return to Friday's game against the Warriors due to an oblique injury, Eric Smith of Sportsnet 590 The Fan reports.",
     "relevant": true
   },
   "6450": {
