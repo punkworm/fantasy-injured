@@ -139,6 +139,20 @@
     "short": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
     "relevant": false
   },
+  "4698719": {
+    "name": "Trevon Brazile",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+    "relevant": null
+  },
+  "2991139": {
+    "name": "Kris Dunn",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "short": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
+    "relevant": false
+  },
   "3936099": {
     "name": "Derrick Jones Jr.",
     "team": "DEN",
@@ -152,13 +166,6 @@
     "status": "Day-To-Day",
     "short": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
     "relevant": true
-  },
-  "2991139": {
-    "name": "Kris Dunn",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-    "relevant": false
   },
   "4592427": {
     "name": "Spencer Jones",
@@ -241,7 +248,7 @@
     "name": "Tyrese Haliburton",
     "team": "IND",
     "status": "Out",
-    "short": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN.",
+    "short": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
     "relevant": true
   },
   "5157066": {
@@ -291,13 +298,6 @@
     "team": "LAC",
     "status": "Out",
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
-    "relevant": null
-  },
-  "3945274": {
-    "name": "Luka Doncic",
-    "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
     "relevant": null
   },
   "4683774": {
