@@ -3,7 +3,7 @@
     "name": "Aaron Wiggins",
     "team": "ATL",
     "status": "Out",
-    "short": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
+    "short": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
     "relevant": true
   },
   "4712863": {
@@ -409,14 +409,14 @@
     "name": "Andrew Wiggins",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Wiggins (personal) is out for Friday's game against the Clippers.",
+    "short": "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
     "relevant": true
   },
   "4278053": {
     "name": "Davion Mitchell",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
+    "short": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
     "relevant": true
   },
   "4395725": {
@@ -677,13 +677,6 @@
     "status": "Out",
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
-  },
-  "3995": {
-    "name": "Jrue Holiday",
-    "team": "POR",
-    "status": "Out",
-    "short": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
-    "relevant": true
   },
   "6606": {
     "name": "Damian Lillard",
