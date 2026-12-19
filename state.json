@@ -279,6 +279,20 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "4431690": {
+    "name": "Zeke Nnaji",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
+    "relevant": false
+  },
+  "3064290": {
+    "name": "Aaron Gordon",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
+    "relevant": true
+  },
   "3913176": {
     "name": "Brandon Ingram",
     "team": "LAC",
@@ -291,20 +305,6 @@
     "team": "LAC",
     "status": "Day-To-Day",
     "short": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
-    "relevant": false
-  },
-  "3064290": {
-    "name": "Aaron Gordon",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
-    "relevant": true
-  },
-  "4431690": {
-    "name": "Zeke Nnaji",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
     "relevant": false
   },
   "6580": {
@@ -384,18 +384,18 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "4278053": {
-    "name": "Davion Mitchell",
-    "team": "MIA",
-    "status": "Out",
-    "short": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
-    "relevant": true
-  },
   "3059319": {
     "name": "Andrew Wiggins",
     "team": "MIA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Wiggins (personal) is out for Friday's game against the Clippers.",
+    "relevant": true
+  },
+  "4278053": {
+    "name": "Davion Mitchell",
+    "team": "MIA",
+    "status": "Day-To-Day",
+    "short": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
     "relevant": true
   },
   "4395725": {
