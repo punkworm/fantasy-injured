@@ -174,13 +174,6 @@
     "short": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
     "relevant": false
   },
-  "4592427": {
-    "name": "Spencer Jones",
-    "team": "DEN",
-    "status": "Out",
-    "short": "Jones (thumb) has been ruled out for Thursday's game against the Hawks.",
-    "relevant": false
-  },
   "4433621": {
     "name": "Jalen Duren",
     "team": "DET",
@@ -254,7 +247,7 @@
   "2991235": {
     "name": "Steven Adams",
     "team": "HOU",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Adams (back) has been ruled out for Friday's game at Memphis.",
     "relevant": false
   },
@@ -345,7 +338,7 @@
   "4593016": {
     "name": "Quinten Post",
     "team": "MEM",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Post (ankle) has been ruled out for Friday's game against Houston.",
     "relevant": false
   },
@@ -405,25 +398,25 @@
     "short": "Wiggins (personal) is out for Friday's game against the Clippers.",
     "relevant": true
   },
-  "2991043": {
-    "name": "Caris LeVert",
-    "team": "MIL",
-    "status": "Out",
-    "short": "LeVert (knee) won't play Friday against the Suns.",
-    "relevant": false
-  },
   "4395725": {
     "name": "Tyler Herro",
     "team": "MIL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Herro (foot) has been ruled out for Friday's game against the Suns.",
     "relevant": true
   },
   "5164559": {
     "name": "Nate Ament",
     "team": "MIL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Ament (back) is listed as out for Friday's game against the Suns.",
+    "relevant": false
+  },
+  "2991043": {
+    "name": "Caris LeVert",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "short": "LeVert (knee) won't play Friday against the Suns.",
     "relevant": false
   },
   "4432848": {
@@ -702,7 +695,7 @@
   "4594327": {
     "name": "Keegan Murray",
     "team": "SAC",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
     "relevant": true
   },
