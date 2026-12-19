@@ -86,7 +86,7 @@
   "5242496": {
     "name": "Noa Essengue",
     "team": "CHI",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Essengue (neck) is out for Friday's game against the Spurs.",
     "relevant": false
   },
@@ -405,25 +405,25 @@
     "short": "Wiggins (personal) is out for Friday's game against the Clippers.",
     "relevant": true
   },
+  "2991043": {
+    "name": "Caris LeVert",
+    "team": "MIL",
+    "status": "Out",
+    "short": "LeVert (knee) won't play Friday against the Suns.",
+    "relevant": false
+  },
   "4395725": {
     "name": "Tyler Herro",
     "team": "MIL",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Herro (foot) has been ruled out for Friday's game against the Suns.",
     "relevant": true
   },
   "5164559": {
     "name": "Nate Ament",
     "team": "MIL",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Ament (back) is listed as out for Friday's game against the Suns.",
-    "relevant": false
-  },
-  "2991043": {
-    "name": "Caris LeVert",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "LeVert (knee) won't play Friday against the Suns.",
     "relevant": false
   },
   "4432848": {
@@ -471,7 +471,7 @@
   "4576086": {
     "name": "Bryce McGowens",
     "team": "NO",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "McGowens (illness) is out for Friday's game against the Kings.",
     "relevant": false
   },
