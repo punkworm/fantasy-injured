@@ -62,18 +62,18 @@
     "short": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
     "relevant": true
   },
-  "4395626": {
-    "name": "Tre Jones",
+  "5242496": {
+    "name": "Noa Essengue",
     "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Jones (illness) has been upgraded to probable ahead of Saturday's matchup with the Mavericks.",
-    "relevant": null
+    "status": "Out",
+    "short": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+    "relevant": false
   },
-  "2595516": {
-    "name": "Norman Powell",
+  "4397189": {
+    "name": "Jalen Smith",
     "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
+    "status": "Out",
+    "short": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": null
   },
   "4431687": {
@@ -82,20 +82,6 @@
     "status": "Day-To-Day",
     "short": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
     "relevant": null
-  },
-  "4397189": {
-    "name": "Jalen Smith",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
-    "relevant": null
-  },
-  "5242496": {
-    "name": "Noa Essengue",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.",
-    "relevant": false
   },
   "4871145": {
     "name": "Josh Giddey",
