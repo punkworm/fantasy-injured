@@ -503,18 +503,18 @@
     "short": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
     "relevant": null
   },
-  "3914044": {
-    "name": "Landry Shamet",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Shamet won't play Friday against the Wizards due to a right calf injury.",
-    "relevant": false
-  },
   "5289900": {
     "name": "Mohamed Diawara",
     "team": "NY",
     "status": "Out",
     "short": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
+    "relevant": false
+  },
+  "3914044": {
+    "name": "Landry Shamet",
+    "team": "NY",
+    "status": "Out",
+    "short": "Shamet won't play Friday against the Wizards due to a right calf injury.",
     "relevant": false
   },
   "4431823": {
@@ -741,25 +741,25 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "3134908": {
-    "name": "Jakob Poeltl",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Poeltl won't return to Friday's game against the Warriors due to an oblique injury, Eric Smith of Sportsnet 590 The Fan reports.",
-    "relevant": true
-  },
   "4431893": {
     "name": "Jamison Battle",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
   },
   "4433134": {
     "name": "Scottie Barnes",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Barnes (knee) is out for Friday's game against the Warriors.",
+    "relevant": true
+  },
+  "3134908": {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Poeltl won't return to Friday's game against the Warriors due to an oblique injury, Eric Smith of Sportsnet 590 The Fan reports.",
     "relevant": true
   },
   "6450": {
