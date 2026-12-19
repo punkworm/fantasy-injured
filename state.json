@@ -748,19 +748,26 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4432241": {
+    "name": "Jamal Shead",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Shead is questionable to play Saturday against the Rockets due to an illness.",
+    "relevant": null
+  },
+  "4433134": {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Barnes (knee) is out for Sunday's tilt with the Rockets.",
+    "relevant": true
+  },
   "4431893": {
     "name": "Jamison Battle",
     "team": "TOR",
     "status": "Day-To-Day",
     "short": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
-  },
-  "4433134": {
-    "name": "Scottie Barnes",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Barnes (knee) is out for Friday's game against the Warriors.",
-    "relevant": true
   },
   "3134908": {
     "name": "Jakob Poeltl",
