@@ -783,11 +783,18 @@
     "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
     "relevant": false
   },
+  "5238230": {
+    "name": "Tre Johnson",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "Johnson is questionable for Sunday's game against the Nets with a right knee contusion.",
+    "relevant": null
+  },
   "6583": {
     "name": "Anthony Davis",
     "team": "WSH",
     "status": "Day-To-Day",
-    "short": "Davis (back) has been ruled out for Friday's game against the Knicks.",
+    "short": "Davis (back) is questionable for Sunday's game in Brooklyn.",
     "relevant": true
   },
   "4997537": {
