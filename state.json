@@ -265,33 +265,33 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
-  "3064290": {
-    "name": "Aaron Gordon",
+  "5108024": {
+    "name": "Yanic Konan Niederhauser",
     "team": "LAC",
     "status": "Out",
-    "short": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
-    "relevant": true
-  },
-  "4431690": {
-    "name": "Zeke Nnaji",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
-    "relevant": null
-  },
-  "3913176": {
-    "name": "Brandon Ingram",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Ingram won't return to Friday's game against the Heat after suffering a head contusion, Tomer Azarly of ClutchPoints.com reports.",
-    "relevant": null
+    "short": "Niederhauser totaled nine points (3-8 FG, 0-2 3Pt, 3-5 FT), seven rebounds and two blocks over 20 minutes during Friday's 117-106 loss to the Heat.",
+    "relevant": false
   },
   "4432170": {
     "name": "Isaiah Jackson",
     "team": "LAC",
     "status": "Day-To-Day",
-    "short": "Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
+    "short": "Jackson (head) is listed as questionable for Sunday's game against the Pacers.",
     "relevant": false
+  },
+  "3913176": {
+    "name": "Brandon Ingram",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Ingram (head) is questionable for Sunday's game against the Pacers.",
+    "relevant": null
+  },
+  "3064290": {
+    "name": "Aaron Gordon",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Gordon (reconditioning) is out for Sunday's game against the Pacers.",
+    "relevant": true
   },
   "6580": {
     "name": "Bradley Beal",
