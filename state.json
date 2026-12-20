@@ -720,32 +720,18 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "4431893": {
-    "name": "Jamison Battle",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Battle (back) is questionable for Sunday's game versus the Rockets.",
-    "relevant": null
-  },
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets.",
+    "status": "Out",
+    "short": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
     "relevant": true
-  },
-  "4432241": {
-    "name": "Jamal Shead",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Shead is questionable to play Saturday against the Rockets due to an illness.",
-    "relevant": null
   },
   "4433134": {
     "name": "Scottie Barnes",
     "team": "TOR",
     "status": "Out",
-    "short": "Barnes (knee) is out for Sunday's tilt with the Rockets.",
+    "short": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
     "relevant": true
   },
   "6450": {
@@ -786,16 +772,9 @@
   "5238230": {
     "name": "Tre Johnson",
     "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Johnson is questionable for Sunday's game against the Nets with a right knee contusion.",
-    "relevant": null
-  },
-  "6583": {
-    "name": "Anthony Davis",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Davis (back) is questionable for Sunday's game in Brooklyn.",
-    "relevant": true
+    "status": "Out",
+    "short": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
+    "relevant": false
   },
   "4997537": {
     "name": "Tristan Vukcevic",
