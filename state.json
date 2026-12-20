@@ -300,19 +300,19 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
-  "5060631": {
-    "name": "Adou Thiero",
-    "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.",
-    "relevant": null
-  },
   "3907498": {
     "name": "Matisse Thybulle",
     "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+    "relevant": false
+  },
+  "5060631": {
+    "name": "Adou Thiero",
+    "team": "LAL",
+    "status": "Out",
+    "short": "Thiero (face) is out for Saturday's game against the Nuggets.",
+    "relevant": false
   },
   "4683774": {
     "name": "Bronny James",
