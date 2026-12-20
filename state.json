@@ -139,6 +139,13 @@
     "short": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
     "relevant": null
   },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
+    "relevant": true
+  },
   "2596112": {
     "name": "Javonte Green",
     "team": "DET",
@@ -151,13 +158,6 @@
     "team": "DET",
     "status": "Out",
     "short": "Reed (ankle) is questionable to face the Celtics on Sunday.",
-    "relevant": true
-  },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Duren (hamstring) is questionable for Sunday's game in Boston.",
     "relevant": true
   },
   "4432166": {
