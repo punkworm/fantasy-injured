@@ -174,18 +174,18 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
+  "4997536": {
+    "name": "Gui Santos",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
+    "relevant": null
+  },
   "6589": {
     "name": "Draymond Green",
     "team": "GS",
     "status": "Out",
     "short": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
-    "relevant": null
-  },
-  "4997536": {
-    "name": "Gui Santos",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Santos (pelvic contusion) is listed as questionable for Sunday's game versus Milwaukee.",
     "relevant": null
   },
   "4066436": {
@@ -720,17 +720,17 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "4431893": {
-    "name": "Jamison Battle",
+  "4433134": {
+    "name": "Scottie Barnes",
     "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Battle (back) is questionable for Sunday's game versus the Rockets.",
-    "relevant": false
+    "status": "Out",
+    "short": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
+    "relevant": true
   },
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets.",
     "relevant": true
   },
@@ -740,13 +740,6 @@
     "status": "Day-To-Day",
     "short": "Shead is questionable to play Saturday against the Rockets due to an illness.",
     "relevant": null
-  },
-  "4433134": {
-    "name": "Scottie Barnes",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Barnes (knee) is out for Sunday's tilt with the Rockets.",
-    "relevant": true
   },
   "6450": {
     "name": "Kawhi Leonard",
