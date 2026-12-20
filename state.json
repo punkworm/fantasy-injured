@@ -62,19 +62,26 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
+  "4278067": {
+    "name": "Nic Claxton",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Claxton is probable for Monday's game against the Heat due to right groin soreness.",
+    "relevant": null
+  },
+  "4397189": {
+    "name": "Jalen Smith",
+    "team": "CHI",
+    "status": "Out",
+    "short": "Smith (calf) has been ruled out for Monday's game at Miami.",
+    "relevant": null
+  },
   "5242496": {
     "name": "Noa Essengue",
     "team": "CHI",
     "status": "Day-To-Day",
     "short": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": false
-  },
-  "4397189": {
-    "name": "Jalen Smith",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-    "relevant": null
   },
   "5095151": {
     "name": "Caleb Wilson",
@@ -395,7 +402,7 @@
     "name": "Andrew Wiggins",
     "team": "MIA",
     "status": "Out",
-    "short": "Wiggins (personal) is available for Sunday's game against the Kings.",
+    "short": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
     "relevant": true
   },
   "2991043": {
