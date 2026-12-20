@@ -62,6 +62,13 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
+  "5242496": {
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Essengue (pelvis) is listed as questionable for Monday's game against Miami.",
+    "relevant": false
+  },
   "4278067": {
     "name": "Nic Claxton",
     "team": "CHI",
@@ -75,13 +82,6 @@
     "status": "Out",
     "short": "Smith (calf) has been ruled out for Monday's game at Miami.",
     "relevant": null
-  },
-  "5242496": {
-    "name": "Noa Essengue",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-    "relevant": false
   },
   "5095151": {
     "name": "Caleb Wilson",
@@ -461,6 +461,13 @@
     "short": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
     "relevant": true
   },
+  "4431675": {
+    "name": "Trendon Watford",
+    "team": "NO",
+    "status": "Out",
+    "short": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",
+    "relevant": false
+  },
   "4683634": {
     "name": "Bennedict Mathurin",
     "team": "NO",
@@ -473,20 +480,6 @@
     "team": "NO",
     "status": "Out",
     "short": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.",
-    "relevant": false
-  },
-  "4576086": {
-    "name": "Bryce McGowens",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "McGowens (illness) is probable to face the Spurs on Sunday.",
-    "relevant": null
-  },
-  "4431675": {
-    "name": "Trendon Watford",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain.",
     "relevant": false
   },
   "5170947": {
