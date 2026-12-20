@@ -335,6 +335,13 @@
     "short": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
     "relevant": false
   },
+  "5041935": {
+    "name": "Cameron Boozer",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+    "relevant": true
+  },
   "5231919": {
     "name": "Karim Lopez",
     "team": "MEM",
@@ -348,13 +355,6 @@
     "status": "Out",
     "short": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
     "relevant": false
-  },
-  "5041935": {
-    "name": "Cameron Boozer",
-    "team": "MEM",
-    "status": "Out",
-    "short": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-    "relevant": true
   },
   "4596528": {
     "name": "Lawson Lovering",
