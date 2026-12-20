@@ -489,6 +489,13 @@
     "short": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
     "relevant": null
   },
+  "3934672": {
+    "name": "Jalen Brunson",
+    "team": "NY",
+    "status": "Out",
+    "short": "Brunson provided 28 points (10-22 FG, 2-7 3Pt, 6-10 FT), one rebound and four assists across 37 minutes during Friday's 108-105 loss to Washington.",
+    "relevant": true
+  },
   "3914044": {
     "name": "Landry Shamet",
     "team": "NY",
@@ -517,18 +524,18 @@
     "short": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
     "relevant": false
   },
+  "4432823": {
+    "name": "Jaylin Williams",
+    "team": "OKC",
+    "status": "Out",
+    "short": "Williams (back) is listed as questionable for Sunday's game against the Hawks.",
+    "relevant": false
+  },
   "2991350": {
     "name": "Alex Caruso",
     "team": "OKC",
     "status": "Out",
     "short": "Caruso (ankle) is out for Sunday's game in Atlanta.",
-    "relevant": null
-  },
-  "4432823": {
-    "name": "Jaylin Williams",
-    "team": "OKC",
-    "status": "Day-To-Day",
-    "short": "Williams (back) is listed as questionable for Sunday's game against the Hawks.",
     "relevant": null
   },
   "4900671": {
