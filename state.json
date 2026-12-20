@@ -265,26 +265,26 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
-  "4432170": {
-    "name": "Isaiah Jackson",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
-    "relevant": false
-  },
   "5108024": {
     "name": "Yanic Konan Niederhauser",
     "team": "LAC",
     "status": "Out",
-    "short": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers.",
+    "short": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",
     "relevant": false
   },
   "3913176": {
     "name": "Brandon Ingram",
     "team": "LAC",
     "status": "Day-To-Day",
-    "short": "Ingram (head) is questionable for Sunday's game against the Pacers.",
+    "short": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports.",
     "relevant": null
+  },
+  "4432170": {
+    "name": "Isaiah Jackson",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
+    "relevant": false
   },
   "3064290": {
     "name": "Aaron Gordon",
@@ -334,13 +334,6 @@
     "status": "Out",
     "short": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
     "relevant": false
-  },
-  "4595400": {
-    "name": "Olivier-Maxence Prosper",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Prosper (head) has been downgraded to questionable for Sunday's game against Phoenix.",
-    "relevant": null
   },
   "5041935": {
     "name": "Cameron Boozer",
