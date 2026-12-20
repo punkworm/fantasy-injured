@@ -629,26 +629,26 @@
     "short": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
     "relevant": false
   },
+  "5041953": {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Peat (ankle) has been ruled out for Sunday's game against the Grizzlies.",
+    "relevant": false
+  },
   "4278585": {
     "name": "Collin Gillespie",
     "team": "PHX",
     "status": "Out",
-    "short": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
+    "short": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis.",
     "relevant": true
   },
   "3155526": {
     "name": "Dillon Brooks",
     "team": "PHX",
     "status": "Day-To-Day",
-    "short": "Brooks (knee) has been ruled out for the remainder of Friday's game against Milwaukee, Duane Rankin of The Arizona Republic reports.",
+    "short": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
     "relevant": null
-  },
-  "5041953": {
-    "name": "Koa Peat",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
-    "relevant": false
   },
   "4701232": {
     "name": "Mark Williams",
@@ -691,6 +691,13 @@
     "status": "Out",
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
+  },
+  "6440": {
+    "name": "Tobias Harris",
+    "team": "SA",
+    "status": "Out",
+    "short": "Harris recorded 10 points (5-10 FG, 0-2 3Pt), 12 rebounds, one assist and two steals across 23 minutes during Friday's 111-107 loss to the Bulls.",
+    "relevant": true
   },
   "5101845": {
     "name": "Jayden Quaintance",
