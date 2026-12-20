@@ -226,9 +226,9 @@
   "4432639": {
     "name": "Jabari Smith Jr.",
     "team": "HOU",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",
-    "relevant": null
+    "relevant": true
   },
   "2991235": {
     "name": "Steven Adams",
