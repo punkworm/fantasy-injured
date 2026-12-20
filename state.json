@@ -489,32 +489,32 @@
     "short": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
     "relevant": null
   },
-  "3934672": {
-    "name": "Jalen Brunson",
+  "4431823": {
+    "name": "Miles McBride",
     "team": "NY",
     "status": "Out",
-    "short": "Brunson provided 28 points (10-22 FG, 2-7 3Pt, 6-10 FT), one rebound and four assists across 37 minutes during Friday's 108-105 loss to Washington.",
-    "relevant": true
+    "short": "McBride (groin) is listed as out for Monday's game versus Cleveland, Stefan Bondy of The New York Post reports.",
+    "relevant": false
   },
   "3914044": {
     "name": "Landry Shamet",
     "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Shamet won't play Friday against the Wizards due to a right calf injury.",
+    "status": "Out",
+    "short": "Shamet (calf) is out for Monday's game against the Cavaliers.",
     "relevant": false
+  },
+  "3934672": {
+    "name": "Jalen Brunson",
+    "team": "NY",
+    "status": "Out",
+    "short": "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports.",
+    "relevant": true
   },
   "5289900": {
     "name": "Mohamed Diawara",
     "team": "NY",
     "status": "Out",
     "short": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-    "relevant": false
-  },
-  "4431823": {
-    "name": "Miles McBride",
-    "team": "NY",
-    "status": "Out",
-    "short": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
     "relevant": false
   },
   "2528426": {
