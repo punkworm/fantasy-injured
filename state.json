@@ -97,6 +97,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "4683688": {
+    "name": "Dereck Lively II",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
+    "relevant": false
+  },
   "6442": {
     "name": "Kyrie Irving",
     "team": "DAL",
@@ -132,13 +139,6 @@
     "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
     "relevant": true
   },
-  "4683688": {
-    "name": "Dereck Lively II",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
-    "relevant": false
-  },
   "4698719": {
     "name": "Trevon Brazile",
     "team": "DEN",
@@ -149,7 +149,7 @@
   "4433621": {
     "name": "Jalen Duren",
     "team": "DET",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
     "relevant": true
   },
@@ -202,19 +202,19 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
+  "2991235": {
+    "name": "Steven Adams",
+    "team": "HOU",
+    "status": "Day-To-Day",
+    "short": "Adams (back) won't play Sunday in Toronto.",
+    "relevant": false
+  },
   "4432639": {
     "name": "Jabari Smith Jr.",
     "team": "HOU",
     "status": "Day-To-Day",
     "short": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
     "relevant": true
-  },
-  "2991235": {
-    "name": "Steven Adams",
-    "team": "HOU",
-    "status": "Out",
-    "short": "Adams (back) won't play Sunday in Toronto.",
-    "relevant": false
   },
   "5105854": {
     "name": "Braden Smith",
@@ -660,7 +660,7 @@
   "4594327": {
     "name": "Keegan Murray",
     "team": "SAC",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Murray (ankle) has been ruled out for Sunday's game against the Heat.",
     "relevant": true
   },
@@ -695,7 +695,7 @@
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
     "relevant": true
   },
