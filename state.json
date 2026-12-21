@@ -576,9 +576,9 @@
   "5099752": {
     "name": "Rayan Rupert",
     "team": "PHI",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte.",
-    "relevant": null
+    "relevant": false
   },
   "3059318": {
     "name": "Joel Embiid",
