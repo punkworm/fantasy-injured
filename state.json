@@ -251,10 +251,17 @@
     "short": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
     "relevant": true
   },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "McConnell (left hamstring injury management) will play Thursday against the Trail Blazers, per Tony East of Forbes.com.",
+    "relevant": null
+  },
   "5105854": {
     "name": "Braden Smith",
     "team": "IND",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
     "relevant": false
   },
