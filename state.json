@@ -48,6 +48,13 @@
     "short": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
     "relevant": true
   },
+  "4397688": {
+    "name": "Trey Murphy III",
+    "team": "BKN",
+    "status": "Out",
+    "short": "Murphy contributed 22 points (6-9 FG, 5-8 3Pt, 5-6 FT), two assists and two steals over 33 minutes during Sunday's 105-102 win over Washington.",
+    "relevant": true
+  },
   "5279130": {
     "name": "Nolan Traore",
     "team": "BKN",
@@ -353,7 +360,7 @@
     "name": "Andrew Wiggins",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
+    "short": "Wiggins (back) is listed as questionable for Monday's game against the Bulls.",
     "relevant": true
   },
   "2991043": {
@@ -671,19 +678,19 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "4395630": {
+    "name": "Devin Vassell",
+    "team": "SA",
+    "status": "Out",
+    "short": "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
+    "relevant": null
+  },
   "5104157": {
     "name": "Victor Wembanyama",
     "team": "SA",
     "status": "Out",
     "short": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
     "relevant": true
-  },
-  "4395630": {
-    "name": "Devin Vassell",
-    "team": "SA",
-    "status": "Out",
-    "short": "Vassell notched 21 points (8-15 FG, 3-7 3Pt, 2-2 FT), six rebounds, five assists and two steals in 31 minutes during Sunday's 109-96 win over the Pelicans.",
-    "relevant": null
   },
   "5101845": {
     "name": "Jayden Quaintance",
