@@ -97,19 +97,19 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "6442": {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+    "relevant": true
+  },
   "4683688": {
     "name": "Dereck Lively II",
     "team": "DAL",
     "status": "Out",
     "short": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
     "relevant": false
-  },
-  "6442": {
-    "name": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-    "relevant": true
   },
   "5279129": {
     "name": "Sergio de Larrea",
