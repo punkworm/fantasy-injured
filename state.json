@@ -510,19 +510,19 @@
     "short": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
     "relevant": false
   },
+  "2991350": {
+    "name": "Alex Caruso",
+    "team": "OKC",
+    "status": "Out",
+    "short": "Caruso (ankle) is out for Sunday's game in Atlanta.",
+    "relevant": false
+  },
   "4432823": {
     "name": "Jaylin Williams",
     "team": "OKC",
     "status": "Day-To-Day",
-    "short": "Williams (back) is out for Sunday's game against the Hawks.",
+    "short": "Williams (back) is listed as questionable for Tuesday's game against the Pistons.",
     "relevant": false
-  },
-  "2991350": {
-    "name": "Alex Caruso",
-    "team": "OKC",
-    "status": "Day-To-Day",
-    "short": "Caruso (ankle) is out for Sunday's game in Atlanta.",
-    "relevant": null
   },
   "4900671": {
     "name": "Ajay Mitchell",
@@ -614,13 +614,6 @@
     "status": "Out",
     "short": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
     "relevant": true
-  },
-  "4870562": {
-    "name": "Dominick Barlow",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Barlow (illness) is probable for Monday's game against the Hornets.",
-    "relevant": null
   },
   "4871141": {
     "name": "Ariel Hukporti",
