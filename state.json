@@ -328,6 +328,20 @@
     "short": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "relevant": false
   },
+  "5231919": {
+    "name": "Karim Lopez",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
+    "relevant": false
+  },
+  "4593016": {
+    "name": "Quinten Post",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Post (ankle) has been ruled out for Monday's game against New Orleans.",
+    "relevant": false
+  },
   "4432810": {
     "name": "Isaiah Stewart",
     "team": "MEM",
@@ -341,20 +355,6 @@
     "status": "Out",
     "short": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
     "relevant": true
-  },
-  "5231919": {
-    "name": "Karim Lopez",
-    "team": "MEM",
-    "status": "Out",
-    "short": "Lopez (hamstring) has been ruled out for Sunday's game against Phoenix.",
-    "relevant": false
-  },
-  "4593016": {
-    "name": "Quinten Post",
-    "team": "MEM",
-    "status": "Out",
-    "short": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
-    "relevant": false
   },
   "4596528": {
     "name": "Lawson Lovering",
