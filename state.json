@@ -223,6 +223,13 @@
     "short": "Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
     "relevant": null
   },
+  "5157066": {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Out",
+    "short": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
+    "relevant": false
+  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
