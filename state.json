@@ -219,9 +219,9 @@
   "5105854": {
     "name": "Braden Smith",
     "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
-    "relevant": null
+    "status": "Out",
+    "short": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+    "relevant": false
   },
   "4396993": {
     "name": "Tyrese Haliburton",
