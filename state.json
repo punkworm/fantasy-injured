@@ -142,8 +142,8 @@
   "4698719": {
     "name": "Trevon Brazile",
     "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
+    "status": "Out",
+    "short": "Brazile (thumb) is out for Monday's game against the Clippers.",
     "relevant": false
   },
   "4433621": {
@@ -293,32 +293,18 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
-  "5060631": {
-    "name": "Adou Thiero",
-    "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Thiero (face) is out for Saturday's game against the Nuggets.",
-    "relevant": false
-  },
   "3907498": {
     "name": "Matisse Thybulle",
     "team": "LAL",
     "status": "Day-To-Day",
-    "short": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+    "short": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "relevant": false
   },
-  "3945274": {
-    "name": "Luka Doncic",
+  "5060631": {
+    "name": "Adou Thiero",
     "team": "LAL",
     "status": "Day-To-Day",
-    "short": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-    "relevant": true
-  },
-  "4683774": {
-    "name": "Bronny James",
-    "team": "LAL",
-    "status": "Out",
-    "short": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
+    "short": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "relevant": false
   },
   "5041935": {
