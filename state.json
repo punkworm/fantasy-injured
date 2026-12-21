@@ -223,13 +223,6 @@
     "short": "Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
     "relevant": null
   },
-  "5157066": {
-    "name": "Johnny Furphy",
-    "team": "IND",
-    "status": "Out",
-    "short": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
-    "relevant": false
-  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
@@ -627,6 +620,13 @@
     "team": "PHX",
     "status": "Out",
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+    "relevant": null
+  },
+  "3995": {
+    "name": "Jrue Holiday",
+    "team": "POR",
+    "status": "Day-To-Day",
+    "short": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
     "relevant": null
   },
   "6606": {
