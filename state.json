@@ -153,20 +153,6 @@
     "short": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
     "relevant": true
   },
-  "2596112": {
-    "name": "Javonte Green",
-    "team": "DET",
-    "status": "Out",
-    "short": "Green (adductor) is questionable for Sunday's game against the Celtics.",
-    "relevant": false
-  },
-  "4278562": {
-    "name": "Paul Reed",
-    "team": "DET",
-    "status": "Out",
-    "short": "Reed (ankle) is questionable to face the Celtics on Sunday.",
-    "relevant": true
-  },
   "4432166": {
     "name": "Cade Cunningham",
     "team": "DET",
@@ -408,9 +394,9 @@
   "4395725": {
     "name": "Tyler Herro",
     "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Herro (back) is listed as questionable for Sunday's game versus the Warriors.",
-    "relevant": null
+    "status": "Out",
+    "short": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+    "relevant": true
   },
   "2991043": {
     "name": "Caris LeVert",
