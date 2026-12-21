@@ -251,18 +251,25 @@
     "short": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
     "relevant": true
   },
+  "5157066": {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
+    "relevant": null
+  },
   "2530530": {
     "name": "T.J. McConnell",
     "team": "IND",
     "status": "Day-To-Day",
-    "short": "McConnell (left hamstring injury management) will play Thursday against the Trail Blazers, per Tony East of Forbes.com.",
+    "short": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
     "relevant": null
   },
   "5105854": {
     "name": "Braden Smith",
     "team": "IND",
     "status": "Out",
-    "short": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+    "short": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
     "relevant": false
   },
   "4396993": {
