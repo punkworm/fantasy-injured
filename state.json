@@ -90,20 +90,6 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
-  "5242496": {
-    "name": "Noa Essengue",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Essengue (pelvis) is listed as questionable for Monday's game against Miami.",
-    "relevant": false
-  },
-  "4278067": {
-    "name": "Nic Claxton",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Claxton is probable for Monday's game against the Heat due to right groin soreness.",
-    "relevant": null
-  },
   "4397189": {
     "name": "Jalen Smith",
     "team": "CHI",
@@ -489,6 +475,13 @@
     "short": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.",
     "relevant": false
   },
+  "3934672": {
+    "name": "Jalen Brunson",
+    "team": "NY",
+    "status": "Out",
+    "short": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday.",
+    "relevant": true
+  },
   "4431823": {
     "name": "Miles McBride",
     "team": "NY",
@@ -502,13 +495,6 @@
     "status": "Out",
     "short": "Shamet (calf) is out for Monday's game against the Cavaliers.",
     "relevant": false
-  },
-  "3934672": {
-    "name": "Jalen Brunson",
-    "team": "NY",
-    "status": "Out",
-    "short": "Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports.",
-    "relevant": true
   },
   "5289900": {
     "name": "Mohamed Diawara",
