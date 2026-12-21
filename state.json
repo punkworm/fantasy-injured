@@ -328,6 +328,13 @@
     "short": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "relevant": false
   },
+  "5041935": {
+    "name": "Cameron Boozer",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Boozer (ankle) is listed as questionable for Monday's game against New Orleans.",
+    "relevant": true
+  },
   "5231919": {
     "name": "Karim Lopez",
     "team": "MEM",
@@ -348,13 +355,6 @@
     "status": "Day-To-Day",
     "short": "Stewart (knee) is questionable for Monday's game against the Pelicans.",
     "relevant": null
-  },
-  "5041935": {
-    "name": "Cameron Boozer",
-    "team": "MEM",
-    "status": "Out",
-    "short": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
-    "relevant": true
   },
   "4596528": {
     "name": "Lawson Lovering",
@@ -391,19 +391,19 @@
     "short": "Wiggins (back) is listed as questionable for Monday's game against the Bulls.",
     "relevant": true
   },
+  "4395725": {
+    "name": "Tyler Herro",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+    "relevant": true
+  },
   "2991043": {
     "name": "Caris LeVert",
     "team": "MIL",
     "status": "Day-To-Day",
     "short": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
     "relevant": false
-  },
-  "4395725": {
-    "name": "Tyler Herro",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Herro (back) is listed as out for Sunday's game against the Warriors.",
-    "relevant": true
   },
   "5164559": {
     "name": "Nate Ament",
