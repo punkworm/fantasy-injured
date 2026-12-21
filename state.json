@@ -142,9 +142,9 @@
   "4698719": {
     "name": "Trevon Brazile",
     "team": "DEN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-    "relevant": null
+    "relevant": false
   },
   "4433621": {
     "name": "Jalen Duren",
