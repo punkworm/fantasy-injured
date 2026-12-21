@@ -395,7 +395,7 @@
     "name": "Caris LeVert",
     "team": "MIL",
     "status": "Out",
-    "short": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+    "short": "LeVert (knee) has been ruled out for Monday's game against San Antonio due to left patellar tendinopathy.",
     "relevant": false
   },
   "3134907": {
@@ -643,26 +643,26 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
-  "3155526": {
-    "name": "Dillon Brooks",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
-    "relevant": null
-  },
   "5041953": {
     "name": "Koa Peat",
     "team": "PHX",
     "status": "Out",
-    "short": "Peat (ankle) has been ruled out for Sunday's game against the Grizzlies.",
+    "short": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema.",
     "relevant": false
   },
   "4278585": {
     "name": "Collin Gillespie",
     "team": "PHX",
     "status": "Out",
-    "short": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis.",
+    "short": "Gillespie (ankle) is listed as doubtful for Monday's game at Minnesota.",
     "relevant": true
+  },
+  "3155526": {
+    "name": "Dillon Brooks",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
+    "relevant": null
   },
   "4701232": {
     "name": "Mark Williams",
