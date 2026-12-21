@@ -755,11 +755,18 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4431684": {
+    "name": "Trayce Jackson-Davis",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
+    "relevant": false
+  },
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
     "status": "Day-To-Day",
-    "short": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
+    "short": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
     "relevant": true
   },
   "4433134": {
@@ -775,13 +782,6 @@
     "status": "Out",
     "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
     "relevant": true
-  },
-  "4431684": {
-    "name": "Trayce Jackson-Davis",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
-    "relevant": false
   },
   "5041955": {
     "name": "Darryn Peterson",
