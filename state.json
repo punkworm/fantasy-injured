@@ -107,9 +107,9 @@
   "4576087": {
     "name": "Peyton Watson",
     "team": "CLE",
-    "status": "Day-To-Day",
-    "short": "Watson is listed as questionable for Monday's game against the Knicks due to lower-back soreness.",
-    "relevant": null
+    "status": "Out",
+    "short": "Watson (back) has been ruled out for Monday's game against New York, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+    "relevant": true
   },
   "5106268": {
     "name": "Nae'Qwan Tomlin",
@@ -514,7 +514,7 @@
     "name": "Alex Caruso",
     "team": "OKC",
     "status": "Out",
-    "short": "Caruso (ankle) is out for Sunday's game in Atlanta.",
+    "short": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
     "relevant": false
   },
   "4432823": {
