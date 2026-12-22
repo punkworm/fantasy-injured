@@ -51,22 +51,22 @@
   "4432194": {
     "name": "Day'Ron Sharpe",
     "team": "BKN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
-    "relevant": true
-  },
-  "5101761": {
-    "name": "Mikel Brown Jr.",
-    "team": "BKN",
-    "status": "Out",
-    "short": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
     "relevant": true
   },
   "4397688": {
     "name": "Trey Murphy III",
     "team": "BKN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.",
+    "relevant": true
+  },
+  "5101761": {
+    "name": "Mikel Brown Jr.",
+    "team": "BKN",
+    "status": "Day-To-Day",
+    "short": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
     "relevant": true
   },
   "5279130": {
@@ -258,18 +258,18 @@
     "short": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
     "relevant": true
   },
-  "2530530": {
-    "name": "T.J. McConnell",
-    "team": "IND",
-    "status": "Out",
-    "short": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
-    "relevant": false
-  },
   "5105854": {
     "name": "Braden Smith",
     "team": "IND",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
+    "relevant": false
+  },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
     "relevant": false
   },
   "4396993": {
@@ -415,7 +415,7 @@
   "4592492": {
     "name": "Bones Hyland",
     "team": "MIN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
     "relevant": true
   },
@@ -583,7 +583,7 @@
   "5099752": {
     "name": "Rayan Rupert",
     "team": "PHI",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
     "relevant": false
   },
@@ -681,14 +681,14 @@
   "4395630": {
     "name": "Devin Vassell",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
     "relevant": null
   },
   "5104157": {
     "name": "Victor Wembanyama",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
     "relevant": true
   },
