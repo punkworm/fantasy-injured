@@ -321,6 +321,13 @@
     "short": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
     "relevant": false
   },
+  "5112087": {
+    "name": "Jaylen Wells",
+    "team": "MEM",
+    "status": "Day-To-Day",
+    "short": "Wells finished with eight points (3-5 FG, 2-3 3Pt), four rebounds and three assists across 20 minutes in Saturday's 136-103 win over Milwaukee.",
+    "relevant": null
+  },
   "5231919": {
     "name": "Karim Lopez",
     "team": "MEM",
@@ -615,19 +622,19 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
-  "4279888": {
-    "name": "Ja Morant",
-    "team": "POR",
-    "status": "Day-To-Day",
-    "short": "Morant is questionable to return to Monday's game in Brooklyn due to a nose contusion.",
-    "relevant": null
-  },
   "4066211": {
     "name": "Robert Williams III",
     "team": "POR",
     "status": "Day-To-Day",
-    "short": "Williams is questionable to return to Monday's game against the Nets due to a left knee injury.",
+    "short": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
     "relevant": null
+  },
+  "4279888": {
+    "name": "Ja Morant",
+    "team": "POR",
+    "status": "Out",
+    "short": "Morant (nose) won't return to Monday's game versus the Nets.",
+    "relevant": true
   },
   "6606": {
     "name": "Damian Lillard",
