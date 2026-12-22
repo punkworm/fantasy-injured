@@ -741,19 +741,19 @@
     "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
     "relevant": true
   },
+  "4432811": {
+    "name": "Josh Green",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+    "relevant": false
+  },
   "5041955": {
     "name": "Darryn Peterson",
     "team": "UTAH",
     "status": "Out",
     "short": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
     "relevant": true
-  },
-  "4432811": {
-    "name": "Josh Green",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
-    "relevant": false
   },
   "5144126": {
     "name": "Will Riley",
