@@ -52,21 +52,7 @@
     "name": "Day'Ron Sharpe",
     "team": "BKN",
     "status": "Day-To-Day",
-    "short": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
-    "relevant": true
-  },
-  "4397688": {
-    "name": "Trey Murphy III",
-    "team": "BKN",
-    "status": "Day-To-Day",
-    "short": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.",
-    "relevant": true
-  },
-  "5101761": {
-    "name": "Mikel Brown Jr.",
-    "team": "BKN",
-    "status": "Day-To-Day",
-    "short": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
+    "short": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
     "relevant": true
   },
   "5279130": {
@@ -500,7 +486,7 @@
     "name": "Landry Shamet",
     "team": "NY",
     "status": "Out",
-    "short": "Shamet (calf) is out for Monday's game against the Cavaliers.",
+    "short": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
     "relevant": false
   },
   "3934672": {
@@ -626,14 +612,14 @@
     "name": "LeBron James",
     "team": "PHI",
     "status": "Out",
-    "short": "James amassed 21 points (8-16 FG, 5-10 3Pt), nine assists, five rebounds and one steal over 34 minutes during Monday's 107-96 loss to the Hornets.",
+    "short": "James (back) won't play in Wednesday's game against the Rockets.",
     "relevant": true
   },
   "5099752": {
     "name": "Rayan Rupert",
     "team": "PHI",
     "status": "Day-To-Day",
-    "short": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
+    "short": "Rupert (personal) is doubtful to play Wednesday against the Rockets.",
     "relevant": false
   },
   "3059318": {
