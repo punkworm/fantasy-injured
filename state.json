@@ -111,6 +111,34 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "4278594": {
+    "name": "Naji Marshall",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
+    "relevant": null
+  },
+  "5105806": {
+    "name": "Jett Howard",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
+    "relevant": false
+  },
+  "5279129": {
+    "name": "Sergio de Larrea",
+    "team": "DAL",
+    "status": "Out",
+    "short": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
+    "relevant": false
+  },
+  "5148538": {
+    "name": "Tarik Biberovic",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
+    "relevant": false
+  },
   "6442": {
     "name": "Kyrie Irving",
     "team": "DAL",
@@ -123,27 +151,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
-    "relevant": false
-  },
-  "5279129": {
-    "name": "Sergio de Larrea",
-    "team": "DAL",
-    "status": "Out",
-    "short": "De Larrea (knee) won't play Saturday versus the Bulls.",
-    "relevant": false
-  },
-  "5148538": {
-    "name": "Tarik Biberovic",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Biberovic (heel) has been ruled out for Saturday's game against Chicago.",
-    "relevant": false
-  },
-  "5105806": {
-    "name": "Jett Howard",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
     "relevant": false
   },
   "4278078": {
