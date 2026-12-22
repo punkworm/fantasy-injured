@@ -251,19 +251,12 @@
     "short": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
     "relevant": true
   },
-  "5157066": {
-    "name": "Johnny Furphy",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
-    "relevant": null
-  },
   "2530530": {
     "name": "T.J. McConnell",
     "team": "IND",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
-    "relevant": null
+    "relevant": false
   },
   "5105854": {
     "name": "Braden Smith",
@@ -626,7 +619,7 @@
     "name": "Ja Morant",
     "team": "POR",
     "status": "Day-To-Day",
-    "short": "Morant tallied 31 points (11-19 FG, 4-7 3Pt, 5-5 FT), three rebounds, seven assists and one steal in 39 minutes during Saturday's 119-108 overtime win over the Hornets.",
+    "short": "Morant is questionable to return to Monday's game in Brooklyn due to a nose contusion.",
     "relevant": null
   },
   "4066211": {
