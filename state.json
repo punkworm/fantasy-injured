@@ -55,13 +55,6 @@
     "short": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
     "relevant": true
   },
-  "5175643": {
-    "name": "Egor Demin",
-    "team": "BKN",
-    "status": "Day-To-Day",
-    "short": "Demin is listed as probable for Monday's game against Portland due to a right hip contusion.",
-    "relevant": null
-  },
   "5101761": {
     "name": "Mikel Brown Jr.",
     "team": "BKN",
@@ -615,19 +608,19 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
+  "4278585": {
+    "name": "Collin Gillespie",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Gillespie (ankle) has been ruled out for Monday's game against the Timberwolves.",
+    "relevant": true
+  },
   "5041953": {
     "name": "Koa Peat",
     "team": "PHX",
     "status": "Out",
     "short": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema.",
     "relevant": false
-  },
-  "4278585": {
-    "name": "Collin Gillespie",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Gillespie (ankle) is listed as doubtful for Monday's game at Minnesota.",
-    "relevant": true
   },
   "3155526": {
     "name": "Dillon Brooks",
