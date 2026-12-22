@@ -499,7 +499,7 @@
   "3914044": {
     "name": "Landry Shamet",
     "team": "NY",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Shamet (calf) is out for Monday's game against the Cavaliers.",
     "relevant": false
   },
@@ -507,7 +507,7 @@
     "name": "Jalen Brunson",
     "team": "NY",
     "status": "Day-To-Day",
-    "short": "Brunson received a cortisone shot to relieve the discomfort in his left wrist and is considered day-to-day, Stefan Bondy of The New York Post reports Monday.",
+    "short": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
     "relevant": true
   },
   "4431823": {
@@ -633,7 +633,7 @@
     "name": "Rayan Rupert",
     "team": "PHI",
     "status": "Day-To-Day",
-    "short": "Rupert (personal) is doubtful to play Wednesday against the Rockets.",
+    "short": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
     "relevant": false
   },
   "3059318": {
@@ -678,19 +678,19 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
-  "4279888": {
-    "name": "Ja Morant",
-    "team": "POR",
-    "status": "Day-To-Day",
-    "short": "Morant (nose) won't return to Monday's game versus the Nets.",
-    "relevant": true
-  },
   "4066211": {
     "name": "Robert Williams III",
     "team": "POR",
     "status": "Day-To-Day",
-    "short": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn.",
+    "short": "Williams (knee) is questionable for Wednesday's game in Boston.",
     "relevant": null
+  },
+  "4279888": {
+    "name": "Ja Morant",
+    "team": "POR",
+    "status": "Day-To-Day",
+    "short": "Morant (nose) is doubtful for Wednesday's game against the Celtics.",
+    "relevant": true
   },
   "6606": {
     "name": "Damian Lillard",
