@@ -741,19 +741,19 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "3134908": {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+    "relevant": true
+  },
   "4431684": {
     "name": "Trayce Jackson-Davis",
     "team": "TOR",
     "status": "Out",
     "short": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
     "relevant": false
-  },
-  "3134908": {
-    "name": "Jakob Poeltl",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-    "relevant": true
   },
   "4433134": {
     "name": "Scottie Barnes",
