@@ -118,6 +118,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5148538": {
+    "name": "Tarik Biberovic",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
+    "relevant": false
+  },
   "4278594": {
     "name": "Naji Marshall",
     "team": "DAL",
@@ -137,13 +144,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-    "relevant": false
-  },
-  "5148538": {
-    "name": "Tarik Biberovic",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
     "relevant": false
   },
   "6442": {
@@ -269,7 +269,7 @@
     "name": "Marcus Smart",
     "team": "HOU",
     "status": "Day-To-Day",
-    "short": "Smart contributed 22 points (7-10 FG, 4-7 3Pt, 4-4 FT) and three assists over 23 minutes during Friday's 131-104 victory over the Grizzlies.",
+    "short": "Smart (back) is questionable for Wednesday's game against the 76ers.",
     "relevant": null
   },
   "4433192": {
