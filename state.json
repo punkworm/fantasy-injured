@@ -205,9 +205,9 @@
   "3975": {
     "name": "Stephen Curry",
     "team": "GS",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
-    "relevant": null
+    "relevant": true
   },
   "3134903": {
     "name": "Gary Payton II",
