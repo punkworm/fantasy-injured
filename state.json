@@ -202,11 +202,32 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
+  "4397886": {
+    "name": "Charles Bassey",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Bassey ended Sunday's 116-101 victory over Milwaukee with 13 points (6-10 FG, 1-2 FT), 13 rebounds, three assists and one steal in 29 minutes.",
+    "relevant": null
+  },
+  "3213": {
+    "name": "Al Horford",
+    "team": "GS",
+    "status": "Out",
+    "short": "Horford (back) is out for Tuesday's game against the Mavericks.",
+    "relevant": false
+  },
+  "6589": {
+    "name": "Draymond Green",
+    "team": "GS",
+    "status": "Out",
+    "short": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+    "relevant": null
+  },
   "3975": {
     "name": "Stephen Curry",
     "team": "GS",
     "status": "Out",
-    "short": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
+    "short": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
     "relevant": true
   },
   "3134903": {
@@ -222,20 +243,6 @@
     "status": "Out",
     "short": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
     "relevant": false
-  },
-  "3213": {
-    "name": "Al Horford",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Horford (back) is questionable for Tuesday's game against the Mavericks.",
-    "relevant": null
-  },
-  "6589": {
-    "name": "Draymond Green",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-    "relevant": null
   },
   "4432171": {
     "name": "Moses Moody",
