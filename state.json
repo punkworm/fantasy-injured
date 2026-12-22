@@ -83,19 +83,19 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
-  "4397189": {
-    "name": "Jalen Smith",
-    "team": "CHI",
-    "status": "Out",
-    "short": "Smith (calf) has been ruled out for Monday's game at Miami.",
-    "relevant": null
-  },
   "5095151": {
     "name": "Caleb Wilson",
     "team": "CHI",
     "status": "Out",
-    "short": "Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.",
+    "short": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat.",
     "relevant": true
+  },
+  "4397189": {
+    "name": "Jalen Smith",
+    "team": "CHI",
+    "status": "Out",
+    "short": "Smith (left calf strain) is out for Wednesday's game against the Heat.",
+    "relevant": null
   },
   "4576087": {
     "name": "Peyton Watson",
