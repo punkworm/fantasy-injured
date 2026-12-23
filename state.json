@@ -181,25 +181,18 @@
     "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
     "relevant": false
   },
-  "3213": {
-    "name": "Al Horford",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Horford (back) is out for Tuesday's game against the Mavericks.",
-    "relevant": false
-  },
-  "3975": {
-    "name": "Stephen Curry",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
-    "relevant": true
-  },
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
     "status": "Out",
     "short": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+    "relevant": false
+  },
+  "3213": {
+    "name": "Al Horford",
+    "team": "GS",
+    "status": "Out",
+    "short": "Horford (back) is out for Tuesday's game against the Mavericks.",
     "relevant": false
   },
   "6589": {
@@ -208,6 +201,13 @@
     "status": "Out",
     "short": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
     "relevant": null
+  },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Out",
+    "short": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+    "relevant": true
   },
   "4432171": {
     "name": "Moses Moody",
@@ -758,7 +758,7 @@
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
     "relevant": true
   },
