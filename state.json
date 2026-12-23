@@ -104,19 +104,19 @@
     "short": "Smith (left calf strain) is out for Wednesday's game against the Heat.",
     "relevant": null
   },
+  "4683747": {
+    "name": "Jaylon Tyson",
+    "team": "CLE",
+    "status": "Out",
+    "short": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
+    "relevant": false
+  },
   "4576087": {
     "name": "Peyton Watson",
     "team": "CLE",
     "status": "Day-To-Day",
     "short": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
     "relevant": true
-  },
-  "4683747": {
-    "name": "Jaylon Tyson",
-    "team": "CLE",
-    "status": "Day-To-Day",
-    "short": "Tyson (ankle management) is questionable for Wednesday's game against the Wizards.",
-    "relevant": null
   },
   "5106268": {
     "name": "Nae'Qwan Tomlin",
@@ -437,7 +437,7 @@
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
     "status": "Out",
-    "short": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks.",
+    "short": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
     "relevant": false
   },
   "4592492": {
@@ -566,6 +566,13 @@
     "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
   },
+  "5239561": {
+    "name": "Jase Richardson",
+    "team": "ORL",
+    "status": "Out",
+    "short": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
+    "relevant": false
+  },
   "4566434": {
     "name": "Franz Wagner",
     "team": "ORL",
@@ -634,6 +641,13 @@
     "team": "PHI",
     "status": "Out",
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+    "relevant": null
+  },
+  "4066383": {
+    "name": "Miles Bridges",
+    "team": "PHX",
+    "status": "Day-To-Day",
+    "short": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
     "relevant": null
   },
   "3155526": {
