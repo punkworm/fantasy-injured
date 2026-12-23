@@ -286,11 +286,18 @@
     "short": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
     "relevant": true
   },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
+    "relevant": false
+  },
   "5157066": {
     "name": "Johnny Furphy",
     "team": "IND",
     "status": "Day-To-Day",
-    "short": "Furphy is available for Monday's game against the Lakers.",
+    "short": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns.",
     "relevant": null
   },
   "5105854": {
@@ -306,13 +313,6 @@
     "status": "Day-To-Day",
     "short": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
     "relevant": null
-  },
-  "2530530": {
-    "name": "T.J. McConnell",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "McConnell (hamstring) is out for Monday's meeting with the Lakers.",
-    "relevant": false
   },
   "4396993": {
     "name": "Tyrese Haliburton",
@@ -667,23 +667,23 @@
   "3155526": {
     "name": "Dillon Brooks",
     "team": "PHX",
-    "status": "Day-To-Day",
-    "short": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
-    "relevant": null
-  },
-  "4278585": {
-    "name": "Collin Gillespie",
-    "team": "PHX",
     "status": "Out",
-    "short": "Gillespie (ankle) has been ruled out for Monday's game against the Timberwolves.",
-    "relevant": true
+    "short": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers.",
+    "relevant": null
   },
   "5041953": {
     "name": "Koa Peat",
     "team": "PHX",
     "status": "Out",
-    "short": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema.",
+    "short": "Peat (ankle) has been ruled out for Wednesday's game against Pacers.",
     "relevant": false
+  },
+  "4278585": {
+    "name": "Collin Gillespie",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers.",
+    "relevant": true
   },
   "4701232": {
     "name": "Mark Williams",
