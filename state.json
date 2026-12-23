@@ -48,13 +48,6 @@
     "short": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
     "relevant": false
   },
-  "4397424": {
-    "name": "Neemias Queta",
-    "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site.",
-    "relevant": true
-  },
   "5279130": {
     "name": "Nolan Traore",
     "team": "BKN",
@@ -116,6 +109,13 @@
     "team": "CLE",
     "status": "Out",
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+    "relevant": false
+  },
+  "5106040": {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Lawal (ankle) is off the injury report for Saturday's game against the Bulls.",
     "relevant": false
   },
   "5148538": {
