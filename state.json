@@ -286,12 +286,26 @@
     "short": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
     "relevant": true
   },
+  "5157066": {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "Furphy is available for Monday's game against the Lakers.",
+    "relevant": null
+  },
   "5105854": {
     "name": "Braden Smith",
     "team": "IND",
     "status": "Day-To-Day",
-    "short": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
+    "short": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
     "relevant": false
+  },
+  "4017837": {
+    "name": "Ivica Zubac",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
+    "relevant": null
   },
   "2530530": {
     "name": "T.J. McConnell",
