@@ -517,13 +517,6 @@
     "short": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
     "relevant": false
   },
-  "3934672": {
-    "name": "Jalen Brunson",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
-    "relevant": true
-  },
   "5289900": {
     "name": "Mohamed Diawara",
     "team": "NY",
@@ -635,6 +628,13 @@
     "status": "Out",
     "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
     "relevant": false
+  },
+  "5099752": {
+    "name": "Rayan Rupert",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
+    "relevant": null
   },
   "1966": {
     "name": "LeBron James",
