@@ -244,20 +244,6 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
-  "2990992": {
-    "name": "Marcus Smart",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Smart (back) is questionable for Wednesday's game against the 76ers.",
-    "relevant": null
-  },
-  "4433192": {
-    "name": "Tari Eason",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.",
-    "relevant": null
-  },
   "4432639": {
     "name": "Jabari Smith Jr.",
     "team": "HOU",
@@ -821,9 +807,9 @@
   "6583": {
     "name": "Anthony Davis",
     "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
-    "relevant": null
+    "status": "Out",
+    "short": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+    "relevant": true
   },
   "4997537": {
     "name": "Tristan Vukcevic",
