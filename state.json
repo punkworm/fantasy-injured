@@ -170,7 +170,7 @@
   "4698719": {
     "name": "Trevon Brazile",
     "team": "DEN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Brazile (thumb) is out for Monday's game against the Clippers.",
     "relevant": false
   },
@@ -328,18 +328,18 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
-  "4396907": {
-    "name": "Darius Garland",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Garland (rest) has been ruled out for Monday's game against the Nuggets.",
-    "relevant": true
-  },
   "4432170": {
     "name": "Isaiah Jackson",
     "team": "LAC",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Jackson (illness) has been ruled out for Monday's game against Denver.",
+    "relevant": false
+  },
+  "5254165": {
+    "name": "Keaton Wagler",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
     "relevant": false
   },
   "6580": {
@@ -360,7 +360,7 @@
     "name": "Adou Thiero",
     "team": "LAL",
     "status": "Day-To-Day",
-    "short": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
+    "short": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
     "relevant": false
   },
   "5112087": {
