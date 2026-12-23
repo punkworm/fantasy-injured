@@ -41,18 +41,18 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "4702745": {
+    "name": "Amari Williams",
+    "team": "BOS",
+    "status": "Out",
+    "short": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
+    "relevant": false
+  },
   "4397424": {
     "name": "Neemias Queta",
     "team": "BOS",
     "status": "Day-To-Day",
     "short": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site.",
-    "relevant": true
-  },
-  "4432194": {
-    "name": "Day'Ron Sharpe",
-    "team": "BKN",
-    "status": "Day-To-Day",
-    "short": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
     "relevant": true
   },
   "5279130": {
@@ -76,19 +76,26 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
-  "5242496": {
-    "name": "Noa Essengue",
+  "4431687": {
+    "name": "Patrick Williams",
     "team": "CHI",
     "status": "Day-To-Day",
-    "short": "Essengue (hip) is questionable for Wednesday's game against Miami.",
+    "short": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
     "relevant": null
   },
   "5095151": {
     "name": "Caleb Wilson",
     "team": "CHI",
     "status": "Out",
-    "short": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat.",
+    "short": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
     "relevant": true
+  },
+  "5242496": {
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
+    "relevant": null
   },
   "4397189": {
     "name": "Jalen Smith",
