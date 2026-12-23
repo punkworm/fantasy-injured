@@ -79,9 +79,16 @@
   "4431687": {
     "name": "Patrick Williams",
     "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami.",
-    "relevant": null
+    "status": "Out",
+    "short": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+    "relevant": false
+  },
+  "5242496": {
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "status": "Out",
+    "short": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+    "relevant": false
   },
   "5095151": {
     "name": "Caleb Wilson",
@@ -89,13 +96,6 @@
     "status": "Out",
     "short": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
     "relevant": true
-  },
-  "5242496": {
-    "name": "Noa Essengue",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat.",
-    "relevant": null
   },
   "4397189": {
     "name": "Jalen Smith",
@@ -670,13 +670,6 @@
     "status": "Out",
     "short": "Morant (nose) is out for Wednesday's game against the Celtics.",
     "relevant": true
-  },
-  "4066211": {
-    "name": "Robert Williams III",
-    "team": "POR",
-    "status": "Day-To-Day",
-    "short": "Williams (knee) is questionable for Wednesday's game in Boston.",
-    "relevant": null
   },
   "6606": {
     "name": "Damian Lillard",
