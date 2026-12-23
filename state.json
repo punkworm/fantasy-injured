@@ -125,26 +125,26 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
-  "4278594": {
-    "name": "Naji Marshall",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
-    "relevant": null
-  },
   "5148538": {
     "name": "Tarik Biberovic",
     "team": "DAL",
     "status": "Out",
-    "short": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
+    "short": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
     "relevant": false
   },
   "5105806": {
     "name": "Jett Howard",
     "team": "DAL",
     "status": "Out",
-    "short": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
+    "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
+  },
+  "4278594": {
+    "name": "Naji Marshall",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+    "relevant": null
   },
   "6442": {
     "name": "Kyrie Irving",
@@ -737,16 +737,9 @@
   "4395650": {
     "name": "Leaky Black",
     "team": "SAC",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
-    "relevant": null
-  },
-  "3155942": {
-    "name": "Domantas Sabonis",
-    "team": "SAC",
-    "status": "Day-To-Day",
-    "short": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
-    "relevant": null
+    "relevant": false
   },
   "4594327": {
     "name": "Keegan Murray",
@@ -754,13 +747,6 @@
     "status": "Out",
     "short": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
     "relevant": true
-  },
-  "4279318": {
-    "name": "Daeqwon Plowden",
-    "team": "SAC",
-    "status": "Day-To-Day",
-    "short": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
-    "relevant": null
   },
   "3907387": {
     "name": "Ben Simmons",
