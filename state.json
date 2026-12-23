@@ -332,7 +332,7 @@
     "name": "Isaiah Jackson",
     "team": "LAC",
     "status": "Out",
-    "short": "Jackson (illness) has been ruled out for Monday's game against Denver.",
+    "short": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
     "relevant": false
   },
   "5254165": {
@@ -720,12 +720,33 @@
     "short": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
     "relevant": null
   },
+  "4395650": {
+    "name": "Leaky Black",
+    "team": "SAC",
+    "status": "Day-To-Day",
+    "short": "Black won't start Wednesday's game against the Thunder.",
+    "relevant": null
+  },
+  "3155942": {
+    "name": "Domantas Sabonis",
+    "team": "SAC",
+    "status": "Day-To-Day",
+    "short": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
+    "relevant": null
+  },
   "4594327": {
     "name": "Keegan Murray",
     "team": "SAC",
     "status": "Out",
-    "short": "Murray (ankle) has been ruled out for Monday's game against the Magic.",
+    "short": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
     "relevant": true
+  },
+  "4279318": {
+    "name": "Daeqwon Plowden",
+    "team": "SAC",
+    "status": "Day-To-Day",
+    "short": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
+    "relevant": null
   },
   "3907387": {
     "name": "Ben Simmons",
