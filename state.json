@@ -384,19 +384,19 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4594268": {
+    "name": "Anthony Edwards",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+    "relevant": true
+  },
   "4432847": {
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
     "status": "Day-To-Day",
     "short": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
     "relevant": false
-  },
-  "4594268": {
-    "name": "Anthony Edwards",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
-    "relevant": true
   },
   "5279133": {
     "name": "Joan Beringer",
