@@ -430,14 +430,21 @@
     "name": "Miles McBride",
     "team": "NY",
     "status": "Out",
-    "short": "McBride (groin) won't play in Wednesday's game against the Jazz.",
+    "short": "McBride (groin) won't play in Friday's game against the Spurs.",
     "relevant": false
   },
   "3914044": {
     "name": "Landry Shamet",
     "team": "NY",
     "status": "Out",
-    "short": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
+    "short": "Shamet (calf) won't play Friday against the Spurs.",
+    "relevant": false
+  },
+  "2528426": {
+    "name": "Jordan Clarkson",
+    "team": "NY",
+    "status": "Out",
+    "short": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
     "relevant": false
   },
   "5289900": {
@@ -445,13 +452,6 @@
     "team": "NY",
     "status": "Out",
     "short": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-    "relevant": false
-  },
-  "2528426": {
-    "name": "Jordan Clarkson",
-    "team": "NY",
-    "status": "Out",
-    "short": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
     "relevant": false
   },
   "4432823": {
