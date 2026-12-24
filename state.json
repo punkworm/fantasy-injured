@@ -265,6 +265,13 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "4396907": {
+    "name": "Darius Garland",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Garland (rest) isn't listed on the injury report for Wednesday's game against the Warriors.",
+    "relevant": null
+  },
   "5254165": {
     "name": "Keaton Wagler",
     "team": "LAC",
@@ -390,13 +397,6 @@
     "status": "Out",
     "short": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
     "relevant": true
-  },
-  "3934673": {
-    "name": "Donte DiVincenzo",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-    "relevant": false
   },
   "5279133": {
     "name": "Joan Beringer",
