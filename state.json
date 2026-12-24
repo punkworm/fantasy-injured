@@ -384,19 +384,40 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4592492": {
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Hyland had 16 points (5-14 FG, 4-11 3Pt, 2-3 FT), three rebounds, one assist and two steals over 19 minutes during Wednesday's 104-96 victory over the Bucks.",
+    "relevant": true
+  },
+  "4433247": {
+    "name": "Jonathan Kuminga",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks.",
+    "relevant": null
+  },
+  "3934673": {
+    "name": "Donte DiVincenzo",
+    "team": "MIN",
+    "status": "Out",
+    "short": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report.",
+    "relevant": false
+  },
+  "4432847": {
+    "name": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
+    "relevant": false
+  },
   "4594268": {
     "name": "Anthony Edwards",
     "team": "MIN",
     "status": "Out",
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
-  },
-  "4432847": {
-    "name": "Terrence Shannon Jr.",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-    "relevant": false
   },
   "5279133": {
     "name": "Joan Beringer",
