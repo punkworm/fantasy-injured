@@ -125,6 +125,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "4278594": {
+    "name": "Naji Marshall",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+    "relevant": false
+  },
   "5106040": {
     "name": "Tobi Lawal",
     "team": "DAL",
@@ -145,13 +152,6 @@
     "status": "Out",
     "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
-  },
-  "4278594": {
-    "name": "Naji Marshall",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
-    "relevant": null
   },
   "6442": {
     "name": "Kyrie Irving",
