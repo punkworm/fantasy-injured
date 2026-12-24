@@ -41,13 +41,6 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
-  "3078576": {
-    "name": "Derrick White",
-    "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "White exited to the locker room in the second quarter of Wednesday's game against Portland, Bobby Krivitsky of Forbes.com reports.",
-    "relevant": null
-  },
   "4702745": {
     "name": "Amari Williams",
     "team": "BOS",
@@ -474,6 +467,13 @@
     "status": "Out",
     "short": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
     "relevant": false
+  },
+  "5241364": {
+    "name": "Bennett Stirtz",
+    "team": "OKC",
+    "status": "Day-To-Day",
+    "short": "Stirtz ended with 13 points (3-5 FG, 3-4 3Pt, 4-4 FT), two rebounds, five assists and one steal in 29 minutes during Sunday's 120-110 victory over the Hawks.",
+    "relevant": null
   },
   "4432823": {
     "name": "Jaylin Williams",
