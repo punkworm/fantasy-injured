@@ -608,6 +608,13 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
+  "4278585": {
+    "name": "Collin Gillespie",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",
+    "relevant": true
+  },
   "4066383": {
     "name": "Miles Bridges",
     "team": "PHX",
@@ -628,13 +635,6 @@
     "status": "Out",
     "short": "Peat (ankle) has been ruled out for Wednesday's game against Pacers.",
     "relevant": false
-  },
-  "4278585": {
-    "name": "Collin Gillespie",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers.",
-    "relevant": true
   },
   "4701232": {
     "name": "Mark Williams",
