@@ -741,19 +741,19 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4431893": {
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
+    "relevant": false
+  },
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
     "status": "Out",
-    "short": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site.",
+    "short": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.",
     "relevant": true
-  },
-  "4431893": {
-    "name": "Jamison Battle",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports.",
-    "relevant": null
   },
   "4431684": {
     "name": "Trayce Jackson-Davis",
