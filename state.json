@@ -244,40 +244,12 @@
     "short": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
     "relevant": true
   },
-  "3133603": {
-    "name": "Kelly Oubre Jr.",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
-    "relevant": null
-  },
-  "2530530": {
-    "name": "T.J. McConnell",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
-    "relevant": false
-  },
-  "5157066": {
-    "name": "Johnny Furphy",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns.",
-    "relevant": null
-  },
   "5105854": {
     "name": "Braden Smith",
     "team": "IND",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
     "relevant": false
-  },
-  "4017837": {
-    "name": "Ivica Zubac",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
-    "relevant": null
   },
   "4396993": {
     "name": "Tyrese Haliburton",
@@ -628,13 +600,6 @@
     "status": "Out",
     "short": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",
     "relevant": true
-  },
-  "4066383": {
-    "name": "Miles Bridges",
-    "team": "PHX",
-    "status": "Day-To-Day",
-    "short": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
-    "relevant": null
   },
   "4701232": {
     "name": "Mark Williams",
