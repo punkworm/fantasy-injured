@@ -615,6 +615,20 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
+  "3155526": {
+    "name": "Dillon Brooks",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
+    "relevant": null
+  },
+  "5041953": {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
+    "relevant": false
+  },
   "4278585": {
     "name": "Collin Gillespie",
     "team": "PHX",
@@ -628,20 +642,6 @@
     "status": "Day-To-Day",
     "short": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
     "relevant": null
-  },
-  "3155526": {
-    "name": "Dillon Brooks",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers.",
-    "relevant": null
-  },
-  "5041953": {
-    "name": "Koa Peat",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Peat (ankle) has been ruled out for Wednesday's game against Pacers.",
-    "relevant": false
   },
   "4701232": {
     "name": "Mark Williams",
