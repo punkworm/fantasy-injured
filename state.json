@@ -125,32 +125,25 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
-  "5148538": {
-    "name": "Tarik Biberovic",
+  "5106040": {
+    "name": "Tobi Lawal",
     "team": "DAL",
-    "status": "Out",
-    "short": "Biberovic (heel) is questionable for Saturday's game against Phoenix.",
+    "status": "Day-To-Day",
+    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
   "4278594": {
     "name": "Naji Marshall",
     "team": "DAL",
     "status": "Day-To-Day",
-    "short": "Marshall (shoulder) is questionable for Saturday's game against the Suns.",
+    "short": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
-  "6442": {
-    "name": "Kyrie Irving",
+  "5148538": {
+    "name": "Tarik Biberovic",
     "team": "DAL",
     "status": "Out",
-    "short": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
-    "relevant": true
-  },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+    "short": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
   "5105806": {
@@ -159,6 +152,13 @@
     "status": "Out",
     "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
+  },
+  "6442": {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
+    "relevant": true
   },
   "4683688": {
     "name": "Dereck Lively II",
@@ -467,13 +467,6 @@
     "status": "Out",
     "short": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
     "relevant": false
-  },
-  "4395628": {
-    "name": "Zion Williamson",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-    "relevant": true
   },
   "4431823": {
     "name": "Miles McBride",
