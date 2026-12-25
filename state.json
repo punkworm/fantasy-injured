@@ -293,6 +293,13 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "4432170": {
+    "name": "Isaiah Jackson",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+    "relevant": false
+  },
   "5254165": {
     "name": "Keaton Wagler",
     "team": "LAC",
@@ -306,13 +313,6 @@
     "status": "Day-To-Day",
     "short": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
     "relevant": null
-  },
-  "4432170": {
-    "name": "Isaiah Jackson",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-    "relevant": false
   },
   "6580": {
     "name": "Bradley Beal",
@@ -587,6 +587,13 @@
     "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
     "relevant": false
   },
+  "3059318": {
+    "name": "Joel Embiid",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+    "relevant": true
+  },
   "5105637": {
     "name": "Adem Bona",
     "team": "PHI",
@@ -599,13 +606,6 @@
     "team": "PHI",
     "status": "Day-To-Day",
     "short": "James (back) is probable for Friday's game against the Lakers.",
-    "relevant": true
-  },
-  "3059318": {
-    "name": "Joel Embiid",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
     "relevant": true
   },
   "4871141": {
