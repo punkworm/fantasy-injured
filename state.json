@@ -461,26 +461,26 @@
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
   },
-  "4395628": {
-    "name": "Zion Williamson",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-    "relevant": true
-  },
   "4997538": {
     "name": "Karlo Matkovic",
     "team": "NO",
     "status": "Out",
-    "short": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.",
+    "short": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
     "relevant": false
   },
   "4683634": {
     "name": "Bennedict Mathurin",
     "team": "NO",
     "status": "Out",
-    "short": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
+    "short": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
     "relevant": false
+  },
+  "4395628": {
+    "name": "Zion Williamson",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
+    "relevant": true
   },
   "4431823": {
     "name": "Miles McBride",
