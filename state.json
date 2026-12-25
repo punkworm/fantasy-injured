@@ -125,25 +125,32 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
-  "5106040": {
-    "name": "Tobi Lawal",
+  "5148538": {
+    "name": "Tarik Biberovic",
     "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+    "status": "Out",
+    "short": "Biberovic (heel) is questionable for Saturday's game against Phoenix.",
     "relevant": false
   },
   "4278594": {
     "name": "Naji Marshall",
     "team": "DAL",
     "status": "Day-To-Day",
-    "short": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+    "short": "Marshall (shoulder) is questionable for Saturday's game against the Suns.",
     "relevant": false
   },
-  "5148538": {
-    "name": "Tarik Biberovic",
+  "6442": {
+    "name": "Kyrie Irving",
     "team": "DAL",
     "status": "Out",
-    "short": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+    "short": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
+    "relevant": true
+  },
+  "5106040": {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
   "5105806": {
@@ -152,13 +159,6 @@
     "status": "Out",
     "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
-  },
-  "6442": {
-    "name": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
-    "relevant": true
   },
   "4683688": {
     "name": "Dereck Lively II",
