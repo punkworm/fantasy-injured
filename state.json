@@ -713,19 +713,19 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "3134908": {
+    "name": "Jakob Poeltl",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Poeltl (oblique) is questionable for Saturday's game against Orlando.",
+    "relevant": true
+  },
   "4431893": {
     "name": "Jamison Battle",
     "team": "TOR",
     "status": "Day-To-Day",
     "short": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
     "relevant": false
-  },
-  "3134908": {
-    "name": "Jakob Poeltl",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.",
-    "relevant": true
   },
   "4431684": {
     "name": "Trayce Jackson-Davis",
@@ -762,19 +762,19 @@
     "short": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
     "relevant": true
   },
-  "5174563": {
-    "name": "Kyshawn George",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "George compiled 26 points (11-18 FG, 3-6 3Pt, 1-4 FT), two rebounds, five assists and one steal across 35 minutes during Wednesday's 125-112 loss to the Cavaliers.",
-    "relevant": null
-  },
   "6583": {
     "name": "Anthony Davis",
     "team": "WSH",
     "status": "Day-To-Day",
-    "short": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+    "short": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
     "relevant": true
+  },
+  "5174563": {
+    "name": "Kyshawn George",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "George (groin) is questionable for Saturday's game against Portland.",
+    "relevant": null
   },
   "4997537": {
     "name": "Tristan Vukcevic",
