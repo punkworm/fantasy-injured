@@ -83,18 +83,25 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
-  "5242496": {
-    "name": "Noa Essengue",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
-    "relevant": false
-  },
   "4431687": {
     "name": "Patrick Williams",
     "team": "CHI",
     "status": "Day-To-Day",
-    "short": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+    "short": "Williams (hamstring) is listed as questionable for Saturday's game against Detroit.",
+    "relevant": false
+  },
+  "4397189": {
+    "name": "Jalen Smith",
+    "team": "CHI",
+    "status": "Out",
+    "short": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
+    "relevant": null
+  },
+  "5242496": {
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
     "relevant": false
   },
   "5095151": {
@@ -103,13 +110,6 @@
     "status": "Out",
     "short": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
     "relevant": true
-  },
-  "4397189": {
-    "name": "Jalen Smith",
-    "team": "CHI",
-    "status": "Out",
-    "short": "Smith (left calf strain) is out for Wednesday's game against the Heat.",
-    "relevant": null
   },
   "4683747": {
     "name": "Jaylon Tyson",
