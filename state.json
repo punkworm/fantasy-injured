@@ -412,6 +412,13 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4433247": {
+    "name": "Jonathan Kuminga",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+    "relevant": true
+  },
   "3934673": {
     "name": "Donte DiVincenzo",
     "team": "MIN",
@@ -439,13 +446,6 @@
     "status": "Out",
     "short": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
     "relevant": false
-  },
-  "4433247": {
-    "name": "Jonathan Kuminga",
-    "team": "MIN",
-    "status": "Day-To-Day",
-    "short": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
-    "relevant": null
   },
   "4594268": {
     "name": "Anthony Edwards",
