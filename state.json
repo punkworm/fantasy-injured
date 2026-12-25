@@ -293,19 +293,19 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "5254165": {
+    "name": "Keaton Wagler",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
+    "relevant": false
+  },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
     "status": "Day-To-Day",
     "short": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
     "relevant": null
-  },
-  "5254165": {
-    "name": "Keaton Wagler",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-    "relevant": false
   },
   "4432170": {
     "name": "Isaiah Jackson",
@@ -541,7 +541,7 @@
   "5239561": {
     "name": "Jase Richardson",
     "team": "ORL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
     "relevant": false
   },
