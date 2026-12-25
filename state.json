@@ -178,7 +178,7 @@
     "name": "Spencer Jones",
     "team": "DEN",
     "status": "Out",
-    "short": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers.",
+    "short": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
     "relevant": false
   },
   "4698719": {
@@ -331,9 +331,9 @@
   "3945274": {
     "name": "Luka Doncic",
     "team": "LAL",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-    "relevant": null
+    "relevant": true
   },
   "4593016": {
     "name": "Quinten Post",
@@ -594,11 +594,18 @@
     "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
     "relevant": false
   },
+  "5105637": {
+    "name": "Adem Bona",
+    "team": "PHI",
+    "status": "Day-To-Day",
+    "short": "Bona will start Monday's game against the Hornets, Kris Rhim of ESPN reports.",
+    "relevant": null
+  },
   "1966": {
     "name": "LeBron James",
     "team": "PHI",
     "status": "Day-To-Day",
-    "short": "James (back) won't play in Wednesday's game against the Rockets.",
+    "short": "James (back) is probable for Friday's game against the Lakers.",
     "relevant": true
   },
   "3059318": {
