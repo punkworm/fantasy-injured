@@ -83,18 +83,18 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
-  "4431687": {
-    "name": "Patrick Williams",
-    "team": "CHI",
-    "status": "Out",
-    "short": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
-    "relevant": false
-  },
   "5242496": {
     "name": "Noa Essengue",
     "team": "CHI",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+    "relevant": false
+  },
+  "4431687": {
+    "name": "Patrick Williams",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
     "relevant": false
   },
   "5095151": {
@@ -125,25 +125,25 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
-  "5148538": {
-    "name": "Tarik Biberovic",
+  "5106040": {
+    "name": "Tobi Lawal",
     "team": "DAL",
-    "status": "Out",
-    "short": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+    "status": "Day-To-Day",
+    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
   "4278594": {
     "name": "Naji Marshall",
     "team": "DAL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
-  "5106040": {
-    "name": "Tobi Lawal",
+  "5148538": {
+    "name": "Tarik Biberovic",
     "team": "DAL",
     "status": "Out",
-    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+    "short": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
   "5105806": {
@@ -293,19 +293,19 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
-  "5254165": {
-    "name": "Keaton Wagler",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-    "relevant": false
-  },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
     "status": "Day-To-Day",
     "short": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
     "relevant": null
+  },
+  "5254165": {
+    "name": "Keaton Wagler",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
+    "relevant": false
   },
   "4432170": {
     "name": "Isaiah Jackson",
