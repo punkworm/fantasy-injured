@@ -738,14 +738,7 @@
     "name": "Kyshawn George",
     "team": "WSH",
     "status": "Out",
-    "short": "George (groin) has been ruled out for Saturday's game against Portland.",
-    "relevant": true
-  },
-  "6583": {
-    "name": "Anthony Davis",
-    "team": "WSH",
-    "status": "Out",
-    "short": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
+    "short": "George (groin) is questionable for Saturday's game against Portland.",
     "relevant": true
   },
   "4278129": {
@@ -754,6 +747,13 @@
     "status": "Out",
     "short": "Ayton had eight points (4-5 FG), 11 rebounds and two blocks over 19 minutes during Friday's 108-105 win over the Knicks.",
     "relevant": false
+  },
+  "6583": {
+    "name": "Anthony Davis",
+    "team": "WSH",
+    "status": "Out",
+    "short": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
+    "relevant": true
   },
   "4997537": {
     "name": "Tristan Vukcevic",
