@@ -692,6 +692,20 @@
     "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
     "relevant": true
   },
+  "4432811": {
+    "name": "Josh Green",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Green (ankle) was cleared to return to practice Saturday.",
+    "relevant": false
+  },
+  "5041955": {
+    "name": "Darryn Peterson",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Peterson (adductor) will be re-evaluated in one week.",
+    "relevant": true
+  },
   "4066336": {
     "name": "Lauri Markkanen",
     "team": "UTAH",
@@ -705,20 +719,6 @@
     "status": "Day-To-Day",
     "short": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
     "relevant": null
-  },
-  "4432811": {
-    "name": "Josh Green",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
-    "relevant": false
-  },
-  "5041955": {
-    "name": "Darryn Peterson",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-    "relevant": true
   },
   "5174563": {
     "name": "Kyshawn George",
