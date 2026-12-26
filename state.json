@@ -125,18 +125,18 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5106040": {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix.",
+    "relevant": false
+  },
   "4278594": {
     "name": "Naji Marshall",
     "team": "DAL",
     "status": "Day-To-Day",
     "short": "Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix.",
-    "relevant": false
-  },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Lawal (ankle) is questionable for Saturday's game against the Suns.",
     "relevant": false
   },
   "5148538": {
@@ -438,13 +438,6 @@
     "team": "NO",
     "status": "Out",
     "short": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
-    "relevant": false
-  },
-  "4683634": {
-    "name": "Bennedict Mathurin",
-    "team": "NO",
-    "status": "Out",
-    "short": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
     "relevant": false
   },
   "4431823": {
