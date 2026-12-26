@@ -87,7 +87,7 @@
     "name": "Caleb Wilson",
     "team": "CHI",
     "status": "Out",
-    "short": "Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
+    "short": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
     "relevant": true
   },
   "4431687": {
@@ -440,13 +440,6 @@
     "short": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
     "relevant": false
   },
-  "4683634": {
-    "name": "Bennedict Mathurin",
-    "team": "NO",
-    "status": "Out",
-    "short": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
-    "relevant": false
-  },
   "4431823": {
     "name": "Miles McBride",
     "team": "NY",
@@ -733,13 +726,6 @@
     "status": "Out",
     "short": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
     "relevant": true
-  },
-  "4278129": {
-    "name": "Deandre Ayton",
-    "team": "WSH",
-    "status": "Out",
-    "short": "Ayton is questionable to face the Trail Blazers on Saturday due to an illness.",
-    "relevant": false
   },
   "5174563": {
     "name": "Kyshawn George",
