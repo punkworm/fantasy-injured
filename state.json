@@ -391,31 +391,31 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
-  "4432247": {
-    "name": "Jaylen Clark",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
-    "relevant": false
-  },
   "4433247": {
     "name": "Jonathan Kuminga",
     "team": "MIN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
     "relevant": true
+  },
+  "4432247": {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+    "relevant": false
   },
   "4432847": {
     "name": "Terrence Shannon Jr.",
     "team": "MIN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
     "relevant": false
   },
   "4592492": {
     "name": "Bones Hyland",
     "team": "MIN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
     "relevant": true
   },
