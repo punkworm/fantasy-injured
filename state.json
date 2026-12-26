@@ -622,19 +622,19 @@
     "short": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
     "relevant": null
   },
+  "4395650": {
+    "name": "Leaky Black",
+    "team": "SAC",
+    "status": "Day-To-Day",
+    "short": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+    "relevant": false
+  },
   "4594327": {
     "name": "Keegan Murray",
     "team": "SAC",
     "status": "Out",
     "short": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
     "relevant": true
-  },
-  "4395650": {
-    "name": "Leaky Black",
-    "team": "SAC",
-    "status": "Out",
-    "short": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-    "relevant": false
   },
   "3907387": {
     "name": "Ben Simmons",
