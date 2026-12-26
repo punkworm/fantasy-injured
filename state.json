@@ -433,6 +433,13 @@
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "5289900": {
+    "name": "Mohamed Diawara",
+    "team": "NY",
+    "status": "Out",
+    "short": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
+    "relevant": false
+  },
   "3914044": {
     "name": "Landry Shamet",
     "team": "NY",
@@ -445,13 +452,6 @@
     "team": "NY",
     "status": "Out",
     "short": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
-    "relevant": false
-  },
-  "5289900": {
-    "name": "Mohamed Diawara",
-    "team": "NY",
-    "status": "Out",
-    "short": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
     "relevant": false
   },
   "4432823": {
