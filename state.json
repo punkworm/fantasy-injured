@@ -83,6 +83,13 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
+  "5095151": {
+    "name": "Caleb Wilson",
+    "team": "CHI",
+    "status": "Out",
+    "short": "Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
+    "relevant": true
+  },
   "4431687": {
     "name": "Patrick Williams",
     "team": "CHI",
@@ -104,13 +111,6 @@
     "short": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
     "relevant": false
   },
-  "5095151": {
-    "name": "Caleb Wilson",
-    "team": "CHI",
-    "status": "Out",
-    "short": "Wilson (hand) has been ruled out for Wednesday's game against Miami.",
-    "relevant": true
-  },
   "4683747": {
     "name": "Jaylon Tyson",
     "team": "CLE",
@@ -123,6 +123,13 @@
     "team": "CLE",
     "status": "Out",
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+    "relevant": false
+  },
+  "5106040": {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Lawal (ankle) is questionable for Saturday's game against the Suns.",
     "relevant": false
   },
   "5148538": {
@@ -145,13 +152,6 @@
     "status": "Out",
     "short": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
     "relevant": true
-  },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
-    "relevant": false
   },
   "5105806": {
     "name": "Jett Howard",
