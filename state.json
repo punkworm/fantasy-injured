@@ -83,6 +83,20 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
+  "5242496": {
+    "name": "Noa Essengue",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit.",
+    "relevant": false
+  },
+  "4431687": {
+    "name": "Patrick Williams",
+    "team": "CHI",
+    "status": "Out",
+    "short": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
+    "relevant": false
+  },
   "5095151": {
     "name": "Caleb Wilson",
     "team": "CHI",
@@ -90,26 +104,12 @@
     "short": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
     "relevant": true
   },
-  "4431687": {
-    "name": "Patrick Williams",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Williams (hamstring) is listed as questionable for Saturday's game against Detroit.",
-    "relevant": false
-  },
   "4397189": {
     "name": "Jalen Smith",
     "team": "CHI",
     "status": "Out",
     "short": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
     "relevant": null
-  },
-  "5242496": {
-    "name": "Noa Essengue",
-    "team": "CHI",
-    "status": "Day-To-Day",
-    "short": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
-    "relevant": false
   },
   "4683747": {
     "name": "Jaylon Tyson",
@@ -125,6 +125,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "4278594": {
+    "name": "Naji Marshall",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix.",
+    "relevant": false
+  },
   "5106040": {
     "name": "Tobi Lawal",
     "team": "DAL",
@@ -137,13 +144,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "Biberovic (heel) is questionable for Saturday's game against Phoenix.",
-    "relevant": false
-  },
-  "4278594": {
-    "name": "Naji Marshall",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Marshall (shoulder) is questionable for Saturday's game against the Suns.",
     "relevant": false
   },
   "6442": {
@@ -438,6 +438,13 @@
     "team": "NO",
     "status": "Out",
     "short": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
+    "relevant": false
+  },
+  "4683634": {
+    "name": "Bennedict Mathurin",
+    "team": "NO",
+    "status": "Out",
+    "short": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
     "relevant": false
   },
   "4431823": {
