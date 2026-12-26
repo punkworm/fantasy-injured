@@ -447,12 +447,33 @@
     "short": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
     "relevant": false
   },
+  "4222252": {
+    "name": "Isaiah Hartenstein",
+    "team": "OKC",
+    "status": "Out",
+    "short": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
+    "relevant": true
+  },
   "4432823": {
     "name": "Jaylin Williams",
     "team": "OKC",
     "status": "Out",
-    "short": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.",
+    "short": "Williams (illness) won't play in Sunday's game against the Rockets.",
     "relevant": false
+  },
+  "2991350": {
+    "name": "Alex Caruso",
+    "team": "OKC",
+    "status": "Out",
+    "short": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
+    "relevant": false
+  },
+  "4278073": {
+    "name": "Shai Gilgeous-Alexander",
+    "team": "OKC",
+    "status": "Out",
+    "short": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
+    "relevant": true
   },
   "4900671": {
     "name": "Ajay Mitchell",
