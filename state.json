@@ -303,23 +303,16 @@
   "4432170": {
     "name": "Isaiah Jackson",
     "team": "LAC",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-    "relevant": false
-  },
-  "5254165": {
-    "name": "Keaton Wagler",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
     "relevant": false
   },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
-    "relevant": null
+    "relevant": true
   },
   "6580": {
     "name": "Bradley Beal",
