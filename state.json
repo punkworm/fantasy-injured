@@ -202,19 +202,19 @@
     "short": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "4432166": {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "status": "Out",
+    "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
+    "relevant": null
+  },
   "4433621": {
     "name": "Jalen Duren",
     "team": "DET",
     "status": "Out",
     "short": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
     "relevant": true
-  },
-  "4432166": {
-    "name": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "short": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
-    "relevant": null
   },
   "2990962": {
     "name": "Taurean Prince",
@@ -612,7 +612,7 @@
     "name": "Leaky Black",
     "team": "SAC",
     "status": "Out",
-    "short": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+    "short": "Black (ankle) won't play in Sunday's game against the Jazz.",
     "relevant": false
   },
   "4594327": {
