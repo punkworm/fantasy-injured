@@ -646,9 +646,9 @@
   "5104157": {
     "name": "Victor Wembanyama",
     "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+    "relevant": true
   },
   "5105337": {
     "name": "Maliq Brown",
