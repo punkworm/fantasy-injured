@@ -251,11 +251,18 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
+  "4396909": {
+    "name": "Aaron Nesmith",
+    "team": "IND",
+    "status": "Out",
+    "short": "Nesmith registered 24 points (7-8 FG, 3-3 3Pt, 7-8 FT), three rebounds, two assists and two steals across 26 minutes during Wednesday's 111-82 win over the Suns.",
+    "relevant": false
+  },
   "3149673": {
     "name": "Pascal Siakam",
     "team": "IND",
     "status": "Out",
-    "short": "Siakam finished with 20 points (6-16 FG, 2-7 3Pt, 6-6 FT), five rebounds, eight assists and one block across 34 minutes in Saturday's 118-114 win over Utah.",
+    "short": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
     "relevant": true
   },
   "5157066": {
