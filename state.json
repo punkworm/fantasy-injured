@@ -762,26 +762,26 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "4433134": {
-    "name": "Scottie Barnes",
-    "team": "TOR",
-    "status": "Out",
-    "short": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
-    "relevant": true
-  },
   "4431893": {
     "name": "Jamison Battle",
     "team": "TOR",
     "status": "Day-To-Day",
-    "short": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
+    "short": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
     "relevant": false
   },
   "4431684": {
     "name": "Trayce Jackson-Davis",
     "team": "TOR",
     "status": "Out",
-    "short": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
+    "short": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
     "relevant": false
+  },
+  "4433134": {
+    "name": "Scottie Barnes",
+    "team": "TOR",
+    "status": "Out",
+    "short": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
+    "relevant": true
   },
   "6450": {
     "name": "Kawhi Leonard",
