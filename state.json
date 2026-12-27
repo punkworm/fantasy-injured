@@ -342,12 +342,26 @@
     "short": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.",
     "relevant": true
   },
+  "4431785": {
+    "name": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "status": "Day-To-Day",
+    "short": "Pippen (back) is listed as questionable for Sunday's game against the Lakers.",
+    "relevant": null
+  },
   "4593016": {
     "name": "Quinten Post",
     "team": "MEM",
     "status": "Out",
-    "short": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
+    "short": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
     "relevant": false
+  },
+  "4594326": {
+    "name": "Kris Murray",
+    "team": "MEM",
+    "status": "Day-To-Day",
+    "short": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
+    "relevant": null
   },
   "5231919": {
     "name": "Karim Lopez",
@@ -600,6 +614,13 @@
     "status": "Out",
     "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
     "relevant": false
+  },
+  "1966": {
+    "name": "LeBron James",
+    "team": "PHI",
+    "status": "Out",
+    "short": "James (back) has been ruled out for Sunday's game against the Clippers.",
+    "relevant": true
   },
   "3059318": {
     "name": "Joel Embiid",
