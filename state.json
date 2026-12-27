@@ -601,6 +601,13 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "4066211": {
+    "name": "Robert Williams III",
+    "team": "POR",
+    "status": "Out",
+    "short": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
+    "relevant": false
+  },
   "6606": {
     "name": "Damian Lillard",
     "team": "POR",
@@ -641,6 +648,13 @@
     "team": "SAC",
     "status": "Out",
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+    "relevant": null
+  },
+  "3134916": {
+    "name": "Jordan McLaughlin",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
     "relevant": null
   },
   "5104157": {
