@@ -727,26 +727,26 @@
     "short": "Peterson (adductor) will be re-evaluated in one week.",
     "relevant": true
   },
-  "5174563": {
-    "name": "Kyshawn George",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "George (groin) has been ruled out for Saturday's game against Portland.",
-    "relevant": true
-  },
-  "6583": {
-    "name": "Anthony Davis",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
-    "relevant": true
-  },
   "4997537": {
     "name": "Tristan Vukcevic",
     "team": "WSH",
     "status": "Out",
-    "short": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
+    "short": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
     "relevant": false
+  },
+  "5144126": {
+    "name": "Will Riley",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
+    "relevant": null
+  },
+  "5174563": {
+    "name": "Kyshawn George",
+    "team": "WSH",
+    "status": "Out",
+    "short": "George (groin) has been ruled out for Sunday's game at Cleveland.",
+    "relevant": true
   },
   "4432907": {
     "name": "Justin Champagnie",
