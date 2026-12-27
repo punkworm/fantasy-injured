@@ -688,8 +688,15 @@
   "3134916": {
     "name": "Jordan McLaughlin",
     "team": "SA",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+    "relevant": false
+  },
+  "4845367": {
+    "name": "Stephon Castle",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks.",
     "relevant": null
   },
   "5104157": {
