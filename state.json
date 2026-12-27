@@ -300,10 +300,17 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "3913176": {
+    "name": "Brandon Ingram",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis.",
+    "relevant": null
+  },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
     "relevant": true
   },
