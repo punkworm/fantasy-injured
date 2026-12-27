@@ -1,4 +1,11 @@
 {
+  "4280151": {
+    "name": "Corey Kispert",
+    "team": "ATL",
+    "status": "Out",
+    "short": "Kispert ended Wednesday's 129-102 win over the Pistons with 16 points (5-8 FG, 4-7 3Pt, 2-2 FT) and five rebounds over 29 minutes.",
+    "relevant": false
+  },
   "4397183": {
     "name": "Aaron Wiggins",
     "team": "ATL",
@@ -111,6 +118,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "4683688": {
+    "name": "Dereck Lively II",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Lively (foot) was assigned to the G League's Texas Legends on Sunday.",
+    "relevant": false
+  },
   "5106040": {
     "name": "Tobi Lawal",
     "team": "DAL",
@@ -130,13 +144,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
-    "relevant": false
-  },
-  "4683688": {
-    "name": "Dereck Lively II",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
     "relevant": false
   },
   "4278078": {
@@ -242,13 +249,6 @@
     "team": "GS",
     "status": "Out",
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
-    "relevant": true
-  },
-  "4432639": {
-    "name": "Jabari Smith Jr.",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Smith (ankle) is listed as probable for Sunday's game against the Thunder.",
     "relevant": true
   },
   "4396993": {
