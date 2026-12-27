@@ -146,11 +146,18 @@
     "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
     "relevant": true
   },
+  "4698719": {
+    "name": "Trevon Brazile",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Brazile (thumb) is out for Sunday's game against the Pacers.",
+    "relevant": false
+  },
   "4066648": {
     "name": "Rui Hachimura",
     "team": "DEN",
     "status": "Day-To-Day",
-    "short": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
+    "short": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
     "relevant": true
   },
   "4592427": {
@@ -158,13 +165,6 @@
     "team": "DEN",
     "status": "Out",
     "short": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-    "relevant": false
-  },
-  "4698719": {
-    "name": "Trevon Brazile",
-    "team": "DEN",
-    "status": "Out",
-    "short": "Brazile (thumb) has been ruled out for Friday's game against Golden State.",
     "relevant": false
   },
   "3978": {
