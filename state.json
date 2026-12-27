@@ -146,6 +146,13 @@
     "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
     "relevant": true
   },
+  "4066648": {
+    "name": "Rui Hachimura",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
+    "relevant": true
+  },
   "4592427": {
     "name": "Spencer Jones",
     "team": "DEN",
@@ -159,13 +166,6 @@
     "status": "Out",
     "short": "Brazile (thumb) is out for Sunday's game against the Pacers.",
     "relevant": false
-  },
-  "4066648": {
-    "name": "Rui Hachimura",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
-    "relevant": true
   },
   "3978": {
     "name": "DeMar DeRozan",
@@ -499,9 +499,23 @@
   "4222252": {
     "name": "Isaiah Hartenstein",
     "team": "OKC",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
     "relevant": true
+  },
+  "4278073": {
+    "name": "Shai Gilgeous-Alexander",
+    "team": "OKC",
+    "status": "Day-To-Day",
+    "short": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
+    "relevant": true
+  },
+  "2991350": {
+    "name": "Alex Caruso",
+    "team": "OKC",
+    "status": "Day-To-Day",
+    "short": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
+    "relevant": false
   },
   "4432823": {
     "name": "Jaylin Williams",
@@ -509,20 +523,6 @@
     "status": "Out",
     "short": "Williams (illness) won't play in Sunday's game against the Rockets.",
     "relevant": false
-  },
-  "2991350": {
-    "name": "Alex Caruso",
-    "team": "OKC",
-    "status": "Out",
-    "short": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
-    "relevant": false
-  },
-  "4278073": {
-    "name": "Shai Gilgeous-Alexander",
-    "team": "OKC",
-    "status": "Out",
-    "short": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
-    "relevant": true
   },
   "4900671": {
     "name": "Ajay Mitchell",
