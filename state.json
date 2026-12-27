@@ -146,6 +146,13 @@
     "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
     "relevant": true
   },
+  "4592427": {
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+    "relevant": false
+  },
   "4698719": {
     "name": "Trevon Brazile",
     "team": "DEN",
@@ -159,13 +166,6 @@
     "status": "Day-To-Day",
     "short": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
     "relevant": true
-  },
-  "4592427": {
-    "name": "Spencer Jones",
-    "team": "DEN",
-    "status": "Out",
-    "short": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-    "relevant": false
   },
   "3978": {
     "name": "DeMar DeRozan",
