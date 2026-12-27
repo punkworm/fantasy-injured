@@ -174,11 +174,18 @@
     "short": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "2990962": {
+    "name": "Taurean Prince",
+    "team": "DET",
+    "status": "Out",
+    "short": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
+    "relevant": false
+  },
   "4397882": {
     "name": "Tolu Smith",
     "team": "DET",
     "status": "Day-To-Day",
-    "short": "Smith finished with nine points (4-4 FG, 1-2 FT), five rebounds and one steal across 18 minutes in Friday's 118-109 win over Cleveland.",
+    "short": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
     "relevant": null
   },
   "3908845": {
@@ -201,13 +208,6 @@
     "status": "Out",
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
-  },
-  "2990962": {
-    "name": "Taurean Prince",
-    "team": "DET",
-    "status": "Out",
-    "short": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
-    "relevant": false
   },
   "4066436": {
     "name": "De'Anthony Melton",
