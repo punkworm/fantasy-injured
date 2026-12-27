@@ -300,26 +300,33 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "5075626": {
+    "name": "Baba Miller",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
+    "relevant": null
+  },
+  "4432170": {
+    "name": "Isaiah Jackson",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia.",
+    "relevant": false
+  },
   "3913176": {
     "name": "Brandon Ingram",
     "team": "LAC",
     "status": "Out",
-    "short": "Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis.",
+    "short": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
     "relevant": null
   },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
     "status": "Out",
-    "short": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+    "short": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
     "relevant": true
-  },
-  "4432170": {
-    "name": "Isaiah Jackson",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
-    "relevant": false
   },
   "6580": {
     "name": "Bradley Beal",
@@ -487,13 +494,6 @@
     "team": "NY",
     "status": "Out",
     "short": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
-    "relevant": false
-  },
-  "3914044": {
-    "name": "Landry Shamet",
-    "team": "NY",
-    "status": "Out",
-    "short": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
     "relevant": false
   },
   "4431823": {
