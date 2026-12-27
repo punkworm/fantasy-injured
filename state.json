@@ -83,19 +83,19 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
+  "4431687": {
+    "name": "Patrick Williams",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
+    "relevant": false
+  },
   "4397189": {
     "name": "Jalen Smith",
     "team": "CHI",
     "status": "Out",
     "short": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": null
-  },
-  "4431687": {
-    "name": "Patrick Williams",
-    "team": "CHI",
-    "status": "Out",
-    "short": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
-    "relevant": false
   },
   "4683747": {
     "name": "Jaylon Tyson",
