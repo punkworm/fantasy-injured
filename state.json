@@ -178,7 +178,7 @@
     "name": "Tolu Smith",
     "team": "DET",
     "status": "Out",
-    "short": "Smith (knee) has been ruled out for Sunday's game against Portland.",
+    "short": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
     "relevant": false
   },
   "2990962": {
@@ -803,13 +803,6 @@
     "status": "Out",
     "short": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
     "relevant": false
-  },
-  "5144126": {
-    "name": "Will Riley",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
-    "relevant": null
   },
   "5174563": {
     "name": "Kyshawn George",
