@@ -174,11 +174,25 @@
     "short": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "4397882": {
+    "name": "Tolu Smith",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "short": "Smith finished with nine points (4-4 FG, 1-2 FT), five rebounds and one steal across 18 minutes in Friday's 118-109 win over Cleveland.",
+    "relevant": null
+  },
   "3908845": {
     "name": "John Collins",
     "team": "DET",
     "status": "Out",
-    "short": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
+    "short": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+    "relevant": true
+  },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
     "relevant": true
   },
   "4432166": {
@@ -187,13 +201,6 @@
     "status": "Out",
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
-  },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
-    "relevant": true
   },
   "2990962": {
     "name": "Taurean Prince",
