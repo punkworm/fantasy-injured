@@ -174,19 +174,19 @@
     "short": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "4397882": {
+    "name": "Tolu Smith",
+    "team": "DET",
+    "status": "Out",
+    "short": "Smith (knee) has been ruled out for Sunday's game against Portland.",
+    "relevant": false
+  },
   "2990962": {
     "name": "Taurean Prince",
     "team": "DET",
     "status": "Out",
     "short": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
     "relevant": false
-  },
-  "4397882": {
-    "name": "Tolu Smith",
-    "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
-    "relevant": null
   },
   "3908845": {
     "name": "John Collins",
