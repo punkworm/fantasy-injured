@@ -685,19 +685,19 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
-  "3134916": {
-    "name": "Jordan McLaughlin",
-    "team": "SA",
-    "status": "Out",
-    "short": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-    "relevant": false
-  },
   "4845367": {
     "name": "Stephon Castle",
     "team": "SA",
     "status": "Day-To-Day",
-    "short": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks.",
+    "short": "Castle ended Wednesday's 94-90 victory over the Nets with 14 points (4-10 FG, 3-6 3Pt, 3-6 FT), one rebound, seven assists and two steals across 33 minutes.",
     "relevant": null
+  },
+  "3134916": {
+    "name": "Jordan McLaughlin",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+    "relevant": false
   },
   "5104157": {
     "name": "Victor Wembanyama",
