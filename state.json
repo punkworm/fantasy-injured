@@ -251,11 +251,25 @@
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
   },
+  "2530530": {
+    "name": "T.J. McConnell",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.",
+    "relevant": null
+  },
+  "5157066": {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.",
+    "relevant": null
+  },
   "4396909": {
     "name": "Aaron Nesmith",
     "team": "IND",
     "status": "Out",
-    "short": "Nesmith registered 24 points (7-8 FG, 3-3 3Pt, 7-8 FT), three rebounds, two assists and two steals across 26 minutes during Wednesday's 111-82 win over the Suns.",
+    "short": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.",
     "relevant": false
   },
   "3149673": {
@@ -264,13 +278,6 @@
     "status": "Out",
     "short": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
     "relevant": true
-  },
-  "5157066": {
-    "name": "Johnny Furphy",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Furphy (knee) is available for Wednesday's game in Phoenix.",
-    "relevant": null
   },
   "4396993": {
     "name": "Tyrese Haliburton",
