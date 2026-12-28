@@ -338,16 +338,23 @@
   "5113969": {
     "name": "Cameron Carr",
     "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.",
-    "relevant": null
+    "status": "Out",
+    "short": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+    "relevant": false
   },
   "3945274": {
     "name": "Luka Doncic",
     "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.",
+    "status": "Out",
+    "short": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "relevant": true
+  },
+  "4066457": {
+    "name": "Austin Reaves",
+    "team": "LAL",
+    "status": "Day-To-Day",
+    "short": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies.",
+    "relevant": null
   },
   "4431785": {
     "name": "Scotty Pippen Jr.",
