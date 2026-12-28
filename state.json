@@ -55,10 +55,17 @@
     "short": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
     "relevant": false
   },
+  "4395651": {
+    "name": "Coby White",
+    "team": "CHA",
+    "status": "Day-To-Day",
+    "short": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+    "relevant": null
+  },
   "4396971": {
     "name": "Naz Reid",
     "team": "CHA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
     "relevant": true
   },
@@ -68,13 +75,6 @@
     "status": "Out",
     "short": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
     "relevant": true
-  },
-  "4395651": {
-    "name": "Coby White",
-    "team": "CHA",
-    "status": "Out",
-    "short": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-    "relevant": null
   },
   "5061575": {
     "name": "Kon Knueppel",
@@ -149,7 +149,7 @@
   "4066648": {
     "name": "Rui Hachimura",
     "team": "DEN",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
     "relevant": true
   },
@@ -433,6 +433,13 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "3934673": {
+    "name": "Donte DiVincenzo",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+    "relevant": false
+  },
   "4592492": {
     "name": "Bones Hyland",
     "team": "MIN",
@@ -459,13 +466,6 @@
     "team": "MIN",
     "status": "Out",
     "short": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
-    "relevant": false
-  },
-  "3934673": {
-    "name": "Donte DiVincenzo",
-    "team": "MIN",
-    "status": "Out",
-    "short": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
     "relevant": false
   },
   "5279133": {
@@ -699,19 +699,19 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
-  "3134916": {
-    "name": "Jordan McLaughlin",
-    "team": "SA",
-    "status": "Out",
-    "short": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
-    "relevant": false
-  },
   "5104157": {
     "name": "Victor Wembanyama",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
     "relevant": true
+  },
+  "3134916": {
+    "name": "Jordan McLaughlin",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
+    "relevant": false
   },
   "5105337": {
     "name": "Maliq Brown",
@@ -769,18 +769,18 @@
     "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
     "relevant": true
   },
+  "3102530": {
+    "name": "Jusuf Nurkic",
+    "team": "UTAH",
+    "status": "Day-To-Day",
+    "short": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+    "relevant": null
+  },
   "4065663": {
     "name": "Josh Okogie",
     "team": "UTAH",
     "status": "Day-To-Day",
     "short": "Okogie will not return to Sunday's game against the Kings due to a back injury.",
-    "relevant": null
-  },
-  "3102530": {
-    "name": "Jusuf Nurkic",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
     "relevant": null
   },
   "4432811": {
@@ -797,6 +797,13 @@
     "short": "Peterson (adductor) will be re-evaluated in one week.",
     "relevant": true
   },
+  "5174563": {
+    "name": "Kyshawn George",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "George (groin) has been ruled out for Sunday's game at Cleveland.",
+    "relevant": true
+  },
   "5144126": {
     "name": "Will Riley",
     "team": "WSH",
@@ -810,13 +817,6 @@
     "status": "Out",
     "short": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
     "relevant": false
-  },
-  "5174563": {
-    "name": "Kyshawn George",
-    "team": "WSH",
-    "status": "Out",
-    "short": "George (groin) has been ruled out for Sunday's game at Cleveland.",
-    "relevant": true
   },
   "4432907": {
     "name": "Justin Champagnie",
