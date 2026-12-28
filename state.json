@@ -335,25 +335,18 @@
     "short": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "relevant": true
   },
-  "4066457": {
-    "name": "Austin Reaves",
-    "team": "LAL",
-    "status": "Day-To-Day",
-    "short": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies.",
-    "relevant": null
+  "4594326": {
+    "name": "Kris Murray",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Murray (back) is out for Sunday's game against the Lakers.",
+    "relevant": false
   },
   "4593016": {
     "name": "Quinten Post",
     "team": "MEM",
     "status": "Out",
     "short": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
-    "relevant": false
-  },
-  "4594326": {
-    "name": "Kris Murray",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
     "relevant": false
   },
   "5231919": {
