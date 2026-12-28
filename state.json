@@ -251,13 +251,6 @@
     "short": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
     "relevant": false
   },
-  "2530530": {
-    "name": "T.J. McConnell",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.",
-    "relevant": null
-  },
   "4396909": {
     "name": "Aaron Nesmith",
     "team": "IND",
@@ -335,26 +328,26 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
+  "4066457": {
+    "name": "Austin Reaves",
+    "team": "LAL",
+    "status": "Day-To-Day",
+    "short": "Reaves produced 18 points (7-17 FG, 1-3 3Pt, 3-3 FT), three rebounds and four assists across 27 minutes during Wednesday's 132-110 loss to Denver.",
+    "relevant": null
+  },
   "5113969": {
     "name": "Cameron Carr",
     "team": "LAL",
-    "status": "Out",
-    "short": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+    "status": "Day-To-Day",
+    "short": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.",
     "relevant": false
   },
   "3945274": {
     "name": "Luka Doncic",
     "team": "LAL",
-    "status": "Out",
-    "short": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-    "relevant": true
-  },
-  "4066457": {
-    "name": "Austin Reaves",
-    "team": "LAL",
     "status": "Day-To-Day",
-    "short": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies.",
-    "relevant": null
+    "short": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.",
+    "relevant": true
   },
   "4431785": {
     "name": "Scotty Pippen Jr.",
