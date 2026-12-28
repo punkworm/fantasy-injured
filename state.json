@@ -55,17 +55,10 @@
     "short": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
     "relevant": false
   },
-  "4395651": {
-    "name": "Coby White",
-    "team": "CHA",
-    "status": "Day-To-Day",
-    "short": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-    "relevant": null
-  },
   "4396971": {
     "name": "Naz Reid",
     "team": "CHA",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
     "relevant": true
   },
@@ -75,6 +68,13 @@
     "status": "Out",
     "short": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
     "relevant": true
+  },
+  "4395651": {
+    "name": "Coby White",
+    "team": "CHA",
+    "status": "Out",
+    "short": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+    "relevant": null
   },
   "5061575": {
     "name": "Kon Knueppel",
@@ -433,6 +433,20 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "4592492": {
+    "name": "Bones Hyland",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+    "relevant": true
+  },
+  "4432247": {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Day-To-Day",
+    "short": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+    "relevant": false
+  },
   "4433247": {
     "name": "Jonathan Kuminga",
     "team": "MIN",
@@ -447,25 +461,11 @@
     "short": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
     "relevant": false
   },
-  "4592492": {
-    "name": "Bones Hyland",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-    "relevant": true
-  },
   "3934673": {
     "name": "Donte DiVincenzo",
     "team": "MIN",
     "status": "Out",
     "short": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-    "relevant": false
-  },
-  "4432247": {
-    "name": "Jaylen Clark",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
     "relevant": false
   },
   "5279133": {
