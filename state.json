@@ -55,6 +55,13 @@
     "short": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
     "relevant": false
   },
+  "4433249": {
+    "name": "Moussa Diabate",
+    "team": "CHA",
+    "status": "Out",
+    "short": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
+    "relevant": true
+  },
   "4395651": {
     "name": "Coby White",
     "team": "CHA",
@@ -67,13 +74,6 @@
     "team": "CHA",
     "status": "Day-To-Day",
     "short": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.",
-    "relevant": true
-  },
-  "4433249": {
-    "name": "Moussa Diabate",
-    "team": "CHA",
-    "status": "Out",
-    "short": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
     "relevant": true
   },
   "5061575": {
