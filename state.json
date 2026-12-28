@@ -1,9 +1,23 @@
 {
+  "4712863": {
+    "name": "Mouhamed Gueye",
+    "team": "ATL",
+    "status": "Out",
+    "short": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports.",
+    "relevant": false
+  },
+  "4397183": {
+    "name": "Aaron Wiggins",
+    "team": "ATL",
+    "status": "Out",
+    "short": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network.",
+    "relevant": true
+  },
   "4701230": {
     "name": "Jalen Johnson",
     "team": "ATL",
     "status": "Out",
-    "short": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls.",
+    "short": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",
     "relevant": true
   },
   "4280151": {
@@ -19,20 +33,6 @@
     "status": "Out",
     "short": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
     "relevant": null
-  },
-  "4712863": {
-    "name": "Mouhamed Gueye",
-    "team": "ATL",
-    "status": "Out",
-    "short": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Sunday.",
-    "relevant": false
-  },
-  "4397183": {
-    "name": "Aaron Wiggins",
-    "team": "ATL",
-    "status": "Out",
-    "short": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
-    "relevant": true
   },
   "4873201": {
     "name": "Asa Newell",
@@ -719,20 +719,6 @@
     "status": "Out",
     "short": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
     "relevant": true
-  },
-  "4432586": {
-    "name": "Nate Bittle",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans.",
-    "relevant": null
-  },
-  "4431893": {
-    "name": "Jamison Battle",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
-    "relevant": false
   },
   "4431684": {
     "name": "Trayce Jackson-Davis",
