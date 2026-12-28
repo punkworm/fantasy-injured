@@ -342,19 +342,19 @@
     "short": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies.",
     "relevant": null
   },
+  "4594326": {
+    "name": "Kris Murray",
+    "team": "MEM",
+    "status": "Out",
+    "short": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
+    "relevant": false
+  },
   "4593016": {
     "name": "Quinten Post",
     "team": "MEM",
     "status": "Out",
     "short": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
     "relevant": false
-  },
-  "4594326": {
-    "name": "Kris Murray",
-    "team": "MEM",
-    "status": "Day-To-Day",
-    "short": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
-    "relevant": null
   },
   "5231919": {
     "name": "Karim Lopez",
@@ -780,7 +780,7 @@
     "name": "Will Riley",
     "team": "WSH",
     "status": "Day-To-Day",
-    "short": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports.",
+    "short": "Riley will come off the bench during Sunday's game against the Cavaliers.",
     "relevant": null
   },
   "4997537": {
