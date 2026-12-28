@@ -671,19 +671,19 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
-  "5104157": {
-    "name": "Victor Wembanyama",
-    "team": "SA",
-    "status": "Day-To-Day",
-    "short": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
-    "relevant": true
-  },
   "3134916": {
     "name": "Jordan McLaughlin",
     "team": "SA",
     "status": "Day-To-Day",
-    "short": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
+    "short": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.",
     "relevant": false
+  },
+  "5104157": {
+    "name": "Victor Wembanyama",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
+    "relevant": true
   },
   "5105337": {
     "name": "Maliq Brown",
