@@ -111,11 +111,25 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5106040": {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Lawal (ankle) is out for Saturday's game against the Suns.",
+    "relevant": false
+  },
+  "4278078": {
+    "name": "P.J. Washington",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat.",
+    "relevant": true
+  },
   "6442": {
     "name": "Kyrie Irving",
     "team": "DAL",
     "status": "Out",
-    "short": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports.",
+    "short": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
     "relevant": true
   },
   "4683688": {
@@ -125,26 +139,12 @@
     "short": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
     "relevant": false
   },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Lawal (ankle) is out for Saturday's game against the Suns.",
-    "relevant": false
-  },
   "5105806": {
     "name": "Jett Howard",
     "team": "DAL",
     "status": "Out",
     "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
-  },
-  "4278078": {
-    "name": "P.J. Washington",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
-    "relevant": true
   },
   "4698719": {
     "name": "Trevon Brazile",
