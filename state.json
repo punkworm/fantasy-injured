@@ -290,7 +290,7 @@
     "name": "Baba Miller",
     "team": "LAC",
     "status": "Out",
-    "short": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
+    "short": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
     "relevant": null
   },
   "4432170": {
@@ -481,6 +481,13 @@
     "status": "Out",
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
+  },
+  "3934672": {
+    "name": "Jalen Brunson",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports.",
+    "relevant": null
   },
   "5289900": {
     "name": "Mohamed Diawara",
@@ -768,6 +775,13 @@
     "status": "Out",
     "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
     "relevant": true
+  },
+  "4065663": {
+    "name": "Josh Okogie",
+    "team": "UTAH",
+    "status": "Day-To-Day",
+    "short": "Okogie finished Tuesday's 132-107 victory over the Clippers with nine points (4-6 FG, 1-3 3Pt), two rebounds, four assists and two steals over 22 minutes.",
+    "relevant": null
   },
   "3102530": {
     "name": "Jusuf Nurkic",
