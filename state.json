@@ -293,6 +293,13 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "4396907": {
+    "name": "Darius Garland",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+    "relevant": true
+  },
   "5075626": {
     "name": "Baba Miller",
     "team": "LAC",
@@ -306,13 +313,6 @@
     "status": "Day-To-Day",
     "short": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
     "relevant": null
-  },
-  "4396907": {
-    "name": "Darius Garland",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
-    "relevant": true
   },
   "4432170": {
     "name": "Isaiah Jackson",
