@@ -255,22 +255,8 @@
     "name": "Pascal Siakam",
     "team": "IND",
     "status": "Day-To-Day",
-    "short": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
+    "short": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.",
     "relevant": true
-  },
-  "4396909": {
-    "name": "Aaron Nesmith",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.",
-    "relevant": false
-  },
-  "5157066": {
-    "name": "Johnny Furphy",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
-    "relevant": false
   },
   "4396993": {
     "name": "Tyrese Haliburton",
@@ -293,33 +279,26 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "4432170": {
+    "name": "Isaiah Jackson",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",
+    "relevant": false
+  },
+  "5075626": {
+    "name": "Baba Miller",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+    "relevant": null
+  },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
     "status": "Day-To-Day",
     "short": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
     "relevant": true
-  },
-  "5075626": {
-    "name": "Baba Miller",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
-    "relevant": null
-  },
-  "3913176": {
-    "name": "Brandon Ingram",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
-    "relevant": null
-  },
-  "4432170": {
-    "name": "Isaiah Jackson",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia.",
-    "relevant": false
   },
   "6580": {
     "name": "Bradley Beal",
