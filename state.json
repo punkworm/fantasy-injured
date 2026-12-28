@@ -83,12 +83,12 @@
     "short": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
     "relevant": true
   },
-  "4431687": {
-    "name": "Patrick Williams",
+  "4278067": {
+    "name": "Nic Claxton",
     "team": "CHI",
     "status": "Day-To-Day",
-    "short": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
-    "relevant": false
+    "short": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
+    "relevant": null
   },
   "4397189": {
     "name": "Jalen Smith",
@@ -146,19 +146,19 @@
     "short": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
     "relevant": true
   },
+  "4592427": {
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
+    "relevant": false
+  },
   "4066648": {
     "name": "Rui Hachimura",
     "team": "DEN",
     "status": "Day-To-Day",
     "short": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
     "relevant": true
-  },
-  "4592427": {
-    "name": "Spencer Jones",
-    "team": "DEN",
-    "status": "Out",
-    "short": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
-    "relevant": false
   },
   "4698719": {
     "name": "Trevon Brazile",
@@ -426,6 +426,13 @@
     "short": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
     "relevant": true
   },
+  "5279133": {
+    "name": "Joan Beringer",
+    "team": "MIN",
+    "status": "Out",
+    "short": "Beringer (knee) has been ruled out for Monday's game at Denver.",
+    "relevant": false
+  },
   "4432247": {
     "name": "Jaylen Clark",
     "team": "MIN",
@@ -453,13 +460,6 @@
     "status": "Out",
     "short": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets.",
     "relevant": true
-  },
-  "5279133": {
-    "name": "Joan Beringer",
-    "team": "MIN",
-    "status": "Out",
-    "short": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
-    "relevant": false
   },
   "4594268": {
     "name": "Anthony Edwards",
