@@ -398,26 +398,19 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "3134907": {
-    "name": "Kyle Kuzma",
-    "team": "MIL",
-    "status": "Out",
-    "short": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
-    "relevant": false
-  },
-  "4997526": {
-    "name": "Ousmane Dieng",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Dieng (finger) won't play in Sunday's game against the Magic.",
-    "relevant": false
-  },
   "4432848": {
     "name": "Jaime Jaquez Jr.",
     "team": "MIL",
     "status": "Out",
-    "short": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic.",
+    "short": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.",
     "relevant": true
+  },
+  "3134907": {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
+    "relevant": false
   },
   "3133628": {
     "name": "Myles Turner",
