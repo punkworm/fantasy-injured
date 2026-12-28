@@ -1,17 +1,17 @@
 {
-  "2490149": {
-    "name": "CJ McCollum",
-    "team": "ATL",
-    "status": "Out",
-    "short": "Atlanta recalled McCollum (calf) from the G League's College Park Skyhawks on Sunday.",
-    "relevant": null
-  },
   "4280151": {
     "name": "Corey Kispert",
     "team": "ATL",
     "status": "Day-To-Day",
-    "short": "Kispert (personal) has been ruled out for Sunday's game against the Spurs.",
+    "short": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
     "relevant": false
+  },
+  "2490149": {
+    "name": "CJ McCollum",
+    "team": "ATL",
+    "status": "Out",
+    "short": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
+    "relevant": null
   },
   "4712863": {
     "name": "Mouhamed Gueye",
@@ -58,7 +58,7 @@
   "4395651": {
     "name": "Coby White",
     "team": "CHA",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
     "relevant": null
   },
@@ -66,7 +66,7 @@
     "name": "Naz Reid",
     "team": "CHA",
     "status": "Day-To-Day",
-    "short": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
+    "short": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.",
     "relevant": true
   },
   "4433249": {
