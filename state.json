@@ -209,19 +209,26 @@
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
   },
+  "4066436": {
+    "name": "De'Anthony Melton",
+    "team": "GS",
+    "status": "Out",
+    "short": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
+    "relevant": false
+  },
+  "3213": {
+    "name": "Al Horford",
+    "team": "GS",
+    "status": "Out",
+    "short": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+    "relevant": false
+  },
   "3975": {
     "name": "Stephen Curry",
     "team": "GS",
     "status": "Out",
     "short": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
     "relevant": true
-  },
-  "4066436": {
-    "name": "De'Anthony Melton",
-    "team": "GS",
-    "status": "Out",
-    "short": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
-    "relevant": false
   },
   "4432171": {
     "name": "Moses Moody",
