@@ -115,7 +115,7 @@
     "name": "Dereck Lively II",
     "team": "DAL",
     "status": "Out",
-    "short": "Lively (foot) was assigned to the G League's Texas Legends on Sunday.",
+    "short": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
     "relevant": false
   },
   "5106040": {
@@ -342,19 +342,19 @@
     "short": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
     "relevant": null
   },
+  "5113969": {
+    "name": "Cameron Carr",
+    "team": "LAL",
+    "status": "Day-To-Day",
+    "short": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+    "relevant": false
+  },
   "3945274": {
     "name": "Luka Doncic",
     "team": "LAL",
     "status": "Day-To-Day",
     "short": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "relevant": true
-  },
-  "5113969": {
-    "name": "Cameron Carr",
-    "team": "LAL",
-    "status": "Out",
-    "short": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-    "relevant": false
   },
   "4594326": {
     "name": "Kris Murray",
