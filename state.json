@@ -1,4 +1,11 @@
 {
+  "4701230": {
+    "name": "Jalen Johnson",
+    "team": "ATL",
+    "status": "Out",
+    "short": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls.",
+    "relevant": true
+  },
   "4280151": {
     "name": "Corey Kispert",
     "team": "ATL",
@@ -27,13 +34,6 @@
     "short": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
     "relevant": true
   },
-  "4701230": {
-    "name": "Jalen Johnson",
-    "team": "ATL",
-    "status": "Out",
-    "short": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
-    "relevant": true
-  },
   "4873201": {
     "name": "Asa Newell",
     "team": "ATL",
@@ -59,7 +59,7 @@
     "name": "Coby White",
     "team": "CHA",
     "status": "Out",
-    "short": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+    "short": "White (groin) won't play Tuesday against the Magic.",
     "relevant": null
   },
   "4396971": {
@@ -250,6 +250,13 @@
     "status": "Out",
     "short": "Porzingis announced on his social media that he's stepping away from basketball.",
     "relevant": true
+  },
+  "5106060": {
+    "name": "Jarace Walker",
+    "team": "IND",
+    "status": "Day-To-Day",
+    "short": "Walker contributed 13 points (5-7 FG, 2-4 3Pt, 1-1 FT), four rebounds and four assists over 23 minutes during Sunday's 125-102 loss to the Nuggets.",
+    "relevant": null
   },
   "3149673": {
     "name": "Pascal Siakam",
