@@ -468,32 +468,11 @@
     "short": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
     "relevant": false
   },
-  "4222252": {
-    "name": "Isaiah Hartenstein",
-    "team": "OKC",
-    "status": "Day-To-Day",
-    "short": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
-    "relevant": true
-  },
-  "4278073": {
-    "name": "Shai Gilgeous-Alexander",
-    "team": "OKC",
-    "status": "Day-To-Day",
-    "short": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
-    "relevant": true
-  },
-  "2991350": {
-    "name": "Alex Caruso",
-    "team": "OKC",
-    "status": "Day-To-Day",
-    "short": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
-    "relevant": false
-  },
   "4432823": {
     "name": "Jaylin Williams",
     "team": "OKC",
     "status": "Out",
-    "short": "Williams (illness) won't play in Sunday's game against the Rockets.",
+    "short": "Williams (illness) is out for Tuesday's game against the Bucks.",
     "relevant": false
   },
   "4900671": {
@@ -719,6 +698,20 @@
     "status": "Out",
     "short": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
     "relevant": true
+  },
+  "4432586": {
+    "name": "Nate Bittle",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans.",
+    "relevant": null
+  },
+  "4431893": {
+    "name": "Jamison Battle",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
+    "relevant": null
   },
   "4431684": {
     "name": "Trayce Jackson-Davis",
