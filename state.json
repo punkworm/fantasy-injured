@@ -111,6 +111,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "6442": {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports.",
+    "relevant": true
+  },
   "4683688": {
     "name": "Dereck Lively II",
     "team": "DAL",
@@ -124,13 +131,6 @@
     "status": "Day-To-Day",
     "short": "Lawal (ankle) is out for Saturday's game against the Suns.",
     "relevant": false
-  },
-  "6442": {
-    "name": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Irving (knee) has been ruled out for Saturday's game against the Suns.",
-    "relevant": true
   },
   "5105806": {
     "name": "Jett Howard",
