@@ -720,6 +720,13 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4432586": {
+    "name": "Nate Bittle",
+    "team": "TOR",
+    "status": "Day-To-Day",
+    "short": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.",
+    "relevant": null
+  },
   "4395724": {
     "name": "Immanuel Quickley",
     "team": "TOR",
@@ -776,6 +783,13 @@
     "short": "Peterson (adductor) will be re-evaluated in one week.",
     "relevant": true
   },
+  "5144126": {
+    "name": "Will Riley",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
+    "relevant": null
+  },
   "3102531": {
     "name": "Kristaps Porzingis",
     "team": "WSH",
@@ -803,13 +817,6 @@
     "status": "Day-To-Day",
     "short": "George (groin) has been ruled out for Sunday's game at Cleveland.",
     "relevant": true
-  },
-  "5144126": {
-    "name": "Will Riley",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports.",
-    "relevant": null
   },
   "4997537": {
     "name": "Tristan Vukcevic",
