@@ -244,20 +244,6 @@
     "short": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
     "relevant": null
   },
-  "5106060": {
-    "name": "Jarace Walker",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers.",
-    "relevant": null
-  },
-  "3149673": {
-    "name": "Pascal Siakam",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.",
-    "relevant": null
-  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
@@ -454,6 +440,20 @@
     "short": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
     "relevant": null
   },
+  "3914044": {
+    "name": "Landry Shamet",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Shamet (calf) had six points (2-7 FG, 2-6 3Pt), three rebounds, two assists and one steal in 23 minutes during Sunday's 115-106 win over the Nets.",
+    "relevant": null
+  },
+  "4431823": {
+    "name": "Miles McBride",
+    "team": "NY",
+    "status": "Out",
+    "short": "McBride (groin) is out for Wednesday's game against the Jazz.",
+    "relevant": false
+  },
   "4838721": {
     "name": "Tyler Nickel",
     "team": "NY",
@@ -466,13 +466,6 @@
     "team": "NY",
     "status": "Out",
     "short": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
-    "relevant": false
-  },
-  "4431823": {
-    "name": "Miles McBride",
-    "team": "NY",
-    "status": "Out",
-    "short": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
     "relevant": false
   },
   "4432823": {
