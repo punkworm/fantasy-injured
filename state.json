@@ -184,9 +184,9 @@
   "6583": {
     "name": "Anthony Davis",
     "team": "GS",
-    "status": "Day-To-Day",
-    "short": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+    "relevant": true
   },
   "3213": {
     "name": "Al Horford",
