@@ -181,19 +181,19 @@
     "short": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
     "relevant": false
   },
+  "3908845": {
+    "name": "John Collins",
+    "team": "DET",
+    "status": "Out",
+    "short": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+    "relevant": true
+  },
   "4397882": {
     "name": "Tolu Smith",
     "team": "DET",
     "status": "Day-To-Day",
     "short": "Smith (knee) has been ruled out for Sunday's game against Portland.",
     "relevant": false
-  },
-  "3908845": {
-    "name": "John Collins",
-    "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
-    "relevant": true
   },
   "2990962": {
     "name": "Taurean Prince",
@@ -404,6 +404,13 @@
     "status": "Out",
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
+  },
+  "4591725": {
+    "name": "Ryan Rollins",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Rollins registered 21 points (9-24 FG, 2-9 3Pt, 1-1 FT), five rebounds, four assists and two steals over 37 minutes during Wednesday's 104-96 loss to Minnesota.",
+    "relevant": true
   },
   "4432848": {
     "name": "Jaime Jaquez Jr.",
