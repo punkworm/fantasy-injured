@@ -209,6 +209,27 @@
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
   },
+  "6589": {
+    "name": "Draymond Green",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+    "relevant": null
+  },
+  "3213": {
+    "name": "Al Horford",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+    "relevant": false
+  },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
+    "relevant": true
+  },
   "4897262": {
     "name": "Will Richard",
     "team": "GS",
@@ -216,32 +237,11 @@
     "short": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
     "relevant": false
   },
-  "3975": {
-    "name": "Stephen Curry",
-    "team": "GS",
-    "status": "Out",
-    "short": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
-    "relevant": true
-  },
-  "6589": {
-    "name": "Draymond Green",
-    "team": "GS",
-    "status": "Out",
-    "short": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
-    "relevant": null
-  },
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
     "status": "Out",
     "short": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
-    "relevant": false
-  },
-  "3213": {
-    "name": "Al Horford",
-    "team": "GS",
-    "status": "Out",
-    "short": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
     "relevant": false
   },
   "4432171": {
