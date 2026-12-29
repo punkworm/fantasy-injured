@@ -576,9 +576,9 @@
   "3917376": {
     "name": "Jaylen Brown",
     "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
-    "relevant": null
+    "status": "Out",
+    "short": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
+    "relevant": true
   },
   "3059318": {
     "name": "Joel Embiid",
@@ -620,13 +620,6 @@
     "team": "PHX",
     "status": "Out",
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
-    "relevant": null
-  },
-  "6606": {
-    "name": "Damian Lillard",
-    "team": "POR",
-    "status": "Out",
-    "short": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
     "relevant": null
   },
   "5105565": {
