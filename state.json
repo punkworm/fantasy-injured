@@ -202,6 +202,13 @@
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
   },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Out",
+    "short": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
+    "relevant": true
+  },
   "6589": {
     "name": "Draymond Green",
     "team": "GS",
@@ -222,13 +229,6 @@
     "status": "Out",
     "short": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
     "relevant": false
-  },
-  "3975": {
-    "name": "Stephen Curry",
-    "team": "GS",
-    "status": "Out",
-    "short": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
-    "relevant": true
   },
   "4432171": {
     "name": "Moses Moody",
