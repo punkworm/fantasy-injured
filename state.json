@@ -1,4 +1,11 @@
 {
+  "2490149": {
+    "name": "CJ McCollum",
+    "team": "ATL",
+    "status": "Out",
+    "short": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
+    "relevant": null
+  },
   "4712863": {
     "name": "Mouhamed Gueye",
     "team": "ATL",
@@ -26,13 +33,6 @@
     "status": "Day-To-Day",
     "short": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
     "relevant": false
-  },
-  "2490149": {
-    "name": "CJ McCollum",
-    "team": "ATL",
-    "status": "Out",
-    "short": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
-    "relevant": null
   },
   "4873201": {
     "name": "Asa Newell",
