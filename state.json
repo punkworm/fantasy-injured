@@ -181,6 +181,20 @@
     "short": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
     "relevant": false
   },
+  "4397882": {
+    "name": "Tolu Smith",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "short": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
+    "relevant": false
+  },
+  "4433621": {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "short": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
+    "relevant": true
+  },
   "3908845": {
     "name": "John Collins",
     "team": "DET",
@@ -188,26 +202,12 @@
     "short": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports.",
     "relevant": true
   },
-  "4397882": {
-    "name": "Tolu Smith",
-    "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Smith (knee) has been ruled out for Sunday's game against Portland.",
-    "relevant": false
-  },
   "2990962": {
     "name": "Taurean Prince",
     "team": "DET",
     "status": "Out",
     "short": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
     "relevant": false
-  },
-  "4433621": {
-    "name": "Jalen Duren",
-    "team": "DET",
-    "status": "Out",
-    "short": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
-    "relevant": true
   },
   "4432166": {
     "name": "Cade Cunningham",
