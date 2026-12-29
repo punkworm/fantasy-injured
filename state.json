@@ -62,13 +62,6 @@
     "short": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
     "relevant": null
   },
-  "4433249": {
-    "name": "Moussa Diabate",
-    "team": "CHA",
-    "status": "Out",
-    "short": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
-    "relevant": true
-  },
   "4396971": {
     "name": "Naz Reid",
     "team": "CHA",
@@ -265,25 +258,11 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
-  "5075626": {
-    "name": "Baba Miller",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
-    "relevant": null
-  },
-  "4432170": {
-    "name": "Isaiah Jackson",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
-    "relevant": false
-  },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
+    "status": "Out",
+    "short": "Garland (ankle) has been ruled out for Tuesday's game at Indiana.",
     "relevant": true
   },
   "6580": {
