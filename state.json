@@ -146,6 +146,13 @@
     "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
+  "4066648": {
+    "name": "Rui Hachimura",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
+    "relevant": true
+  },
   "4698719": {
     "name": "Trevon Brazile",
     "team": "DEN",
@@ -159,13 +166,6 @@
     "status": "Out",
     "short": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
     "relevant": false
-  },
-  "4066648": {
-    "name": "Rui Hachimura",
-    "team": "DEN",
-    "status": "Day-To-Day",
-    "short": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
-    "relevant": true
   },
   "4397882": {
     "name": "Tolu Smith",
