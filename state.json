@@ -307,25 +307,25 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
-  "4432170": {
-    "name": "Isaiah Jackson",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",
-    "relevant": false
-  },
   "5075626": {
     "name": "Baba Miller",
     "team": "LAC",
     "status": "Day-To-Day",
-    "short": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+    "short": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
     "relevant": null
+  },
+  "4432170": {
+    "name": "Isaiah Jackson",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
+    "relevant": false
   },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
     "status": "Day-To-Day",
-    "short": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+    "short": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
     "relevant": true
   },
   "6580": {
@@ -622,18 +622,18 @@
     "short": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
     "relevant": null
   },
+  "6606": {
+    "name": "Damian Lillard",
+    "team": "POR",
+    "status": "Out",
+    "short": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
+    "relevant": null
+  },
   "5105565": {
     "name": "Donovan Clingan",
     "team": "POR",
     "status": "Day-To-Day",
     "short": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
-    "relevant": null
-  },
-  "6606": {
-    "name": "Damian Lillard",
-    "team": "POR",
-    "status": "Out",
-    "short": "Lillard (calf) is questionable to play in Tuesday's game against the Nets.",
     "relevant": null
   },
   "4578893": {
