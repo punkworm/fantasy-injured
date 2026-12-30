@@ -461,6 +461,13 @@
     "short": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
     "relevant": true
   },
+  "5289900": {
+    "name": "Mohamed Diawara",
+    "team": "NY",
+    "status": "Out",
+    "short": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz.",
+    "relevant": false
+  },
   "4431823": {
     "name": "Miles McBride",
     "team": "NY",
@@ -474,13 +481,6 @@
     "status": "Day-To-Day",
     "short": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
     "relevant": null
-  },
-  "5289900": {
-    "name": "Mohamed Diawara",
-    "team": "NY",
-    "status": "Out",
-    "short": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
-    "relevant": false
   },
   "4900671": {
     "name": "Ajay Mitchell",
@@ -580,19 +580,19 @@
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
     "relevant": null
   },
+  "5041953": {
+    "name": "Koa Peat",
+    "team": "PHX",
+    "status": "Out",
+    "short": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.",
+    "relevant": false
+  },
   "3155526": {
     "name": "Dillon Brooks",
     "team": "PHX",
     "status": "Out",
     "short": "Brooks (knee) is out for Wednesday's game against the 76ers.",
     "relevant": null
-  },
-  "5041953": {
-    "name": "Koa Peat",
-    "team": "PHX",
-    "status": "Out",
-    "short": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
-    "relevant": false
   },
   "4701232": {
     "name": "Mark Williams",
@@ -650,6 +650,20 @@
     "short": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
     "relevant": null
   },
+  "5101845": {
+    "name": "Jayden Quaintance",
+    "team": "SA",
+    "status": "Out",
+    "short": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets.",
+    "relevant": false
+  },
+  "4395723": {
+    "name": "Keldon Johnson",
+    "team": "SA",
+    "status": "Out",
+    "short": "Johnson (hamstring) won't play Thursday against the Hornets.",
+    "relevant": false
+  },
   "5105337": {
     "name": "Maliq Brown",
     "team": "SA",
@@ -657,26 +671,12 @@
     "short": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
     "relevant": null
   },
-  "5101845": {
-    "name": "Jayden Quaintance",
-    "team": "SA",
-    "status": "Out",
-    "short": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-    "relevant": false
-  },
   "4066259": {
     "name": "De'Aaron Fox",
     "team": "SA",
     "status": "Out",
     "short": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": true
-  },
-  "4395723": {
-    "name": "Keldon Johnson",
-    "team": "SA",
-    "status": "Out",
-    "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-    "relevant": false
   },
   "4395724": {
     "name": "Immanuel Quickley",
