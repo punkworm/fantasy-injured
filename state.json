@@ -699,11 +699,18 @@
     "short": "Peterson (adductor) will be re-evaluated in one week.",
     "relevant": true
   },
+  "5144126": {
+    "name": "Will Riley",
+    "team": "WSH",
+    "status": "Out",
+    "short": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+    "relevant": false
+  },
   "5174563": {
     "name": "Kyshawn George",
     "team": "WSH",
     "status": "Out",
-    "short": "George (groin) is questionable for Wednesday's game against Toronto.",
+    "short": "George (groin) has been ruled out for Wednesday's game against Toronto.",
     "relevant": true
   },
   "5105841": {
@@ -711,13 +718,6 @@
     "team": "WSH",
     "status": "Day-To-Day",
     "short": "Okpara (illness) is available for Friday's game against Toronto.",
-    "relevant": null
-  },
-  "5144126": {
-    "name": "Will Riley",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
     "relevant": null
   },
   "3102531": {
