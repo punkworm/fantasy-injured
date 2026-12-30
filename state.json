@@ -307,11 +307,25 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "5075626": {
+    "name": "Baba Miller",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
+    "relevant": null
+  },
+  "5254165": {
+    "name": "Keaton Wagler",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com.",
+    "relevant": null
+  },
   "4396907": {
     "name": "Darius Garland",
     "team": "LAC",
     "status": "Out",
-    "short": "Garland (ankle) has been ruled out for Tuesday's game at Indiana.",
+    "short": "Garland (ankle) is questionable for Thursday's game in Cleveland.",
     "relevant": true
   },
   "6580": {
@@ -458,7 +472,7 @@
     "name": "Michael Porter Jr.",
     "team": "NO",
     "status": "Out",
-    "short": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
+    "short": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
     "relevant": true
   },
   "4397136": {
