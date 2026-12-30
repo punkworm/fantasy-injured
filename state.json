@@ -720,6 +720,13 @@
     "short": "Peterson (adductor) will be re-evaluated in one week.",
     "relevant": true
   },
+  "6589": {
+    "name": "Draymond Green",
+    "team": "WSH",
+    "status": "Out",
+    "short": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
+    "relevant": null
+  },
   "5144126": {
     "name": "Will Riley",
     "team": "WSH",
@@ -754,13 +761,6 @@
     "status": "Out",
     "short": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
     "relevant": false
-  },
-  "6589": {
-    "name": "Draymond Green",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
-    "relevant": null
   },
   "4997537": {
     "name": "Tristan Vukcevic",
