@@ -219,9 +219,9 @@
   "4433192": {
     "name": "Tari Eason",
     "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
-    "relevant": null
+    "status": "Out",
+    "short": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
+    "relevant": true
   },
   "4396993": {
     "name": "Tyrese Haliburton",
