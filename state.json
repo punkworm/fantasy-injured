@@ -139,19 +139,19 @@
     "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
+  "4066648": {
+    "name": "Rui Hachimura",
+    "team": "DEN",
+    "status": "Out",
+    "short": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
+    "relevant": true
+  },
   "3936099": {
     "name": "Derrick Jones Jr.",
     "team": "DEN",
     "status": "Out",
     "short": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
     "relevant": false
-  },
-  "4066648": {
-    "name": "Rui Hachimura",
-    "team": "DEN",
-    "status": "Out",
-    "short": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
-    "relevant": true
   },
   "4698719": {
     "name": "Trevon Brazile",
