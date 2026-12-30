@@ -699,19 +699,12 @@
     "short": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "4432586": {
-    "name": "Nate Bittle",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.",
-    "relevant": null
-  },
   "4395724": {
     "name": "Immanuel Quickley",
     "team": "TOR",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
-    "relevant": null
+    "relevant": true
   },
   "4433134": {
     "name": "Scottie Barnes",
