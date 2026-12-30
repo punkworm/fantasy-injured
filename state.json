@@ -181,6 +181,20 @@
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
   },
+  "4066436": {
+    "name": "De'Anthony Melton",
+    "team": "GS",
+    "status": "Out",
+    "short": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
+    "relevant": false
+  },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Out",
+    "short": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
+    "relevant": true
+  },
   "6583": {
     "name": "Anthony Davis",
     "team": "GS",
@@ -188,32 +202,11 @@
     "short": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
     "relevant": true
   },
-  "3213": {
-    "name": "Al Horford",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-    "relevant": false
-  },
-  "3975": {
-    "name": "Stephen Curry",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
-    "relevant": true
-  },
   "4897262": {
     "name": "Will Richard",
     "team": "GS",
     "status": "Day-To-Day",
     "short": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-    "relevant": false
-  },
-  "4066436": {
-    "name": "De'Anthony Melton",
-    "team": "GS",
-    "status": "Out",
-    "short": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
     "relevant": false
   },
   "6430": {
