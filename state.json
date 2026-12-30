@@ -181,6 +181,13 @@
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
   },
+  "4897262": {
+    "name": "Will Richard",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Richard (back) is listed as questionable for Wednesday's game against the Rockets.",
+    "relevant": false
+  },
   "4066436": {
     "name": "De'Anthony Melton",
     "team": "GS",
@@ -201,13 +208,6 @@
     "status": "Out",
     "short": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
     "relevant": true
-  },
-  "4897262": {
-    "name": "Will Richard",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-    "relevant": false
   },
   "6430": {
     "name": "Jimmy Butler III",
