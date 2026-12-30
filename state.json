@@ -324,9 +324,16 @@
   "4591725": {
     "name": "Ryan Rollins",
     "team": "MIL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
     "relevant": true
+  },
+  "3134907": {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "short": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
+    "relevant": false
   },
   "4432848": {
     "name": "Jaime Jaquez Jr.",
@@ -334,13 +341,6 @@
     "status": "Out",
     "short": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.",
     "relevant": true
-  },
-  "3134907": {
-    "name": "Kyle Kuzma",
-    "team": "MIL",
-    "status": "Out",
-    "short": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
-    "relevant": false
   },
   "3133628": {
     "name": "Myles Turner",
