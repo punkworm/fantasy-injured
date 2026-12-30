@@ -73,7 +73,7 @@
     "name": "Jaylon Tyson",
     "team": "CLE",
     "status": "Out",
-    "short": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
+    "short": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers.",
     "relevant": false
   },
   "5106268": {
@@ -159,13 +159,6 @@
     "status": "Day-To-Day",
     "short": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
     "relevant": null
-  },
-  "4397882": {
-    "name": "Tolu Smith",
-    "team": "DET",
-    "status": "Day-To-Day",
-    "short": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
-    "relevant": false
   },
   "3908845": {
     "name": "John Collins",
@@ -482,6 +475,13 @@
     "short": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
     "relevant": null
   },
+  "4433255": {
+    "name": "Chet Holmgren",
+    "team": "OKC",
+    "status": "Out",
+    "short": "Holmgren (knee) is out for Thursday's game against the Heat.",
+    "relevant": true
+  },
   "4900671": {
     "name": "Ajay Mitchell",
     "team": "OKC",
@@ -508,13 +508,6 @@
     "team": "OKC",
     "status": "Out",
     "short": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
-    "relevant": true
-  },
-  "4433255": {
-    "name": "Chet Holmgren",
-    "team": "OKC",
-    "status": "Out",
-    "short": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
     "relevant": true
   },
   "4566434": {
