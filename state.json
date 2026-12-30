@@ -384,19 +384,19 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "3134907": {
+    "name": "Kyle Kuzma",
+    "team": "MIL",
+    "status": "Out",
+    "short": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
+    "relevant": false
+  },
   "4591725": {
     "name": "Ryan Rollins",
     "team": "MIL",
     "status": "Day-To-Day",
     "short": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
     "relevant": true
-  },
-  "3134907": {
-    "name": "Kyle Kuzma",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
-    "relevant": false
   },
   "4432848": {
     "name": "Jaime Jaquez Jr.",
