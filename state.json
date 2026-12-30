@@ -184,9 +184,9 @@
   "3134903": {
     "name": "Gary Payton II",
     "team": "GS",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Payton (knee) is questionable for Wednesday's game against Houston.",
-    "relevant": null
+    "relevant": false
   },
   "4897262": {
     "name": "Will Richard",
