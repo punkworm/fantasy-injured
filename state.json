@@ -230,6 +230,13 @@
     "short": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
     "relevant": true
   },
+  "5105553": {
+    "name": "Julian Phillips",
+    "team": "HOU",
+    "status": "Day-To-Day",
+    "short": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
+    "relevant": null
+  },
   "4433192": {
     "name": "Tari Eason",
     "team": "HOU",
@@ -405,12 +412,19 @@
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "4278104": {
+    "name": "Michael Porter Jr.",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
+    "relevant": null
+  },
   "4397136": {
     "name": "Saddiq Bey",
     "team": "NO",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
-    "relevant": null
+    "relevant": true
   },
   "3914044": {
     "name": "Landry Shamet",
