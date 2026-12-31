@@ -97,6 +97,13 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "6442": {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",
+    "relevant": true
+  },
   "5041939": {
     "name": "Cooper Flagg",
     "team": "DAL",
@@ -123,13 +130,6 @@
     "team": "DAL",
     "status": "Out",
     "short": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat.",
-    "relevant": true
-  },
-  "6442": {
-    "name": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
     "relevant": true
   },
   "5105806": {
