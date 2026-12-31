@@ -667,7 +667,7 @@
   "4395724": {
     "name": "Immanuel Quickley",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
     "relevant": true
   },
@@ -720,19 +720,19 @@
     "short": "Peterson (adductor) will be re-evaluated in one week.",
     "relevant": true
   },
+  "5144126": {
+    "name": "Will Riley",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+    "relevant": false
+  },
   "6589": {
     "name": "Draymond Green",
     "team": "WSH",
     "status": "Out",
     "short": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
     "relevant": null
-  },
-  "5144126": {
-    "name": "Will Riley",
-    "team": "WSH",
-    "status": "Out",
-    "short": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
-    "relevant": false
   },
   "5174563": {
     "name": "Kyshawn George",
