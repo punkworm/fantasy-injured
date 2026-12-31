@@ -223,24 +223,24 @@
     "short": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
     "relevant": true
   },
-  "4433192": {
-    "name": "Tari Eason",
-    "team": "HOU",
-    "status": "Out",
-    "short": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
-    "relevant": true
-  },
   "2991230": {
     "name": "Fred VanVleet",
     "team": "HOU",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
     "relevant": null
+  },
+  "4433192": {
+    "name": "Tari Eason",
+    "team": "HOU",
+    "status": "Day-To-Day",
+    "short": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
+    "relevant": true
   },
   "3202": {
     "name": "Kevin Durant",
     "team": "HOU",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Durant (rest) is out for Wednesday's game against the Warriors.",
     "relevant": true
   },
