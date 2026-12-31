@@ -482,6 +482,27 @@
     "short": "Porter (illness) is questionable for Thursday's game against the Lakers.",
     "relevant": true
   },
+  "3914044": {
+    "name": "Landry Shamet",
+    "team": "NY",
+    "status": "Out",
+    "short": "Shamet (calf) is available for Wednesday's game at Utah.",
+    "relevant": false
+  },
+  "3934672": {
+    "name": "Jalen Brunson",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Brunson (neck) is listed as questionable for Thursday's game against the Suns.",
+    "relevant": null
+  },
+  "3934719": {
+    "name": "OG Anunoby",
+    "team": "NY",
+    "status": "Out",
+    "short": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+    "relevant": true
+  },
   "4431823": {
     "name": "Miles McBride",
     "team": "NY",
