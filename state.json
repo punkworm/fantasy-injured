@@ -808,8 +808,22 @@
     "name": "Will Riley",
     "team": "WSH",
     "status": "Day-To-Day",
-    "short": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+    "short": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
     "relevant": false
+  },
+  "5160992": {
+    "name": "Alex Sarr",
+    "team": "WSH",
+    "status": "Day-To-Day",
+    "short": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
+    "relevant": null
+  },
+  "5174563": {
+    "name": "Kyshawn George",
+    "team": "WSH",
+    "status": "Out",
+    "short": "George (right groin strain) is out for Friday's game against the Spurs.",
+    "relevant": true
   },
   "6589": {
     "name": "Draymond Green",
@@ -817,13 +831,6 @@
     "status": "Out",
     "short": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
     "relevant": null
-  },
-  "5174563": {
-    "name": "Kyshawn George",
-    "team": "WSH",
-    "status": "Out",
-    "short": "George (groin) has been ruled out for Wednesday's game against Toronto.",
-    "relevant": true
   },
   "3102531": {
     "name": "Kristaps Porzingis",
