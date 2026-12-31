@@ -181,26 +181,33 @@
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
   },
-  "4709138": {
-    "name": "Brandin Podziemski",
+  "3134903": {
+    "name": "Gary Payton II",
     "team": "GS",
     "status": "Day-To-Day",
-    "short": "Podziemski slowly limped to the locker room during Wednesday's game against the Rockets after favoring his hip area, Anthony Slater of ESPN.com reports.",
-    "relevant": null
+    "short": "Payton (knee) is out for Wednesday's game against the Rockets.",
+    "relevant": false
+  },
+  "6583": {
+    "name": "Anthony Davis",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+    "relevant": true
   },
   "3975": {
     "name": "Stephen Curry",
     "team": "GS",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
     "relevant": true
   },
-  "3134903": {
-    "name": "Gary Payton II",
+  "4709138": {
+    "name": "Brandin Podziemski",
     "team": "GS",
-    "status": "Out",
-    "short": "Payton (knee) is out for Wednesday's game against the Rockets.",
-    "relevant": false
+    "status": "Day-To-Day",
+    "short": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
+    "relevant": null
   },
   "4066436": {
     "name": "De'Anthony Melton",
@@ -208,13 +215,6 @@
     "status": "Out",
     "short": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
     "relevant": false
-  },
-  "6583": {
-    "name": "Anthony Davis",
-    "team": "GS",
-    "status": "Out",
-    "short": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-    "relevant": true
   },
   "6430": {
     "name": "Jimmy Butler III",
