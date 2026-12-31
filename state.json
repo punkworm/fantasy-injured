@@ -615,6 +615,13 @@
     "short": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
     "relevant": null
   },
+  "4395650": {
+    "name": "Leaky Black",
+    "team": "SAC",
+    "status": "Out",
+    "short": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets.",
+    "relevant": false
+  },
   "3137259": {
     "name": "Gabe Vincent",
     "team": "SAC",
@@ -635,13 +642,6 @@
     "status": "Out",
     "short": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
     "relevant": true
-  },
-  "4395650": {
-    "name": "Leaky Black",
-    "team": "SAC",
-    "status": "Out",
-    "short": "Black (ankle) won't play in Tuesday's game against the 76ers.",
-    "relevant": false
   },
   "3907387": {
     "name": "Ben Simmons",
