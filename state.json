@@ -104,6 +104,20 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "3138160": {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
+    "relevant": null
+  },
+  "4278049": {
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
+    "relevant": null
+  },
   "6442": {
     "name": "Kyrie Irving",
     "team": "DAL",
@@ -244,25 +258,11 @@
     "short": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
     "relevant": true
   },
-  "2991230": {
-    "name": "Fred VanVleet",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
-    "relevant": null
-  },
   "4433192": {
     "name": "Tari Eason",
     "team": "HOU",
     "status": "Day-To-Day",
     "short": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
-    "relevant": true
-  },
-  "3202": {
-    "name": "Kevin Durant",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Durant (rest) is out for Wednesday's game against the Warriors.",
     "relevant": true
   },
   "5105553": {
