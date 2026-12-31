@@ -1,4 +1,11 @@
 {
+  "3146557": {
+    "name": "Jock Landale",
+    "team": "ATL",
+    "status": "Out",
+    "short": "Landale (knee) has been ruled out for Thursday's game against the Bucks.",
+    "relevant": false
+  },
   "4712863": {
     "name": "Mouhamed Gueye",
     "team": "ATL",
@@ -272,13 +279,6 @@
     "short": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
     "relevant": false
   },
-  "2530530": {
-    "name": "T.J. McConnell",
-    "team": "IND",
-    "status": "Day-To-Day",
-    "short": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
-    "relevant": null
-  },
   "4396993": {
     "name": "Tyrese Haliburton",
     "team": "IND",
@@ -298,13 +298,6 @@
     "team": "LAC",
     "status": "Out",
     "short": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-    "relevant": null
-  },
-  "5254165": {
-    "name": "Keaton Wagler",
-    "team": "LAC",
-    "status": "Day-To-Day",
-    "short": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com.",
     "relevant": null
   },
   "4396907": {
@@ -475,18 +468,32 @@
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
   },
-  "4278104": {
-    "name": "Michael Porter Jr.",
+  "4277813": {
+    "name": "Herbert Jones",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
+    "short": "Jones is not listed in the starting lineup for Sunday's game against the Kings, Matt George of ABC 10 Sacramento reports.",
+    "relevant": null
+  },
+  "4395628": {
+    "name": "Zion Williamson",
+    "team": "NO",
+    "status": "Out",
+    "short": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
     "relevant": true
   },
   "4397136": {
     "name": "Saddiq Bey",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+    "short": "Bey (illness) is questionable for Thursday's game against the Lakers.",
+    "relevant": true
+  },
+  "4278104": {
+    "name": "Michael Porter Jr.",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Porter (illness) is questionable for Thursday's game against the Lakers.",
     "relevant": true
   },
   "4431823": {
