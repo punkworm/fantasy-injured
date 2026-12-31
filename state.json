@@ -709,9 +709,9 @@
   "4397077": {
     "name": "Jaxson Hayes",
     "team": "UTAH",
-    "status": "Day-To-Day",
-    "short": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
-    "relevant": null
+    "status": "Out",
+    "short": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
+    "relevant": false
   },
   "3102530": {
     "name": "Jusuf Nurkic",
