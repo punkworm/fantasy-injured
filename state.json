@@ -618,9 +618,23 @@
   "3137259": {
     "name": "Gabe Vincent",
     "team": "SAC",
+    "status": "Out",
+    "short": "Vincent (knee) is on the inactive list for Thursday's game against the Nets.",
+    "relevant": false
+  },
+  "4065732": {
+    "name": "De'Andre Hunter",
+    "team": "SAC",
     "status": "Day-To-Day",
-    "short": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
+    "short": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness.",
     "relevant": null
+  },
+  "4594327": {
+    "name": "Keegan Murray",
+    "team": "SAC",
+    "status": "Out",
+    "short": "Murray (ankle) is listed as questionable for Thursday's game against the Nets.",
+    "relevant": true
   },
   "4395650": {
     "name": "Leaky Black",
@@ -628,13 +642,6 @@
     "status": "Out",
     "short": "Black (ankle) won't play in Tuesday's game against the 76ers.",
     "relevant": false
-  },
-  "4594327": {
-    "name": "Keegan Murray",
-    "team": "SAC",
-    "status": "Out",
-    "short": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
-    "relevant": true
   },
   "3907387": {
     "name": "Ben Simmons",
