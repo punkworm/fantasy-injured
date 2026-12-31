@@ -181,18 +181,18 @@
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
   },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Out",
+    "short": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
+    "relevant": true
+  },
   "3134903": {
     "name": "Gary Payton II",
     "team": "GS",
     "status": "Out",
     "short": "Payton (knee) is out for Wednesday's game against the Rockets.",
-    "relevant": false
-  },
-  "4897262": {
-    "name": "Will Richard",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Richard (back) is listed as questionable for Wednesday's game against the Rockets.",
     "relevant": false
   },
   "4066436": {
@@ -201,13 +201,6 @@
     "status": "Out",
     "short": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
     "relevant": false
-  },
-  "3975": {
-    "name": "Stephen Curry",
-    "team": "GS",
-    "status": "Out",
-    "short": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
-    "relevant": true
   },
   "6583": {
     "name": "Anthony Davis",
