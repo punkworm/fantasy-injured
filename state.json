@@ -69,6 +69,13 @@
     "short": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
     "relevant": null
   },
+  "5105555": {
+    "name": "Tobe Awaka",
+    "team": "CHI",
+    "status": "Day-To-Day",
+    "short": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons.",
+    "relevant": null
+  },
   "4397189": {
     "name": "Jalen Smith",
     "team": "CHI",
@@ -90,19 +97,19 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5041939": {
+    "name": "Cooper Flagg",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.",
+    "relevant": null
+  },
   "4683688": {
     "name": "Dereck Lively II",
     "team": "DAL",
     "status": "Out",
     "short": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
     "relevant": false
-  },
-  "5041939": {
-    "name": "Cooper Flagg",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
-    "relevant": null
   },
   "5106040": {
     "name": "Tobi Lawal",
@@ -719,6 +726,13 @@
     "status": "Out",
     "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
     "relevant": true
+  },
+  "4433618": {
+    "name": "Harrison Ingram",
+    "team": "UTAH",
+    "status": "Day-To-Day",
+    "short": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports.",
+    "relevant": null
   },
   "4397077": {
     "name": "Jaxson Hayes",
