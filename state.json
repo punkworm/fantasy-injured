@@ -265,6 +265,13 @@
     "short": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
     "relevant": null
   },
+  "4592829": {
+    "name": "Quenton Jackson",
+    "team": "IND",
+    "status": "Out",
+    "short": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports.",
+    "relevant": false
+  },
   "2530530": {
     "name": "T.J. McConnell",
     "team": "IND",
@@ -279,13 +286,6 @@
     "short": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
     "relevant": true
   },
-  "4592829": {
-    "name": "Quenton Jackson",
-    "team": "IND",
-    "status": "Out",
-    "short": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
-    "relevant": false
-  },
   "4433076": {
     "name": "Ben Sheppard",
     "team": "IND",
@@ -297,7 +297,7 @@
     "name": "Baba Miller",
     "team": "LAC",
     "status": "Out",
-    "short": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers.",
+    "short": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
     "relevant": null
   },
   "5254165": {
