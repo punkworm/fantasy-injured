@@ -318,7 +318,7 @@
     "name": "Walker Kessler",
     "team": "LAL",
     "status": "Out",
-    "short": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports.",
+    "short": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
     "relevant": null
   },
   "4702972": {
@@ -608,13 +608,6 @@
     "short": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix.",
     "relevant": null
   },
-  "1966": {
-    "name": "LeBron James",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
-    "relevant": null
-  },
   "3059318": {
     "name": "Joel Embiid",
     "team": "PHI",
@@ -804,6 +797,13 @@
     "short": "Peterson (adductor) will be re-evaluated in one week.",
     "relevant": true
   },
+  "4997537": {
+    "name": "Tristan Vukcevic",
+    "team": "WSH",
+    "status": "Out",
+    "short": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",
+    "relevant": false
+  },
   "3102531": {
     "name": "Kristaps Porzingis",
     "team": "WSH",
@@ -844,13 +844,6 @@
     "team": "WSH",
     "status": "Out",
     "short": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
-    "relevant": false
-  },
-  "4997537": {
-    "name": "Tristan Vukcevic",
-    "team": "WSH",
-    "status": "Out",
-    "short": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
     "relevant": false
   },
   "4432907": {
