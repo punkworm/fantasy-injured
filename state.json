@@ -454,18 +454,18 @@
     "short": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
     "relevant": true
   },
+  "4431823": {
+    "name": "Miles McBride",
+    "team": "NY",
+    "status": "Out",
+    "short": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports.",
+    "relevant": false
+  },
   "5289900": {
     "name": "Mohamed Diawara",
     "team": "NY",
     "status": "Out",
     "short": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz.",
-    "relevant": false
-  },
-  "4431823": {
-    "name": "Miles McBride",
-    "team": "NY",
-    "status": "Out",
-    "short": "McBride (groin) is out for Wednesday's game against the Jazz.",
     "relevant": false
   },
   "4838721": {
