@@ -472,14 +472,14 @@
     "name": "Herbert Jones",
     "team": "NO",
     "status": "Out",
-    "short": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
+    "short": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
     "relevant": false
   },
   "4278104": {
     "name": "Michael Porter Jr.",
     "team": "NO",
     "status": "Out",
-    "short": "Porter (illness) is questionable for Thursday's game against the Lakers.",
+    "short": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
     "relevant": true
   },
   "4395628": {
@@ -627,6 +627,13 @@
     "team": "PHI",
     "status": "Out",
     "short": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+    "relevant": null
+  },
+  "3907497": {
+    "name": "Dejounte Murray",
+    "team": "PHX",
+    "status": "Day-To-Day",
+    "short": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks.",
     "relevant": null
   },
   "5041953": {
