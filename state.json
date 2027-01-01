@@ -111,13 +111,6 @@
     "short": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": null
   },
-  "4683747": {
-    "name": "Jaylon Tyson",
-    "team": "CLE",
-    "status": "Out",
-    "short": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.",
-    "relevant": false
-  },
   "4066328": {
     "name": "Jarrett Allen",
     "team": "CLE",
@@ -131,6 +124,13 @@
     "status": "Day-To-Day",
     "short": "",
     "relevant": null
+  },
+  "4683747": {
+    "name": "Jaylon Tyson",
+    "team": "CLE",
+    "status": "Out",
+    "short": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers.",
+    "relevant": false
   },
   "5106268": {
     "name": "Nae'Qwan Tomlin",
