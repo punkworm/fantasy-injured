@@ -41,19 +41,26 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
-  "4065648": {
-    "name": "Jayson Tatum",
+  "4351852": {
+    "name": "Mitchell Robinson",
     "team": "BOS",
     "status": "Day-To-Day",
-    "short": "Tatum finished Wednesday's 115-100 win over Chicago with 24 points (6-14 FG, 2-8 3Pt, 10-13 FT), six rebounds, 10 assists, one steal and one block in 35 minutes.",
+    "short": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
     "relevant": null
   },
   "4433188": {
     "name": "Devin Carter",
     "team": "BOS",
     "status": "Day-To-Day",
-    "short": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
+    "short": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
     "relevant": false
+  },
+  "4065648": {
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "status": "Day-To-Day",
+    "short": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports.",
+    "relevant": null
   },
   "5279130": {
     "name": "Nolan Traore",
@@ -464,9 +471,16 @@
   "4277813": {
     "name": "Herbert Jones",
     "team": "NO",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
-    "relevant": null
+    "relevant": false
+  },
+  "4278104": {
+    "name": "Michael Porter Jr.",
+    "team": "NO",
+    "status": "Out",
+    "short": "Porter (illness) is questionable for Thursday's game against the Lakers.",
+    "relevant": true
   },
   "4395628": {
     "name": "Zion Williamson",
@@ -480,13 +494,6 @@
     "team": "NO",
     "status": "Day-To-Day",
     "short": "Bey (illness) is questionable for Thursday's game against the Lakers.",
-    "relevant": true
-  },
-  "4278104": {
-    "name": "Michael Porter Jr.",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Porter (illness) is questionable for Thursday's game against the Lakers.",
     "relevant": true
   },
   "3914044": {
@@ -755,11 +762,18 @@
     "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
     "relevant": true
   },
+  "4432811": {
+    "name": "Josh Green",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
+    "relevant": false
+  },
   "4873138": {
     "name": "Ace Bailey",
     "team": "UTAH",
     "status": "Out",
-    "short": "Bailey logged 12 points (5-10 FG, 0-3 3Pt, 2-2 FT), four rebounds and five assists across 32 minutes in Wednesday's 115-111 loss to New York.",
+    "short": "Bailey (hip) won't play in Friday's game against the Celtics.",
     "relevant": true
   },
   "4397077": {
@@ -789,13 +803,6 @@
     "status": "Day-To-Day",
     "short": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports.",
     "relevant": null
-  },
-  "4432811": {
-    "name": "Josh Green",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Green (ankle) was cleared to return to practice Saturday.",
-    "relevant": false
   },
   "5041955": {
     "name": "Darryn Peterson",
