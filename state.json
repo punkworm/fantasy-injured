@@ -650,19 +650,19 @@
     "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
     "relevant": false
   },
-  "2581018": {
-    "name": "Kentavious Caldwell-Pope",
-    "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-    "relevant": null
-  },
   "5124612": {
     "name": "VJ Edgecombe",
     "team": "PHI",
-    "status": "Day-To-Day",
-    "short": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.",
-    "relevant": null
+    "status": "Out",
+    "short": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+    "relevant": true
+  },
+  "2581018": {
+    "name": "Kentavious Caldwell-Pope",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
+    "relevant": false
   },
   "4871141": {
     "name": "Ariel Hukporti",
