@@ -846,6 +846,13 @@
     "short": "Peterson (adductor) will be re-evaluated in one week.",
     "relevant": true
   },
+  "5144126": {
+    "name": "Will Riley",
+    "team": "WSH",
+    "status": "Out",
+    "short": "Riley (head) is listed as out for Friday's game against the Spurs.",
+    "relevant": false
+  },
   "6589": {
     "name": "Draymond Green",
     "team": "WSH",
@@ -866,13 +873,6 @@
     "status": "Out",
     "short": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN.",
     "relevant": true
-  },
-  "5144126": {
-    "name": "Will Riley",
-    "team": "WSH",
-    "status": "Day-To-Day",
-    "short": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
-    "relevant": false
   },
   "5174563": {
     "name": "Kyshawn George",
