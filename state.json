@@ -419,6 +419,13 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
+  "4601025": {
+    "name": "Pelle Larsson",
+    "team": "MIA",
+    "status": "Day-To-Day",
+    "short": "Larsson will come off the bench for Thursday's game against the Thunder.",
+    "relevant": null
+  },
   "2528210": {
     "name": "Tim Hardaway Jr.",
     "team": "MIA",
@@ -429,8 +436,8 @@
   "4591725": {
     "name": "Ryan Rollins",
     "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.",
+    "status": "Out",
+    "short": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.",
     "relevant": true
   },
   "3134907": {
@@ -496,6 +503,13 @@
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
   },
+  "4277813": {
+    "name": "Herbert Jones",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Jones (ankle) is listed as questionable for Saturday's game against the Heat.",
+    "relevant": false
+  },
   "4397136": {
     "name": "Saddiq Bey",
     "team": "NO",
@@ -516,13 +530,6 @@
     "status": "Day-To-Day",
     "short": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
     "relevant": true
-  },
-  "4277813": {
-    "name": "Herbert Jones",
-    "team": "NO",
-    "status": "Day-To-Day",
-    "short": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
-    "relevant": false
   },
   "3934719": {
     "name": "OG Anunoby",
