@@ -41,25 +41,25 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
-  "4351852": {
-    "name": "Mitchell Robinson",
-    "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-    "relevant": null
-  },
   "4433188": {
     "name": "Devin Carter",
     "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+    "status": "Out",
+    "short": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+    "relevant": false
+  },
+  "4351852": {
+    "name": "Mitchell Robinson",
+    "team": "BOS",
+    "status": "Out",
+    "short": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
     "relevant": false
   },
   "4065648": {
     "name": "Jayson Tatum",
     "team": "BOS",
-    "status": "Day-To-Day",
-    "short": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports.",
+    "status": "Out",
+    "short": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
     "relevant": null
   },
   "5279130": {
