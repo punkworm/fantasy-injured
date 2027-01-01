@@ -394,7 +394,7 @@
   "2528210": {
     "name": "Tim Hardaway Jr.",
     "team": "MIA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
     "relevant": false
   },
@@ -468,26 +468,26 @@
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
   },
-  "4277813": {
-    "name": "Herbert Jones",
+  "4395628": {
+    "name": "Zion Williamson",
     "team": "NO",
-    "status": "Out",
-    "short": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
-    "relevant": false
+    "status": "Day-To-Day",
+    "short": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+    "relevant": true
   },
   "4278104": {
     "name": "Michael Porter Jr.",
     "team": "NO",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
     "relevant": true
   },
-  "4395628": {
-    "name": "Zion Williamson",
+  "4277813": {
+    "name": "Herbert Jones",
     "team": "NO",
-    "status": "Out",
-    "short": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
-    "relevant": true
+    "status": "Day-To-Day",
+    "short": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
+    "relevant": false
   },
   "3934719": {
     "name": "OG Anunoby",
@@ -632,7 +632,7 @@
   "3907497": {
     "name": "Dejounte Murray",
     "team": "PHX",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
     "relevant": true
   },
