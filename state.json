@@ -317,9 +317,16 @@
   "5075626": {
     "name": "Baba Miller",
     "team": "LAC",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
     "relevant": null
+  },
+  "4396907": {
+    "name": "Darius Garland",
+    "team": "LAC",
+    "status": "Out",
+    "short": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland.",
+    "relevant": true
   },
   "6580": {
     "name": "Bradley Beal",
