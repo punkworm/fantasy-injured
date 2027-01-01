@@ -625,9 +625,9 @@
   "3907497": {
     "name": "Dejounte Murray",
     "team": "PHX",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks.",
-    "relevant": null
+    "relevant": true
   },
   "5041953": {
     "name": "Koa Peat",
