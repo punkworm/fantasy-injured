@@ -412,19 +412,19 @@
     "short": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
     "relevant": false
   },
+  "4591725": {
+    "name": "Ryan Rollins",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "short": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.",
+    "relevant": true
+  },
   "3134907": {
     "name": "Kyle Kuzma",
     "team": "MIL",
     "status": "Out",
     "short": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers.",
     "relevant": false
-  },
-  "4591725": {
-    "name": "Ryan Rollins",
-    "team": "MIL",
-    "status": "Day-To-Day",
-    "short": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
-    "relevant": true
   },
   "4432848": {
     "name": "Jaime Jaquez Jr.",
