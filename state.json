@@ -198,7 +198,7 @@
   "3936099": {
     "name": "Derrick Jones Jr.",
     "team": "DEN",
-    "status": "Day-To-Day",
+    "status": "Out",
     "short": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
     "relevant": false
   },
@@ -206,7 +206,7 @@
     "name": "Rui Hachimura",
     "team": "DEN",
     "status": "Out",
-    "short": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
+    "short": "Hachimura (illness) is listed as out for Saturday's game versus New York.",
     "relevant": true
   },
   "4698719": {
@@ -496,18 +496,25 @@
     "short": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
     "relevant": true
   },
-  "4278104": {
-    "name": "Michael Porter Jr.",
+  "4397136": {
+    "name": "Saddiq Bey",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
-    "relevant": true
+    "short": "Bey (illness) is listed as probable for Saturday's game versus Miami.",
+    "relevant": null
   },
   "4395628": {
     "name": "Zion Williamson",
     "team": "NO",
     "status": "Day-To-Day",
-    "short": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+    "short": "Williamson (back) is listed as probable for Saturday's game against the Heat.",
+    "relevant": true
+  },
+  "4278104": {
+    "name": "Michael Porter Jr.",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "short": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
     "relevant": true
   },
   "4277813": {
@@ -779,15 +786,8 @@
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
-    "relevant": null
-  },
-  "4395724": {
-    "name": "Immanuel Quickley",
-    "team": "TOR",
-    "status": "Day-To-Day",
-    "short": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+    "status": "Out",
+    "short": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
     "relevant": true
   },
   "4433134": {
