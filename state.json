@@ -489,26 +489,26 @@
     "short": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
     "relevant": true
   },
-  "2528426": {
-    "name": "Jordan Clarkson",
+  "3934719": {
+    "name": "OG Anunoby",
     "team": "NY",
-    "status": "Out",
-    "short": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
-    "relevant": false
+    "status": "Day-To-Day",
+    "short": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+    "relevant": true
   },
   "3914044": {
     "name": "Landry Shamet",
     "team": "NY",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
     "relevant": false
   },
-  "3934719": {
-    "name": "OG Anunoby",
+  "2528426": {
+    "name": "Jordan Clarkson",
     "team": "NY",
-    "status": "Out",
-    "short": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
-    "relevant": true
+    "status": "Day-To-Day",
+    "short": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
+    "relevant": false
   },
   "4431823": {
     "name": "Miles McBride",
