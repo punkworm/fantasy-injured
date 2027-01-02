@@ -751,9 +751,16 @@
   "4592479": {
     "name": "Julian Champagnie",
     "team": "SA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Champagnie is out for Friday's game against the Wizards due to rest.",
     "relevant": true
+  },
+  "4845367": {
+    "name": "Stephon Castle",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "short": "Castle is out for Friday's game against the Wizards due to rest.",
+    "relevant": null
   },
   "4395723": {
     "name": "Keldon Johnson",
@@ -761,13 +768,6 @@
     "status": "Out",
     "short": "Johnson (hamstring) is out for Friday's game against the Wizards.",
     "relevant": false
-  },
-  "4845367": {
-    "name": "Stephon Castle",
-    "team": "SA",
-    "status": "Out",
-    "short": "Castle is out for Friday's game against the Wizards due to rest.",
-    "relevant": null
   },
   "5101845": {
     "name": "Jayden Quaintance",
@@ -870,7 +870,7 @@
   "5144126": {
     "name": "Will Riley",
     "team": "WSH",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Riley (head) is listed as out for Friday's game against the Spurs.",
     "relevant": false
   },
