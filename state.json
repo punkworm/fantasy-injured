@@ -139,19 +139,19 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5041939": {
+    "name": "Cooper Flagg",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
+    "relevant": true
+  },
   "5106040": {
     "name": "Tobi Lawal",
     "team": "DAL",
     "status": "Out",
     "short": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
     "relevant": false
-  },
-  "5041939": {
-    "name": "Cooper Flagg",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
-    "relevant": null
   },
   "3138160": {
     "name": "Caleb Martin",
@@ -643,19 +643,19 @@
     "short": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
     "relevant": false
   },
+  "2581018": {
+    "name": "Kentavious Caldwell-Pope",
+    "team": "PHI",
+    "status": "Out",
+    "short": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+    "relevant": false
+  },
   "5124612": {
     "name": "VJ Edgecombe",
     "team": "PHI",
     "status": "Out",
     "short": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
     "relevant": true
-  },
-  "2581018": {
-    "name": "Kentavious Caldwell-Pope",
-    "team": "PHI",
-    "status": "Out",
-    "short": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-    "relevant": false
   },
   "4871141": {
     "name": "Ariel Hukporti",
