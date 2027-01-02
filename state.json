@@ -86,7 +86,7 @@
   "4576060": {
     "name": "Ryan Kalkbrenner",
     "team": "CHA",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Kalkbrenner (thigh) has been ruled out for Saturday's game against the Cavaliers.",
     "relevant": false
   },
@@ -132,19 +132,19 @@
     "short": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
     "relevant": null
   },
-  "4066328": {
-    "name": "Jarrett Allen",
-    "team": "CLE",
-    "status": "Out",
-    "short": "Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.",
-    "relevant": true
-  },
   "4701233": {
     "name": "Craig Porter Jr.",
     "team": "CLE",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports.",
     "relevant": false
+  },
+  "4066328": {
+    "name": "Jarrett Allen",
+    "team": "CLE",
+    "status": "Day-To-Day",
+    "short": "Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.",
+    "relevant": true
   },
   "5106261": {
     "name": "Ernest Udeh Jr.",
