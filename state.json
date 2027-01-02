@@ -139,6 +139,20 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "3138160": {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
+    "relevant": false
+  },
+  "4278049": {
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
+    "relevant": true
+  },
   "5041939": {
     "name": "Cooper Flagg",
     "team": "DAL",
@@ -152,20 +166,6 @@
     "status": "Out",
     "short": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
     "relevant": false
-  },
-  "3138160": {
-    "name": "Caleb Martin",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-    "relevant": null
-  },
-  "4278049": {
-    "name": "Daniel Gafford",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-    "relevant": null
   },
   "6442": {
     "name": "Kyrie Irving",
@@ -285,13 +285,6 @@
     "status": "Day-To-Day",
     "short": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
     "relevant": null
-  },
-  "4433192": {
-    "name": "Tari Eason",
-    "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
-    "relevant": true
   },
   "5105553": {
     "name": "Julian Phillips",
@@ -524,11 +517,18 @@
     "short": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
     "relevant": true
   },
+  "2528426": {
+    "name": "Jordan Clarkson",
+    "team": "NY",
+    "status": "Out",
+    "short": "Clarkson (foot) is out for Saturday's game versus the Nuggets.",
+    "relevant": false
+  },
   "3934719": {
     "name": "OG Anunoby",
     "team": "NY",
     "status": "Day-To-Day",
-    "short": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+    "short": "Anunoby (toe) is listed as questionable for Saturday's game versus Denver.",
     "relevant": true
   },
   "3914044": {
@@ -536,13 +536,6 @@
     "team": "NY",
     "status": "Day-To-Day",
     "short": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
-    "relevant": false
-  },
-  "2528426": {
-    "name": "Jordan Clarkson",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
     "relevant": false
   },
   "4431823": {
