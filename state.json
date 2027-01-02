@@ -41,32 +41,32 @@
     "short": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
     "relevant": null
   },
+  "4065648": {
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "status": "Day-To-Day",
+    "short": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+    "relevant": null
+  },
+  "4351852": {
+    "name": "Mitchell Robinson",
+    "team": "BOS",
+    "status": "Day-To-Day",
+    "short": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+    "relevant": false
+  },
+  "4433188": {
+    "name": "Devin Carter",
+    "team": "BOS",
+    "status": "Day-To-Day",
+    "short": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+    "relevant": false
+  },
   "4251": {
     "name": "Paul George",
     "team": "BOS",
     "status": "Day-To-Day",
     "short": "George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes.",
-    "relevant": null
-  },
-  "4433188": {
-    "name": "Devin Carter",
-    "team": "BOS",
-    "status": "Out",
-    "short": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
-    "relevant": false
-  },
-  "4351852": {
-    "name": "Mitchell Robinson",
-    "team": "BOS",
-    "status": "Out",
-    "short": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-    "relevant": false
-  },
-  "4065648": {
-    "name": "Jayson Tatum",
-    "team": "BOS",
-    "status": "Out",
-    "short": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
     "relevant": null
   },
   "5279130": {
@@ -139,24 +139,24 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
-  "3138160": {
-    "name": "Caleb Martin",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Martin (ankle) has been ruled out for Friday's game against Houston.",
-    "relevant": false
-  },
   "4278049": {
     "name": "Daniel Gafford",
     "team": "DAL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
     "relevant": true
+  },
+  "3138160": {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+    "relevant": false
   },
   "5041939": {
     "name": "Cooper Flagg",
     "team": "DAL",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Flagg (arm) won't play in Friday's game against Houston.",
     "relevant": true
   },
@@ -296,7 +296,7 @@
   "2990992": {
     "name": "Marcus Smart",
     "team": "HOU",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
     "relevant": false
   },
@@ -328,18 +328,18 @@
     "short": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
     "relevant": false
   },
+  "5075626": {
+    "name": "Baba Miller",
+    "team": "LAC",
+    "status": "Day-To-Day",
+    "short": "Miller (foot) is out for Friday's game against Toronto.",
+    "relevant": null
+  },
   "4398390": {
     "name": "Jalen Pickett",
     "team": "LAC",
     "status": "Day-To-Day",
     "short": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
-    "relevant": null
-  },
-  "5075626": {
-    "name": "Baba Miller",
-    "team": "LAC",
-    "status": "Out",
-    "short": "Miller (foot) is out for Friday's game against Toronto.",
     "relevant": null
   },
   "4396907": {
@@ -800,7 +800,7 @@
   "3134908": {
     "name": "Jakob Poeltl",
     "team": "TOR",
-    "status": "Out",
+    "status": "Day-To-Day",
     "short": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
     "relevant": true
   },
