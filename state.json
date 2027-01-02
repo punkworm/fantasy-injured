@@ -244,19 +244,19 @@
     "short": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
     "relevant": null
   },
+  "3134903": {
+    "name": "Gary Payton II",
+    "team": "GS",
+    "status": "Out",
+    "short": "Payton (knee) is out for Wednesday's game against the Rockets.",
+    "relevant": false
+  },
   "4709138": {
     "name": "Brandin Podziemski",
     "team": "GS",
     "status": "Out",
     "short": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
     "relevant": true
-  },
-  "3134903": {
-    "name": "Gary Payton II",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Payton (knee) is out for Wednesday's game against the Rockets.",
-    "relevant": false
   },
   "3975": {
     "name": "Stephen Curry",
