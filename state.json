@@ -811,33 +811,33 @@
     "short": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
     "relevant": true
   },
-  "4873138": {
-    "name": "Ace Bailey",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Bailey (hip) won't play in Friday's game against the Celtics.",
-    "relevant": true
-  },
   "4397077": {
     "name": "Jaxson Hayes",
     "team": "UTAH",
     "status": "Day-To-Day",
-    "short": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
-    "relevant": false
-  },
-  "4432811": {
-    "name": "Josh Green",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
+    "short": "Hayes (knee) is listed as questionable for Saturday's game against Oklahoma City.",
     "relevant": false
   },
   "3102530": {
     "name": "Jusuf Nurkic",
     "team": "UTAH",
     "status": "Out",
-    "short": "Nurkic (foot) has been ruled out for Friday's game against the Celtics.",
+    "short": "Nurkic (foot) has been ruled out for Saturday's game at Oklahoma City.",
     "relevant": null
+  },
+  "4873138": {
+    "name": "Ace Bailey",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Bailey (hip) has been ruled out for Saturday's game at Oklahoma City.",
+    "relevant": true
+  },
+  "4432811": {
+    "name": "Josh Green",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Green (ankle) is questionable for Saturday's game against the Thunder.",
+    "relevant": false
   },
   "4590360": {
     "name": "Chucky Hepburn",
