@@ -160,6 +160,27 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "5106040": {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Lawal (ankle) has been ruled out for Saturday's game against Atlanta.",
+    "relevant": false
+  },
+  "5041939": {
+    "name": "Cooper Flagg",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Flagg (arm) is questionable for Saturday's game against the Hawks.",
+    "relevant": true
+  },
+  "3138160": {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Martin (ankle) is listed as probable for Saturday's game against Atlanta.",
+    "relevant": false
+  },
   "4278049": {
     "name": "Daniel Gafford",
     "team": "DAL",
@@ -173,27 +194,6 @@
     "status": "Out",
     "short": "Irving (knee) is listed as doubtful for Saturday's game against the Hawks.",
     "relevant": true
-  },
-  "3138160": {
-    "name": "Caleb Martin",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Martin (ankle) has been ruled out for Friday's game against Houston.",
-    "relevant": false
-  },
-  "5041939": {
-    "name": "Cooper Flagg",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Flagg (arm) won't play in Friday's game against Houston.",
-    "relevant": true
-  },
-  "5106040": {
-    "name": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
-    "relevant": false
   },
   "4683688": {
     "name": "Dereck Lively II",
@@ -447,19 +447,12 @@
     "short": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "relevant": false
   },
-  "4601025": {
-    "name": "Pelle Larsson",
+  "3899664": {
+    "name": "Simone Fontecchio",
     "team": "MIA",
     "status": "Day-To-Day",
-    "short": "Larsson (ankle) is listed as probable for Saturday's game against the Pelicans.",
+    "short": "Fontecchio accumulated zero points (0-1 FG, 0-1 3Pt) and one rebound in four minutes during Friday's 131-85 loss to the Celtics.",
     "relevant": null
-  },
-  "2528210": {
-    "name": "Tim Hardaway Jr.",
-    "team": "MIA",
-    "status": "Day-To-Day",
-    "short": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
-    "relevant": false
   },
   "4591725": {
     "name": "Ryan Rollins",
