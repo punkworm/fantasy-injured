@@ -251,18 +251,18 @@
     "short": "Payton (knee) is out for Wednesday's game against the Rockets.",
     "relevant": false
   },
-  "3975": {
-    "name": "Stephen Curry",
-    "team": "GS",
-    "status": "Day-To-Day",
-    "short": "Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports.",
-    "relevant": true
-  },
   "4709138": {
     "name": "Brandin Podziemski",
     "team": "GS",
     "status": "Out",
     "short": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
+    "relevant": true
+  },
+  "3975": {
+    "name": "Stephen Curry",
+    "team": "GS",
+    "status": "Day-To-Day",
+    "short": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
     "relevant": true
   },
   "4066436": {
@@ -682,7 +682,7 @@
     "name": "Ja Morant",
     "team": "POR",
     "status": "Day-To-Day",
-    "short": "Morant notched 11 points (5-7 FG, 1-2 3Pt, 0-1 FT), one rebound and seven assists across 31 minutes during Tuesday's 132-118 victory over Brooklyn.",
+    "short": "Morant (illness) is listed as questionable for Saturday's game versus Boston.",
     "relevant": null
   },
   "4706557": {
