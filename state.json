@@ -188,6 +188,13 @@
     "short": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "relevant": false
   },
+  "2991139": {
+    "name": "Kris Dunn",
+    "team": "DEN",
+    "status": "Suspension",
+    "short": "Dunn is in the starting lineup for Thursday's game versus the Timberwolves.",
+    "relevant": null
+  },
   "3936099": {
     "name": "Derrick Jones Jr.",
     "team": "DEN",
@@ -208,6 +215,13 @@
     "status": "Out",
     "short": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
     "relevant": false
+  },
+  "4278562": {
+    "name": "Paul Reed",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "short": "Reed is not in the starting lineup for Wednesday's game against the Pelicans.",
+    "relevant": null
   },
   "5037878": {
     "name": "Ugonna Onyenso",
