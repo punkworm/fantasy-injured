@@ -139,20 +139,6 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
-  "3138160": {
-    "name": "Caleb Martin",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-    "relevant": false
-  },
-  "4278049": {
-    "name": "Daniel Gafford",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-    "relevant": true
-  },
   "5041939": {
     "name": "Cooper Flagg",
     "team": "DAL",
@@ -166,6 +152,20 @@
     "status": "Out",
     "short": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
     "relevant": false
+  },
+  "3138160": {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
+    "relevant": false
+  },
+  "4278049": {
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "short": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
+    "relevant": true
   },
   "6442": {
     "name": "Kyrie Irving",
@@ -517,6 +517,13 @@
     "short": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
     "relevant": true
   },
+  "3914044": {
+    "name": "Landry Shamet",
+    "team": "NY",
+    "status": "Day-To-Day",
+    "short": "Shamet (shoulder) is listed as doubtful for Saturday's game against the Nuggets.",
+    "relevant": false
+  },
   "2528426": {
     "name": "Jordan Clarkson",
     "team": "NY",
@@ -530,13 +537,6 @@
     "status": "Day-To-Day",
     "short": "Anunoby (toe) is listed as questionable for Saturday's game versus Denver.",
     "relevant": true
-  },
-  "3914044": {
-    "name": "Landry Shamet",
-    "team": "NY",
-    "status": "Day-To-Day",
-    "short": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
-    "relevant": false
   },
   "4431823": {
     "name": "Miles McBride",
