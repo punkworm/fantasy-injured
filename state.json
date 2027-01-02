@@ -282,9 +282,9 @@
   "2990992": {
     "name": "Marcus Smart",
     "team": "HOU",
-    "status": "Day-To-Day",
-    "short": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
-    "relevant": null
+    "status": "Out",
+    "short": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
+    "relevant": false
   },
   "5105553": {
     "name": "Julian Phillips",
