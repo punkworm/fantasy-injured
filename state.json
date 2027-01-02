@@ -164,7 +164,14 @@
     "name": "Daniel Gafford",
     "team": "DAL",
     "status": "Day-To-Day",
-    "short": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
+    "short": "Gafford (knee) is listed as probable for Saturday's game against the Hawks.",
+    "relevant": true
+  },
+  "6442": {
+    "name": "Kyrie Irving",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Irving (knee) is listed as doubtful for Saturday's game against the Hawks.",
     "relevant": true
   },
   "3138160": {
@@ -187,13 +194,6 @@
     "status": "Out",
     "short": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
     "relevant": false
-  },
-  "6442": {
-    "name": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Out",
-    "short": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",
-    "relevant": true
   },
   "4683688": {
     "name": "Dereck Lively II",
