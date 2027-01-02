@@ -815,21 +815,21 @@
     "name": "Ace Bailey",
     "team": "UTAH",
     "status": "Out",
-    "short": "Bailey (hip) has been ruled out for Saturday's game at Oklahoma City.",
+    "short": "Bailey (hip) won't play in Friday's game against the Celtics.",
     "relevant": true
-  },
-  "4432811": {
-    "name": "Josh Green",
-    "team": "UTAH",
-    "status": "Out",
-    "short": "Green (ankle) is questionable for Saturday's game against the Thunder.",
-    "relevant": false
   },
   "4397077": {
     "name": "Jaxson Hayes",
     "team": "UTAH",
     "status": "Day-To-Day",
     "short": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
+    "relevant": false
+  },
+  "4432811": {
+    "name": "Josh Green",
+    "team": "UTAH",
+    "status": "Out",
+    "short": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
     "relevant": false
   },
   "3102530": {
