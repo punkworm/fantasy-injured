@@ -139,11 +139,25 @@
     "short": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
     "relevant": false
   },
+  "3138160": {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+    "relevant": false
+  },
+  "4278049": {
+    "name": "Daniel Gafford",
+    "team": "DAL",
+    "status": "Out",
+    "short": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
+    "relevant": true
+  },
   "5041939": {
     "name": "Cooper Flagg",
     "team": "DAL",
     "status": "Out",
-    "short": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
+    "short": "Flagg (arm) won't play in Friday's game against Houston.",
     "relevant": true
   },
   "5106040": {
@@ -152,20 +166,6 @@
     "status": "Out",
     "short": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
     "relevant": false
-  },
-  "3138160": {
-    "name": "Caleb Martin",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-    "relevant": false
-  },
-  "4278049": {
-    "name": "Daniel Gafford",
-    "team": "DAL",
-    "status": "Day-To-Day",
-    "short": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-    "relevant": true
   },
   "6442": {
     "name": "Kyrie Irving",
